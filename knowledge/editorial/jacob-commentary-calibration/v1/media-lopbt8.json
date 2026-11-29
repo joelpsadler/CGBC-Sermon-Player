@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "jacob-commentary-calibration-v1",
+  "version": 1,
+  "date": "2026-11-29",
+  "sermonStableId": "media-lopbt8",
+  "provenance": "OWNER_EDITORIAL_DECISION",
+  "status": "OWNER_ACCEPTED_STAGED_NOT_INSTALLED",
+  "examples": [
+    {
+      "scopeKey": "ROM.12.20",
+      "reference": "Romans 12:20",
+      "proposedWording": "Taking revenge hinders our witness. Paul does not simply tell us to refrain from hurting our enemies. He tells us to meet their needs. When someone who has wronged us is hungry or thirsty, we have an opportunity to demonstrate the love of Christ. That kindness must be genuine, not a deceptive way of getting back at them.\n\nThe burning coals mentioned here come from Proverbs 25. When we respond to hostility with undeserved kindness, it can bring a person face to face with the wrongness of his own conduct. Our purpose is not to embarrass him for our own satisfaction. Our desire should be that even our enemies come to know the Lord. We cannot guarantee how another person will respond, but we can determine whether our own response honors Christ.",
+      "ownerChosenWording": "Taking revenge hinders our witness. Paul does not simply tell us to refrain from hurting our enemies. He tells us to meet their needs. When someone who has wronged us is hungry or thirsty, we have an opportunity to demonstrate the love of Christ. That kindness must be genuine, not a deceptive way of getting back at them.\n\nThe burning coals mentioned here come from Proverbs 25:21–22. When we respond to hostility with undeserved kindness, it can bring people face to face with the wrongness of their own conduct and embarrass them. Our purpose is not to embarrass them for our own satisfaction. Our desire should be that even our enemies come to know the Lord. We cannot guarantee how another person will respond, but we can determine whether our own response honors Christ.",
+      "reviewedContentSHA256": "c3e3188d93676794e0511bb4df9d764285bd8362b471f00073c3935118b72ea2",
+      "ownerRationale": "Owner specified plural pronouns, embarrassment, and the exact Proverbs 25:21–22 citation rather than chapter-only."
+    },
+    {
+      "scopeKey": "ALL_JACOB_COMMENTARY",
+      "reference": "Proverbs 25:21–22 as example",
+      "proposedWording": "Proverbs 25",
+      "ownerChosenWording": "Proverbs 25:21–22",
+      "reviewedContentSHA256": "c3e3188d93676794e0511bb4df9d764285bd8362b471f00073c3935118b72ea2",
+      "ownerRationale": "All references with known verse bounds must be precise and navigable, using inline slide-down preview with Scripture link and independent X; chapter-only when intended. Existing UI handles rendering."
+    }
+  ]
+}
