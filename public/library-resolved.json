@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-29T20:35:32.126Z",
+  "generatedAt": "2026-11-29T23:27:36.605Z",
   "version": 1,
   "sourceSummary": {
     "rssItems": 195,
     "archiveItems": 195,
-    "videoMatchedItems": 186,
+    "videoMatchedItems": 187,
     "transcriptMatchedItems": 62,
-    "quoteCandidateCount": 4646
+    "quoteCandidateCount": 4652
   },
   "totals": {
-    "audioPlaysTotal": 6614,
+    "audioPlaysTotal": 6616,
     "audioEpisodesTotal": 195
   },
   "current": {
@@ -286,20 +286,20 @@
       "audio": {
         "hasAudio": true,
         "url": "https://mcdn.podbean.com/mf/web/izgi7cfz5kpd6mkh/26_11_29_S.mp3",
-        "plays": 0,
+        "plays": 2,
         "durationSeconds": 2112,
         "statsMatchStrategy": "media_url"
       },
       "video": {
-        "hasVideo": false,
-        "youtubeId": null,
-        "url": null,
-        "views": 0
+        "hasVideo": true,
+        "youtubeId": "L2b-OWsJWcI",
+        "url": "https://www.youtube.com/watch?v=L2b-OWsJWcI",
+        "views": 1
       },
       "art": {
         "episode": {
           "square": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog17428071/2611129_PC.jpg",
-          "wide": null
+          "wide": "https://i.ytimg.com/vi/L2b-OWsJWcI/maxresdefault.jpg"
         },
         "series": {
           "square": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog17428071/Romans_12_Square_3Kx3K_Web.jpg",
@@ -307,7 +307,7 @@
         },
         "study": {
           "square": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog17428071/2611129_PC.jpg",
-          "wide": null
+          "wide": "https://i.ytimg.com/vi/L2b-OWsJWcI/maxresdefault.jpg"
         }
       },
       "memberships": {
@@ -337,7 +337,7 @@
       "flags": {
         "isStandaloneEpisode": false,
         "includeInAudioTotals": true,
-        "includeInVideoTotals": false
+        "includeInVideoTotals": true
       }
     },
     {
@@ -885,7 +885,7 @@
         "hasVideo": true,
         "youtubeId": "XxYUGD-1m-g",
         "url": "https://www.youtube.com/watch?v=XxYUGD-1m-g",
-        "views": 21
+        "views": 22
       },
       "art": {
         "episode": {
@@ -1827,7 +1827,7 @@
         "hasVideo": true,
         "youtubeId": "o9FmFo7tPX0",
         "url": "https://www.youtube.com/watch?v=o9FmFo7tPX0",
-        "views": 22
+        "views": 27
       },
       "art": {
         "episode": {
