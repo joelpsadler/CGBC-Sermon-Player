@@ -1,0 +1,411 @@
+{
+  "schemaVersion": "cgbc-sermon-chapter-markers-v1",
+  "kind": "DERIVED_SERMON_CHAPTER_NAVIGATION_NOT_CANONICAL_MEANING",
+  "status": "EXPORT_READY_PLAYER_INTEGRATION_NOT_VERIFIED",
+  "source": {
+    "sermonStableId": "media-vo86yt",
+    "sermonDate": "2026-09-20",
+    "canonicalSourceRepository": "joelpsadler/CGBC-Sermon-Player",
+    "canonicalInfoMapPath": "knowledge/2026/2026-09-20_relationships.json",
+    "canonicalInfoMapSha256": "bef360338b5d3bd3dcccc00da7d739acdf6cd3d987e2742164f770e9fd938bd9",
+    "sourceTimeClock": "ORIGINAL_SRT"
+  },
+  "media": {
+    "audioAvailable": true,
+    "videoAvailable": true,
+    "audioSourceUrl": "https://mcdn.podbean.com/mf/web/5fbaf5ernt6ydenf/26_09_20_S.mp3",
+    "videoSourceUrl": "https://www.youtube.com/watch?v=Ow8syiCnQoo",
+    "youtubeId": "Ow8syiCnQoo",
+    "durationSeconds": 2204.0
+  },
+  "adapter": {
+    "resolutionStatus": "ADAPTER_NOT_VERIFIED",
+    "playerBaseUrl": null,
+    "verifiedPlayerSourceBlob": null
+  },
+  "chapters": [
+    {
+      "id": "media-vo86yt.ch01",
+      "order": 1,
+      "title": "Living the Church’s Mission",
+      "startSeconds": 1.266,
+      "endSeconds": 242.816,
+      "startCueId": "1",
+      "endCueId": "74",
+      "scriptureScopes": [],
+      "nodeRefs": [
+        "media-vo86yt.n013"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch01",
+            "startSeconds": 1.266,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch01",
+            "startSeconds": 1.266,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-vo86yt.ch02",
+      "order": 2,
+      "title": "Jesus Christ, the Church’s Foundation",
+      "startSeconds": 243.366,
+      "endSeconds": 438.416,
+      "startCueId": "75",
+      "endCueId": "142",
+      "scriptureScopes": [
+        "MAT.16.15-19"
+      ],
+      "nodeRefs": [
+        "media-vo86yt.n001"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch02",
+            "startSeconds": 243.366,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch02",
+            "startSeconds": 243.366,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-vo86yt.ch03",
+      "order": 3,
+      "title": "Family and Integrity",
+      "startSeconds": 438.85,
+      "endSeconds": 654.299,
+      "startCueId": "143",
+      "endCueId": "221",
+      "scriptureScopes": [],
+      "nodeRefs": [
+        "media-vo86yt.n014",
+        "media-vo86yt.n015"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch03",
+            "startSeconds": 438.85,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch03",
+            "startSeconds": 438.85,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-vo86yt.ch04",
+      "order": 4,
+      "title": "Relationships: From Agreement to Action",
+      "startSeconds": 654.733,
+      "endSeconds": 948.25,
+      "startCueId": "222",
+      "endCueId": "331",
+      "scriptureScopes": [
+        "JAS.4.17"
+      ],
+      "nodeRefs": [
+        "media-vo86yt.n011",
+        "media-vo86yt.n016"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch04",
+            "startSeconds": 654.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch04",
+            "startSeconds": 654.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-vo86yt.ch05",
+      "order": 5,
+      "title": "Love Others Unconditionally",
+      "startSeconds": 949.533,
+      "endSeconds": 1472.766,
+      "startCueId": "332",
+      "endCueId": "506",
+      "scriptureScopes": [
+        "JHN.15.12-13",
+        "ROM.5.8",
+        "ROM.3.10-12",
+        "EPH.2.1-5",
+        "ROM.12.9",
+        "1CO.13.4-7"
+      ],
+      "nodeRefs": [
+        "media-vo86yt.n002",
+        "media-vo86yt.n003",
+        "media-vo86yt.n004",
+        "media-vo86yt.n005",
+        "media-vo86yt.n010",
+        "media-vo86yt.n012",
+        "media-vo86yt.n019"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch05",
+            "startSeconds": 949.533,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch05",
+            "startSeconds": 949.533,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-vo86yt.ch06",
+      "order": 6,
+      "title": "Learn About God Increasingly",
+      "startSeconds": 1474.233,
+      "endSeconds": 1713.966,
+      "startCueId": "507",
+      "endCueId": "596",
+      "scriptureScopes": [
+        "PSA.25.4-5"
+      ],
+      "nodeRefs": [
+        "media-vo86yt.n006",
+        "media-vo86yt.n017"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch06",
+            "startSeconds": 1474.233,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch06",
+            "startSeconds": 1474.233,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-vo86yt.ch07",
+      "order": 7,
+      "title": "Share Jesus Intentionally",
+      "startSeconds": 1715.099,
+      "endSeconds": 1888.933,
+      "startCueId": "597",
+      "endCueId": "660",
+      "scriptureScopes": [
+        "MRK.16.14-15",
+        "ROM.10.9-15"
+      ],
+      "nodeRefs": [
+        "media-vo86yt.n007",
+        "media-vo86yt.n009",
+        "media-vo86yt.n020"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch07",
+            "startSeconds": 1715.099,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch07",
+            "startSeconds": 1715.099,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-vo86yt.ch08",
+      "order": 8,
+      "title": "Lead Others to Christ Continually",
+      "startSeconds": 1888.983,
+      "endSeconds": 2072.099,
+      "startCueId": "661",
+      "endCueId": "730",
+      "scriptureScopes": [
+        "MAT.28.18-20"
+      ],
+      "nodeRefs": [
+        "media-vo86yt.n008"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch08",
+            "startSeconds": 1888.983,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch08",
+            "startSeconds": 1888.983,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-vo86yt.ch09",
+      "order": 9,
+      "title": "The Responsibility to Share the Good News",
+      "startSeconds": 2073.55,
+      "endSeconds": 2182.449,
+      "startCueId": "731",
+      "endCueId": "774",
+      "scriptureScopes": [
+        "ROM.10.9-15"
+      ],
+      "nodeRefs": [
+        "media-vo86yt.n009",
+        "media-vo86yt.n018"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch09",
+            "startSeconds": 2073.55,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-vo86yt",
+            "chapterId": "media-vo86yt.ch09",
+            "startSeconds": 2073.55,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    }
+  ]
+}

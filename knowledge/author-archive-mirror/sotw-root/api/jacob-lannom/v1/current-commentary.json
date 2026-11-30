@@ -4,8 +4,8 @@
   "displayName": "Jacob Lannom",
   "translationIndependent": true,
   "scriptureIdScheme": "SOTW_CANONICAL_OSIS_SCOPE",
-  "currentRevision": 5,
-  "reconciledAt": "2026-11-29",
+  "currentRevision": 6,
+  "reconciledAt": "2026-11-30",
   "sourceRecords": [
     {
       "sermonId": "media-daqi89",
@@ -41,6 +41,13 @@
       "sermonTitle": "The Impact of the Gospel (In Relationships) Pt. 13 (Overcoming Evil with Good)",
       "sourcePath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
       "sourceSHA256": "5ca7a318c5a3a20f35dd5a694711dab5dc4e6f0fcce4a9094db2359842af7bf4"
+    },
+    {
+      "sermonId": "media-vo86yt",
+      "sermonDate": "2026-09-20",
+      "sermonTitle": "Relationships (Cedar Grove Core Values)",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+      "sourceSHA256": "e14eba0178dd4cf6b9e56fec504abd0f987e55d40193ccf500eb33a95937dbf7"
     }
   ],
   "entries": [
@@ -314,8 +321,8 @@
       "scopeKey": "ROM.12",
       "scopeType": "CHAPTER_INTRODUCTION",
       "title": "Romans 12: Mercy, Renewal, and a Changed Life",
-      "commentary": "When Paul urges us to present our bodies as living sacrifices, he appeals to the mercies of God. That order matters. We do not change our lives so that God might save us. We are saved by grace through faith in Jesus Christ, and when God saves us, He changes us. Romans 12 is the outworking of the gospel that Romans 1–11 has been explaining.\n\nThe miracle of salvation reaches far deeper than a cleaned-up reputation. We were dead in trespasses and sins, but God makes us alive in Christ. He forgives, frees us from bondage to sin, gives us His Spirit, and keeps His people by His power. Change is not the entrance requirement for salvation; it is a necessary fruit of what God has done. As we keep walking with Christ, our thoughts, actions, and ambitions ought to be brought increasingly into line with His Word. That is not legalism. It is the life of a person being transformed.\n\nGod has also given us a shared work. Our gifts and responsibilities may look different, but our purpose is the same: to glorify Him. Each part of the church matters, and we ought to ask whether our service contributes to its harmony or adds conflict that does not need to be there.\n\nThat change must become visible, including in our relationships. It is a painful thing when someone who has spent time around us is surprised to discover that we follow Jesus. Our witness should not depend on a church building, a religious label, or what we post online. People should see Christ’s work in how we speak and respond. A renewed mind does not simply ask, “What am I entitled to do?” It asks, “What honors God, and what will show others the gospel?”\n\nPaul closes the chapter by showing us how a transformed life responds to wrongdoing. We pursue peace as far as it depends on us, entrust vengeance to God, and meet an enemy's needs with genuine goodness. Personal revenge risks making us overcome by the evil we oppose, and our witness is at stake. Living as a sacrifice means choosing to honor God day by day, even when obedience is difficult.",
-      "currentVersion": 3,
+      "commentary": "When Paul urges us to present our bodies as living sacrifices, he appeals to the mercies of God. That order matters. We do not change our lives so that God might save us. We are saved by grace through faith in Jesus Christ, and when God saves us, He changes us. Romans 12 is the outworking of the gospel that Romans 1–11 has been explaining.\n\nThe miracle of salvation reaches far deeper than a cleaned-up reputation. We were dead in trespasses and sins, but God makes us alive in Christ. He forgives, frees us from bondage to sin, gives us His Spirit, and keeps His people by His power. Change is not the entrance requirement for salvation; it is a necessary fruit of what God has done. As we keep walking with Christ, our thoughts, actions, and ambitions ought to be brought increasingly into line with His Word. That is not legalism. It is the life of a person being transformed.\n\nGod has also given us a shared work. Our gifts and responsibilities may look different, but our purpose is the same: to glorify Him. Each part of the church matters, and we ought to ask whether our service contributes to its harmony or adds conflict that does not need to be there.\n\nThat change must become visible, including in our relationships. It is a painful thing when someone who has spent time around us is surprised to discover that we follow Jesus. Our witness should not depend on a church building, a religious label, or what we post online. People should see Christ’s work in how we speak and respond. A renewed mind does not simply ask, “What am I entitled to do?” It asks, “What honors God, and what will show others the gospel?”\n\nGenuine love must be part of that transformed life. Paul calls us to abhor evil while clinging to what is good. We cannot love people as Christ has loved us and at the same time encourage them to continue in sin. Our love is not determined by their response to it. We must be willing to speak the truth in love, and sometimes refuse to enable wrongdoing, while continuing to seek their good.\n\nPaul closes the chapter by showing us how a transformed life responds to wrongdoing. We pursue peace as far as it depends on us, entrust vengeance to God, and meet an enemy's needs with genuine goodness. Personal revenge risks making us overcome by the evil we oppose, and our witness is at stake. Living as a sacrifice means choosing to honor God day by day, even when obedience is difficult.",
+      "currentVersion": 4,
       "supportingOccasions": [
         {
           "teachingOccasionId": "media-fie2dj.fresh.2026-11-17.02",
@@ -388,6 +395,42 @@
           "startSeconds": 47.649,
           "endSeconds": 2020.799,
           "sourceSHA256": "6e5044209267c9373b0f5a86fd95b116f8b536d632beac92e8d097b0b4979b1f"
+        },
+        {
+          "teachingOccasionId": "media-vo86yt.scope.ROM.12.c422",
+          "sermonId": "media-vo86yt",
+          "sermonDate": "2026-09-20",
+          "nodeRef": "media-vo86yt.n010",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+          "cueIds": [
+            422,
+            425,
+            436,
+            439,
+            458,
+            460
+          ],
+          "startSeconds": 1203.966,
+          "endSeconds": 1371.366,
+          "sourceSHA256": "4de3594a6fcb67c96c8022efc0ba2379ae45c1e739d0feabf6166b622942bf66",
+          "chapterIds": [
+            "media-vo86yt.ch05"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "422",
+              "endCueId": "459",
+              "startSeconds": 1203.966,
+              "endSeconds": 1329.133
+            },
+            {
+              "startCueId": "460",
+              "endCueId": "470",
+              "startSeconds": 1333.2,
+              "endSeconds": 1371.366
+            }
+          ],
+          "contributionCommentarySHA256": "3e3a685f03878509501ac3ef83a3e152273b4e0840b80bc2952e81f7522e6cce"
         }
       ],
       "scriptureLinks": [
@@ -396,14 +439,14 @@
       ],
       "referenceTargets": [
         {
+          "rationale": "God’s mercy and renewed mind ground living response rather than retaliation.",
           "reference": "ROM.12.17",
-          "type": "SUPPORTS",
-          "rationale": "God’s mercy and renewed mind ground living response rather than retaliation."
+          "type": "SUPPORTS"
         },
         {
+          "rationale": "Renewed thinking under God’s mercies enables changed relational conduct.",
           "reference": "ROM.12.1-2",
-          "type": "SUPPORTS",
-          "rationale": "Renewed thinking under God’s mercies enables changed relational conduct."
+          "type": "SUPPORTS"
         }
       ]
     },
@@ -1272,6 +1315,559 @@
           "rationale": "The closing command completes the earlier prohibition of repayment and call to peace."
         }
       ]
+    },
+    {
+      "scopeKey": "MAT.16.15-19",
+      "scopeType": "PASSAGE",
+      "title": "Christ, the Foundation of His Church",
+      "commentary": "The most important question we can answer is the one Jesus put before His disciples: who do we say that He is? Peter confessed that Jesus is the Christ, the Son of the living God. The Father revealed that truth to him. The rock on which the church stands is Jesus Christ Himself, our chief cornerstone, and the confession that He is Lord. If we get Jesus wrong, we have missed the foundation of everything else.\n\nWe are not building the church on a pastor, a cultural identity, a preference for a particular kind of music, or even the size of a congregation. A large building filled with people does not establish that a church has the right foundation. Jesus is the One who builds His church. Our mission and our values must flow from who He is and what He has done in us. If we profess Him as Lord, the new life He has given us ought to be evident in the things we value and the way we live.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-vo86yt.scope.MAT.16.15-19.c75",
+          "sermonId": "media-vo86yt",
+          "sermonDate": "2026-09-20",
+          "nodeRef": "media-vo86yt.n001",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+          "cueIds": [
+            87,
+            95,
+            124,
+            128
+          ],
+          "startSeconds": 243.366,
+          "endSeconds": 404.216,
+          "sourceSHA256": "4de3594a6fcb67c96c8022efc0ba2379ae45c1e739d0feabf6166b622942bf66",
+          "chapterIds": [
+            "media-vo86yt.ch02"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "75",
+              "endCueId": "100",
+              "startSeconds": 243.366,
+              "endSeconds": 315.6
+            },
+            {
+              "startCueId": "101",
+              "endCueId": "130",
+              "startSeconds": 315.666,
+              "endSeconds": 404.216
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Matthew 16:15–19"
+      ],
+      "referenceTargets": [
+        {
+          "rationale": "Christ owns and builds his church; his authority grounds its mission.",
+          "reference": "MAT.28.18-20",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "scopeKey": "JHN.15.12-13",
+      "scopeType": "PASSAGE",
+      "title": "Love Others as Christ Has Loved Us",
+      "commentary": "Jesus does not simply tell us to love one another; He gives us the standard for that love in the way He has loved us. He laid down His life for us. Think about the condition we were in when He did that. Romans 5:8 reminds us that we were still sinners when Christ died for us. We did not have to make ourselves lovable before He loved us.\n\nIt is easy to say that we love people unconditionally, until someone comes into our lives who does not look, think, or act like we do. We must love people in the condition they are in without encouraging them to remain in sin. Love is not dependent on how someone responds to it. Sometimes loving a person means speaking a difficult truth in a loving way, even when it costs us a friendship. We cannot change the truth of God's Word just to keep someone happy. First Corinthians 13 shows us what that kind of love looks like in practice.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-vo86yt.scope.JHN.15.12-13.c332",
+          "sermonId": "media-vo86yt",
+          "sermonDate": "2026-09-20",
+          "nodeRef": "media-vo86yt.n002",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+          "cueIds": [
+            332,
+            340,
+            396,
+            439
+          ],
+          "startSeconds": 949.533,
+          "endSeconds": 1329.133,
+          "sourceSHA256": "4de3594a6fcb67c96c8022efc0ba2379ae45c1e739d0feabf6166b622942bf66",
+          "chapterIds": [
+            "media-vo86yt.ch05"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "332",
+              "endCueId": "340",
+              "startSeconds": 949.533,
+              "endSeconds": 974.283
+            },
+            {
+              "startCueId": "391",
+              "endCueId": "401",
+              "startSeconds": 1112.099,
+              "endSeconds": 1141.25
+            },
+            {
+              "startCueId": "422",
+              "endCueId": "459",
+              "startSeconds": 1203.966,
+              "endSeconds": 1329.133
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "John 15:12–13"
+      ],
+      "referenceTargets": [
+        {
+          "rationale": "Christ’s sacrificial love reaches sinners before they can deserve it.",
+          "reference": "ROM.5.8",
+          "type": "EXPLAINS"
+        },
+        {
+          "rationale": "Paul describes practical qualities of the commanded love.",
+          "reference": "1CO.13.4-7",
+          "type": "EXPLAINS"
+        }
+      ]
+    },
+    {
+      "scopeKey": "ROM.5.8",
+      "scopeType": "PASSAGE",
+      "title": "Loved While We Were Still Sinners",
+      "commentary": "Paul reminds us that God's love was demonstrated while we were still sinners. The word translated sinners, hamartōlos (G268), describes someone who is sinful. It speaks not only to who we were apart from Christ but also to the way we lived. We can become so accustomed to being saved that we forget the condition in which Jesus found us. He did not wait until we had cleaned up our lives before giving His life for us.\n\nTrying to clean ourselves up before coming to Christ makes about as much sense as cleaning ourselves before taking a shower. We cannot balance enough good deeds against our sin and make ourselves righteous before God. We need Jesus. That truth ought to change the way we welcome people. If we tell people to come as they are, we must not recoil when they actually do. Remember how God loved us, even in our sin, and extend that love to others.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-vo86yt.scope.ROM.5.8.c341",
+          "sermonId": "media-vo86yt",
+          "sermonDate": "2026-09-20",
+          "nodeRef": "media-vo86yt.n003",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+          "cueIds": [
+            343,
+            345,
+            368,
+            389,
+            396
+          ],
+          "startSeconds": 976.683,
+          "endSeconds": 1141.25,
+          "sourceSHA256": "4de3594a6fcb67c96c8022efc0ba2379ae45c1e739d0feabf6166b622942bf66",
+          "chapterIds": [
+            "media-vo86yt.ch05"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "341",
+              "endCueId": "359",
+              "startSeconds": 976.683,
+              "endSeconds": 1042.366
+            },
+            {
+              "startCueId": "360",
+              "endCueId": "390",
+              "startSeconds": 1043.833,
+              "endSeconds": 1110.533
+            },
+            {
+              "startCueId": "391",
+              "endCueId": "401",
+              "startSeconds": 1112.099,
+              "endSeconds": 1141.25
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Romans 5:8"
+      ],
+      "referenceTargets": [
+        {
+          "rationale": "Both passages ground salvation in divine love toward those still in sin.",
+          "reference": "EPH.2.1-5",
+          "type": "PARALLEL"
+        },
+        {
+          "rationale": "Universal sin explains why salvation cannot be earned.",
+          "reference": "ROM.3.10-12",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "scopeKey": "EPH.2.1-5",
+      "scopeType": "PASSAGE",
+      "title": "But God: Mercy That Gives Life",
+      "commentary": "Paul gives us a sobering picture of who we were apart from Christ. We were not merely people in need of a little improvement. We were dead in our trespasses and sins, living according to the desires of the flesh and under wrath. None of us should look at someone who is lost as though we were never in that condition ourselves.\n\nThen we come to two of the most beautiful words in Scripture: but God. God, rich in mercy and moved by His great love, made us alive with Christ while we were still dead in sin. We were saved by grace, not because we had made ourselves worthy of salvation. God loved us before He saved us. When we remember the mercy He has shown us, it ought to affect how we love the people around us.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-vo86yt.scope.EPH.2.1-5.c402",
+          "sermonId": "media-vo86yt",
+          "sermonDate": "2026-09-20",
+          "nodeRef": "media-vo86yt.n004",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+          "cueIds": [
+            413,
+            415,
+            420
+          ],
+          "startSeconds": 1144.333,
+          "endSeconds": 1199.7,
+          "sourceSHA256": "4de3594a6fcb67c96c8022efc0ba2379ae45c1e739d0feabf6166b622942bf66",
+          "chapterIds": [
+            "media-vo86yt.ch05"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "402",
+              "endCueId": "420",
+              "startSeconds": 1144.333,
+              "endSeconds": 1199.7
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Ephesians 2:1–5"
+      ],
+      "referenceTargets": []
+    },
+    {
+      "scopeKey": "1CO.13.4-7",
+      "scopeType": "PASSAGE",
+      "title": "Love Is a Commitment to Truth",
+      "commentary": "Paul's description of love is not a description of how we feel when everything is going well. Love is patient and kind. It does not insist on its own way or keep a record of every wrong. It refuses to rejoice in unrighteousness and rejoices with the truth. Loving someone does not mean enabling that person to continue in sin. We must be willing to speak the truth with love.\n\nThink about marriage. There are days when two people who are committed to one another do not particularly like the way they are being treated. The commitment we made to love each other was not a promise to love only on the easy days. We choose to love. That same intentionality is needed in the church. We give up on people too easily when love becomes difficult. Our love must not be controlled by the response we receive. Sometimes loving someone requires distance rather than enabling wrongdoing, but it never requires us to abandon truth or kindness.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-vo86yt.scope.1CO.13.4-7.c422",
+          "sermonId": "media-vo86yt",
+          "sermonDate": "2026-09-20",
+          "nodeRef": "media-vo86yt.n005",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+          "cueIds": [
+            422,
+            436,
+            460,
+            496,
+            503
+          ],
+          "startSeconds": 1203.966,
+          "endSeconds": 1472.766,
+          "sourceSHA256": "4de3594a6fcb67c96c8022efc0ba2379ae45c1e739d0feabf6166b622942bf66",
+          "chapterIds": [
+            "media-vo86yt.ch05"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "422",
+              "endCueId": "459",
+              "startSeconds": 1203.966,
+              "endSeconds": 1329.133
+            },
+            {
+              "startCueId": "460",
+              "endCueId": "470",
+              "startSeconds": 1333.2,
+              "endSeconds": 1371.366
+            },
+            {
+              "startCueId": "486",
+              "endCueId": "506",
+              "startSeconds": 1419.299,
+              "endSeconds": 1472.766
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "1 Corinthians 13:4–7"
+      ],
+      "referenceTargets": [
+        {
+          "rationale": "Love rejoices with truth and opposes evil rather than enabling it.",
+          "reference": "ROM.12.9",
+          "type": "PARALLEL"
+        }
+      ]
+    },
+    {
+      "scopeKey": "PSA.25.4-5",
+      "scopeType": "PASSAGE",
+      "title": "Teach Me Your Ways",
+      "commentary": "David asks the Lord to show him His ways, lead him in truth, and teach him. There is a personal hunger for God in this prayer. He is looking to the God of his salvation for direction, not merely trying to collect more information. When was the last time we asked God to teach us His ways?\n\nWe cannot hand our responsibility to learn God's Word over to a pastor or a Sunday school teacher and expect to grow on what we receive for a few hours each week. The church should be diligent in teaching Scripture, but it comes alongside us in a responsibility that is also ours. Parents, what are our children learning about God from us at home? We cannot live forever on what we learned as children, or believe something simply because someone we admire told us to believe it. Go to God's Word. Learn from Him. A thriving church is made up of people who hunger for His truth and are increasingly growing in their faith.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-vo86yt.scope.PSA.25.4-5.c507",
+          "sermonId": "media-vo86yt",
+          "sermonDate": "2026-09-20",
+          "nodeRef": "media-vo86yt.n006",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+          "cueIds": [
+            516,
+            537,
+            576,
+            588,
+            593
+          ],
+          "startSeconds": 1474.233,
+          "endSeconds": 1708.683,
+          "sourceSHA256": "4de3594a6fcb67c96c8022efc0ba2379ae45c1e739d0feabf6166b622942bf66",
+          "chapterIds": [
+            "media-vo86yt.ch06"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "507",
+              "endCueId": "539",
+              "startSeconds": 1474.233,
+              "endSeconds": 1572.133
+            },
+            {
+              "startCueId": "576",
+              "endCueId": "593",
+              "startSeconds": 1654.333,
+              "endSeconds": 1708.683
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Psalm 25:4–5"
+      ],
+      "referenceTargets": []
+    },
+    {
+      "scopeKey": "MRK.16.14-15",
+      "scopeType": "PASSAGE",
+      "title": "Every Believer Has Good News to Share",
+      "commentary": "The risen Jesus rebuked the eleven for their unbelief and then commissioned them to proclaim the gospel. The word translated preach, kēryssō (G2784), means to proclaim or herald a message. Not everyone is called to be a pastor, but all of us who know Christ have good news to share: Jesus died for our sins and rose again on the third day. He is alive.\n\nWe often excuse ourselves by saying that we are too shy or do not know what to say. God knew our personalities when He called His people to carry the gospel. Someone may listen to you who would never listen to me. We do not have to become someone else to tell others what Christ has done for us. Matthew 28 and Romans 10 remind us why this matters: people need to hear the good news, and the church has been sent to make disciples.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-vo86yt.scope.MRK.16.14-15.c597",
+          "sermonId": "media-vo86yt",
+          "sermonDate": "2026-09-20",
+          "nodeRef": "media-vo86yt.n007",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+          "cueIds": [
+            608,
+            613,
+            615,
+            617,
+            628,
+            635
+          ],
+          "startSeconds": 1715.099,
+          "endSeconds": 1869.65,
+          "sourceSHA256": "4de3594a6fcb67c96c8022efc0ba2379ae45c1e739d0feabf6166b622942bf66",
+          "chapterIds": [
+            "media-vo86yt.ch07"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "597",
+              "endCueId": "620",
+              "startSeconds": 1715.099,
+              "endSeconds": 1786.033
+            },
+            {
+              "startCueId": "621",
+              "endCueId": "650",
+              "startSeconds": 1786.566,
+              "endSeconds": 1869.65
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Mark 16:14–15"
+      ],
+      "referenceTargets": [
+        {
+          "rationale": "The risen Christ commissions proclamation and disciple-making.",
+          "reference": "MAT.28.18-20",
+          "type": "PARALLEL"
+        },
+        {
+          "rationale": "The gospel commission serves hearing, faith and calling on Christ.",
+          "reference": "ROM.10.9-15",
+          "type": "EXPLAINS"
+        }
+      ]
+    },
+    {
+      "scopeKey": "MAT.28.18-20",
+      "scopeType": "PASSAGE",
+      "title": "Make Disciples, Not Just Comfortable Churches",
+      "commentary": "The Great Commission is grounded in the authority of Jesus Christ. The risen Lord sends His disciples to make disciples of all nations, baptizing them and teaching them to obey what He has commanded, with the promise that He is with them. This is the mission we must continually be about as a church. We cannot become so comfortable with what we have that we stop reaching people who need Christ.\n\nSometimes we say numbers do not matter when we talk about the church, although we pay close attention to numbers in other areas of life. The number of people in a building is not proof that a church is doing God's will, and a small church is not necessarily out of His will. But every person who comes to know Christ is someone who can share the gospel with others. We should care about reaching the lost, not about protecting our own comfort or influence. Let us love others, grow in our knowledge of God, intentionally share Jesus, and continually lead others to Him.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-vo86yt.scope.MAT.28.18-20.c661",
+          "sermonId": "media-vo86yt",
+          "sermonDate": "2026-09-20",
+          "nodeRef": "media-vo86yt.n008",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+          "cueIds": [
+            665,
+            681,
+            696,
+            724,
+            726
+          ],
+          "startSeconds": 1888.983,
+          "endSeconds": 2072.099,
+          "sourceSHA256": "4de3594a6fcb67c96c8022efc0ba2379ae45c1e739d0feabf6166b622942bf66",
+          "chapterIds": [
+            "media-vo86yt.ch08"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "661",
+              "endCueId": "672",
+              "startSeconds": 1888.983,
+              "endSeconds": 1919.883
+            },
+            {
+              "startCueId": "673",
+              "endCueId": "700",
+              "startSeconds": 1920.133,
+              "endSeconds": 2004.65
+            },
+            {
+              "startCueId": "701",
+              "endCueId": "730",
+              "startSeconds": 2004.666,
+              "endSeconds": 2072.099
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Matthew 28:18–20"
+      ],
+      "referenceTargets": [
+        {
+          "rationale": "Gospel proclamation is part of the outward disciple-making mission.",
+          "reference": "ROM.10.9-15",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    {
+      "scopeKey": "ROM.10.9-15",
+      "scopeType": "PASSAGE",
+      "title": "How Will They Hear?",
+      "commentary": "Our testimony must center on Jesus Christ. Having attended church all our lives is not a testimony of salvation by itself. Have we confessed Jesus as Lord and believed in our hearts that God raised Him from the dead? Paul assures us that whoever calls on the name of the Lord will be saved. We cannot earn salvation through works. We come to Christ in faith, knowing that He alone can save us.\n\nPaul then asks a series of questions that should convict every one of us. How will people call on Christ if they have not believed? How will they believe if they have not heard? How will they hear unless someone proclaims the good news? A preacher in this context is someone proclaiming the message. We are not all pastors, but we have a responsibility to share the truth of the gospel.\n\nWhen was the last time we stopped what we were doing and shared the good news with someone? They may reject it. They may become upset. Their response is not ours to control. We can leave that to God. Our responsibility is to obey Him and faithfully tell people about Jesus.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-vo86yt.scope.ROM.10.9-15.c621",
+          "sermonId": "media-vo86yt",
+          "sermonDate": "2026-09-20",
+          "nodeRef": "media-vo86yt.n009",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+          "cueIds": [
+            647,
+            658,
+            733,
+            741,
+            743,
+            747,
+            753,
+            768
+          ],
+          "startSeconds": 1786.566,
+          "endSeconds": 2180.166,
+          "sourceSHA256": "4de3594a6fcb67c96c8022efc0ba2379ae45c1e739d0feabf6166b622942bf66",
+          "chapterIds": [
+            "media-vo86yt.ch07",
+            "media-vo86yt.ch09"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "621",
+              "endCueId": "660",
+              "startSeconds": 1786.566,
+              "endSeconds": 1888.933
+            },
+            {
+              "startCueId": "731",
+              "endCueId": "752",
+              "startSeconds": 2073.55,
+              "endSeconds": 2122.983
+            },
+            {
+              "startCueId": "753",
+              "endCueId": "773",
+              "startSeconds": 2126.05,
+              "endSeconds": 2180.166
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Romans 10:9–15"
+      ],
+      "referenceTargets": []
+    },
+    {
+      "scopeKey": "ROM.12.9",
+      "scopeType": "PASSAGE",
+      "title": "Genuine Love Does Not Enable Sin",
+      "commentary": "Genuine love and abhorrence of evil belong together. Paul calls us to detest what is evil and cling to what is good. That does not mean we stop loving people when they do wrong. It means that we do not mistake love for tolerating or supporting their sin. There may be times when the most loving thing we can do is speak the difficult truth or refuse to enable destructive behavior. Sometimes we may have to love someone from a distance.\n\nOur love is not determined by whether someone responds well to correction. We cannot change the message of the gospel to retain a friend. First Corinthians 13 reminds us that love rejoices with the truth and remains patient and kind. We must oppose evil without giving up the love Christ has called us to show.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-vo86yt.scope.ROM.12.9.c422",
+          "sermonId": "media-vo86yt",
+          "sermonDate": "2026-09-20",
+          "nodeRef": "media-vo86yt.n010",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
+          "cueIds": [
+            422,
+            425,
+            436,
+            439,
+            458,
+            460
+          ],
+          "startSeconds": 1203.966,
+          "endSeconds": 1371.366,
+          "sourceSHA256": "4de3594a6fcb67c96c8022efc0ba2379ae45c1e739d0feabf6166b622942bf66",
+          "chapterIds": [
+            "media-vo86yt.ch05"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "422",
+              "endCueId": "459",
+              "startSeconds": 1203.966,
+              "endSeconds": 1329.133
+            },
+            {
+              "startCueId": "460",
+              "endCueId": "470",
+              "startSeconds": 1333.2,
+              "endSeconds": 1371.366
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Romans 12:9"
+      ],
+      "referenceTargets": [
+        {
+          "rationale": "Opposing evil belongs together with patience, kindness and truth.",
+          "reference": "1CO.13.4-7",
+          "type": "QUALIFIES"
+        }
+      ]
     }
   ],
   "history": [
@@ -1406,6 +2002,72 @@
           "sha256": "8d2d8d7e4bdac8fd1bb15735994014899b689e2a587a27aac75e62a93b7931e3"
         }
       ]
+    },
+    {
+      "revision": 6,
+      "date": "2026-11-30",
+      "sermonId": "media-vo86yt",
+      "kind": "OWNER_APPROVED_TEN_NEW_ONE_REVISED_SCOPE_STAGED_NOT_INSTALLED",
+      "newScopeCount": 10,
+      "revisedScopeCount": 1,
+      "updatedScopes": [
+        {
+          "scopeKey": "ROM.12",
+          "priorVersion": 3,
+          "currentVersion": 4,
+          "priorCommentarySHA256": "c03d38fc545737f2cb24ae19cbcd6d920cef2cb512baf967d9db2001a97dbda1",
+          "currentCommentarySHA256": "17ff12fe3640adb7b34ffb1bcae1b99bde4acd9bb6ae46ddca426d205b4ea2d4",
+          "priorFullTextRecoverableAt": "api/jacob-lannom/v1/version-history/ROM.12/revision-3.json",
+          "note": "Revision 3 entry snapshot archived verbatim in meaning and prior accepted text preserved. Earlier revision 2 full-text portability pending as recorded in inherited revision 5 history."
+        }
+      ],
+      "approvedCommentarySHA256": [
+        {
+          "scopeKey": "MAT.16.15-19",
+          "sha256": "5d20aaa195691d717d8aa14b119817ac321df1634b5ca0c6397cd76e165aa47b"
+        },
+        {
+          "scopeKey": "JHN.15.12-13",
+          "sha256": "e2429f0a279e641871fc763cb5dcc3c2af42eb93feb6659a618bf44629f88362"
+        },
+        {
+          "scopeKey": "ROM.5.8",
+          "sha256": "59149b57ee92fabca844cf9aab662e5c53a05a6873e99213573277750472ff7a"
+        },
+        {
+          "scopeKey": "EPH.2.1-5",
+          "sha256": "f3e842ea5aebf531b8f23bb27c88bdd3fc419facb1dc346a37303e6ecaf2ff53"
+        },
+        {
+          "scopeKey": "1CO.13.4-7",
+          "sha256": "51ff2b6d8649ed34d9db0ecfa7e8faf350aeb8e53bdb761b9291cbc465074eff"
+        },
+        {
+          "scopeKey": "PSA.25.4-5",
+          "sha256": "0e44b9bab67c3c479074c70b17d4038892329f5e759df0ee27dbc929a153c3fd"
+        },
+        {
+          "scopeKey": "MRK.16.14-15",
+          "sha256": "02366f9dfccc9f7d743ce01077bd347f8c73dba7f70b8710114d639d7b67abfe"
+        },
+        {
+          "scopeKey": "MAT.28.18-20",
+          "sha256": "ff175fad4ca42a33754235deb62050463b4f7fcd8618099a77e8e1e89f50e471"
+        },
+        {
+          "scopeKey": "ROM.10.9-15",
+          "sha256": "ff4f855d004ce434d3f8a83ae7cdeb2ba7b5d7af70685b1c4ae1e3bcf9721d57"
+        },
+        {
+          "scopeKey": "ROM.12.9",
+          "sha256": "118e91879cf78998d58ed8a5696f0f8bd8f274eed5c97abf5204297f3a656f0a"
+        },
+        {
+          "scopeKey": "ROM.12",
+          "sha256": "17ff12fe3640adb7b34ffb1bcae1b99bde4acd9bb6ae46ddca426d205b4ea2d4"
+        }
+      ],
+      "note": "All eleven scopes accepted unchanged on 2026-11-30. New occasion extends chapter introduction only by the fifth paragraph."
     }
   ],
   "policy": {

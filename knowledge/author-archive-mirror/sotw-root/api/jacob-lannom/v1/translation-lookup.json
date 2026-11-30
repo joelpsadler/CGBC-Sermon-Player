@@ -34,6 +34,7 @@
   "noBibleTextBundled": true,
   "noSermonMediaLinksInCommentary": true,
   "scopeKeys": [
+    "1CO.13.4-7",
     "1CO.5.1-13",
     "1SA.24.16-19",
     "1SA.24.3-7",
@@ -42,6 +43,7 @@
     "ACT.2.37-41",
     "ACT.6.1-7",
     "ACT.7.54-60",
+    "EPH.2.1-5",
     "EPH.4.11-16",
     "EPH.4.26-27",
     "EPH.4.32",
@@ -50,18 +52,26 @@
     "HEB.13.11-13",
     "HEB.13.17",
     "JAS.1.19-20",
+    "JHN.15.12-13",
     "LUK.23.34",
+    "MAT.16.15-19",
+    "MAT.28.18-20",
+    "MRK.16.14-15",
     "PRO.25.21-22",
+    "PSA.25.4-5",
     "REV.14.14-16",
     "REV.14.17-20",
     "ROM",
+    "ROM.10.9-15",
     "ROM.12",
     "ROM.12.1-2",
     "ROM.12.17",
     "ROM.12.18",
     "ROM.12.19",
     "ROM.12.20",
-    "ROM.12.21"
+    "ROM.12.21",
+    "ROM.12.9",
+    "ROM.5.8"
   ],
   "note": "Clients resolve incoming book/chapter/verse to the same canonical OSIS scope and show Jacob as an author where applicable; no per-edition commentary clones."
 }
