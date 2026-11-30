@@ -4,8 +4,8 @@
   "displayName": "Jacob Lannom",
   "translationIndependent": true,
   "scriptureIdScheme": "SOTW_CANONICAL_OSIS_SCOPE",
-  "currentRevision": 4,
-  "reconciledAt": "2026-11-21",
+  "currentRevision": 5,
+  "reconciledAt": "2026-11-29",
   "sourceRecords": [
     {
       "sermonId": "media-daqi89",
@@ -34,6 +34,13 @@
       "sermonTitle": "The Tribulation Pt. 19",
       "sourcePath": "api/jacob-lannom/v1/source-records/media-4vosdo.json",
       "sourceSHA256": "38c6dcd33c2f57c5865d114eebabb279ef1041cc14953aeb0c06e850ab8d1ebd"
+    },
+    {
+      "sermonId": "media-lopbt8",
+      "sermonDate": "2026-11-29",
+      "sermonTitle": "The Impact of the Gospel (In Relationships) Pt. 13 (Overcoming Evil with Good)",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
+      "sourceSHA256": "5ca7a318c5a3a20f35dd5a694711dab5dc4e6f0fcce4a9094db2359842af7bf4"
     }
   ],
   "entries": [
@@ -307,8 +314,8 @@
       "scopeKey": "ROM.12",
       "scopeType": "CHAPTER_INTRODUCTION",
       "title": "Romans 12: Mercy, Renewal, and a Changed Life",
-      "commentary": "When Paul urges us to present our bodies as living sacrifices, he appeals to the mercies of God. That order matters. We do not change our lives so that God might save us. We are saved by grace through faith in Jesus Christ, and when God saves us, He changes us. Romans 12 is the outworking of the gospel that Romans 1–11 has been explaining.\n\nThe miracle of salvation reaches far deeper than a cleaned-up reputation. We were dead in trespasses and sins, but God makes us alive in Christ. He forgives, frees us from bondage to sin, gives us His Spirit, and keeps His people by His power. Change is not the entrance requirement for salvation; it is a necessary fruit of what God has done. As we keep walking with Christ, our thoughts, actions, and ambitions ought to be brought increasingly into line with His Word. That is not legalism. It is the life of a person being transformed.\n\nGod has also given us a shared work. Our gifts and responsibilities may look different, but our purpose is the same: to glorify Him. Each part of the church matters, and we ought to ask whether our service contributes to its harmony or adds conflict that does not need to be there.\n\nThat change must become visible, including in our relationships. It is a painful thing when someone who has spent time around us is surprised to discover that we follow Jesus. Our witness should not depend on a church building, a religious label, or what we post online. People should see Christ’s work in how we speak and respond. A renewed mind does not simply ask, “What am I entitled to do?” It asks, “What honors God, and what will show others the gospel?”",
-      "currentVersion": 2,
+      "commentary": "When Paul urges us to present our bodies as living sacrifices, he appeals to the mercies of God. That order matters. We do not change our lives so that God might save us. We are saved by grace through faith in Jesus Christ, and when God saves us, He changes us. Romans 12 is the outworking of the gospel that Romans 1–11 has been explaining.\n\nThe miracle of salvation reaches far deeper than a cleaned-up reputation. We were dead in trespasses and sins, but God makes us alive in Christ. He forgives, frees us from bondage to sin, gives us His Spirit, and keeps His people by His power. Change is not the entrance requirement for salvation; it is a necessary fruit of what God has done. As we keep walking with Christ, our thoughts, actions, and ambitions ought to be brought increasingly into line with His Word. That is not legalism. It is the life of a person being transformed.\n\nGod has also given us a shared work. Our gifts and responsibilities may look different, but our purpose is the same: to glorify Him. Each part of the church matters, and we ought to ask whether our service contributes to its harmony or adds conflict that does not need to be there.\n\nThat change must become visible, including in our relationships. It is a painful thing when someone who has spent time around us is surprised to discover that we follow Jesus. Our witness should not depend on a church building, a religious label, or what we post online. People should see Christ’s work in how we speak and respond. A renewed mind does not simply ask, “What am I entitled to do?” It asks, “What honors God, and what will show others the gospel?”\n\nPaul closes the chapter by showing us how a transformed life responds to wrongdoing. We pursue peace as far as it depends on us, entrust vengeance to God, and meet an enemy's needs with genuine goodness. Personal revenge risks making us overcome by the evil we oppose, and our witness is at stake. Living as a sacrifice means choosing to honor God day by day, even when obedience is difficult.",
+      "currentVersion": 3,
       "supportingOccasions": [
         {
           "teachingOccasionId": "media-fie2dj.fresh.2026-11-17.02",
@@ -341,6 +348,46 @@
           "startSeconds": 1939.333,
           "endSeconds": 2051.099,
           "sourceSHA256": "293645f171f7df6f5e6ec26707cfe92c494930e3780b7a38fbb387ea1123a100"
+        },
+        {
+          "teachingOccasionId": "media-lopbt8.2026-11-29.ROM.12",
+          "sermonId": "media-lopbt8",
+          "sermonDate": "2026-11-29",
+          "nodeRef": "media-lopbt8.n001",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
+          "cueIds": [
+            15,
+            19,
+            22,
+            35,
+            36,
+            51,
+            75,
+            81,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            225,
+            228,
+            230,
+            320,
+            580,
+            663,
+            665,
+            671,
+            672,
+            721,
+            723,
+            748,
+            749,
+            750
+          ],
+          "startSeconds": 47.649,
+          "endSeconds": 2020.799,
+          "sourceSHA256": "6e5044209267c9373b0f5a86fd95b116f8b536d632beac92e8d097b0b4979b1f"
         }
       ],
       "scriptureLinks": [
@@ -352,6 +399,11 @@
           "reference": "ROM.12.17",
           "type": "SUPPORTS",
           "rationale": "God’s mercy and renewed mind ground living response rather than retaliation."
+        },
+        {
+          "reference": "ROM.12.1-2",
+          "type": "SUPPORTS",
+          "rationale": "Renewed thinking under God’s mercies enables changed relational conduct."
         }
       ]
     },
@@ -807,6 +859,419 @@
         "HEB.13.11-13"
       ],
       "referenceTargets": []
+    },
+    {
+      "scopeKey": "ROM.12.1-2",
+      "scopeType": "PASSAGE",
+      "title": "A renewed mind changes our conduct",
+      "commentary": "If we are going to change the way we act, we have to change the way we think. Paul appeals to the mercies of God and calls us to offer our lives to Him in worship. Our minds must be renewed rather than shaped by the world.\n\nHow we view the things of God directs how we live them out. We cannot fit Scripture around our lives; our lives must be brought into line with Scripture. How can we spend years among believers and still serve no one but ourselves?\n\nFreedom in Christ is not a license to sin, and obedience is not an attempt to earn salvation. A renewed mind is seen in our willingness to do the difficult things God calls us to do, including how we treat others.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-lopbt8.2026-11-29.ROM.12.1-2",
+          "sermonId": "media-lopbt8",
+          "sermonDate": "2026-11-29",
+          "nodeRef": "media-lopbt8.n002",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
+          "cueIds": [
+            27,
+            35,
+            36,
+            44,
+            51,
+            74,
+            75,
+            81,
+            82,
+            85,
+            86,
+            134
+          ],
+          "startSeconds": 80.166,
+          "endSeconds": 334.983,
+          "sourceSHA256": "6e5044209267c9373b0f5a86fd95b116f8b536d632beac92e8d097b0b4979b1f"
+        }
+      ],
+      "scriptureLinks": [
+        "Romans 12:1–2"
+      ],
+      "referenceTargets": []
+    },
+    {
+      "scopeKey": "ROM.12.19",
+      "scopeType": "PASSAGE",
+      "title": "Leave vengeance to God",
+      "commentary": "Our culture celebrates revenge, but Paul tells us never to take our own. When we do, we put our imperfect wrath in the place of God's righteous judgment.\n\nLeaving room for God's wrath is submission, not a limitation on His power. Even when we have a proper reason to be angry, we must exercise restraint. Before we go overturning tables in someone else's life, we ought to deal with the sin in our own. What we call righteous indignation may be pride concealing our own faults.\n\nI know from experience how quickly anger can lead me to speak out of turn and take matters into my own hands. Nothing good came out of it. Trusting God with vengeance is not weakness. It takes strength to trust Him to do what He has promised. The wrong is real, and entrusting judgment to God does not remove the pain or need for justice. It means we refuse to make ourselves the instrument of personal payback.\n\nIf we have been born again, our identity is found in our heavenly Father, not in the hurt someone caused us. He knows what happened, and we can trust Him to handle vengeance in His own perfect way and timing.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-lopbt8.2026-11-29.ROM.12.19",
+          "sermonId": "media-lopbt8",
+          "sermonDate": "2026-11-29",
+          "nodeRef": "media-lopbt8.n005",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
+          "cueIds": [
+            313,
+            315,
+            320,
+            322,
+            327,
+            332,
+            335,
+            336,
+            348,
+            350,
+            359,
+            402,
+            404,
+            415,
+            417,
+            507,
+            512,
+            516,
+            526,
+            529,
+            531,
+            532,
+            533,
+            542,
+            545,
+            546,
+            547,
+            564,
+            568,
+            570,
+            573,
+            576
+          ],
+          "startSeconds": 782.35,
+          "endSeconds": 1485.116,
+          "sourceSHA256": "6e5044209267c9373b0f5a86fd95b116f8b536d632beac92e8d097b0b4979b1f"
+        }
+      ],
+      "scriptureLinks": [
+        "Romans 12:19"
+      ],
+      "referenceTargets": [
+        {
+          "reference": "DEU.32.35",
+          "type": "SUPPORTS",
+          "rationale": "Paul cites the divine-vengeance claim to rule out private retaliation."
+        },
+        {
+          "reference": "PRO.20.22",
+          "type": "PARALLEL",
+          "rationale": "Waiting for the Lord opposes taking repayment into one’s own hands."
+        },
+        {
+          "reference": "JAS.1.19-20",
+          "type": "SUPPORTS",
+          "rationale": "Human anger does not accomplish divine righteousness."
+        },
+        {
+          "reference": "EPH.4.26-27",
+          "type": "QUALIFIES",
+          "rationale": "Anger must not become sinful or persist unchecked."
+        }
+      ]
+    },
+    {
+      "scopeKey": "EPH.4.26-27",
+      "scopeType": "PASSAGE",
+      "title": "Restrain anger before it becomes sin",
+      "commentary": "Being angry is not always a sin, but having a proper reason to be angry does not make our gossip, slander, or lashing out right. Paul tells us not to sin in our anger, not to let it linger, and not to give the devil an opportunity. Even justified anger can become resentment and malice if we refuse to deal with it.\n\nJesus acted in perfect righteousness. We are called to become more like Him, but we are not Him. Before we claim righteous indignation and start turning over tables in other people's lives, we need to deal with the sin in our own. We must not use anger to cover up pride or excuse disobedience.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-lopbt8.2026-11-29.EPH.4.26-27",
+          "sermonId": "media-lopbt8",
+          "sermonDate": "2026-11-29",
+          "nodeRef": "media-lopbt8.n007",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
+          "cueIds": [
+            350,
+            352,
+            356,
+            359,
+            362,
+            364,
+            368,
+            369,
+            370,
+            371,
+            374,
+            377,
+            378,
+            382,
+            383,
+            390,
+            395,
+            404,
+            415
+          ],
+          "startSeconds": 897.85,
+          "endSeconds": 1080.65,
+          "sourceSHA256": "6e5044209267c9373b0f5a86fd95b116f8b536d632beac92e8d097b0b4979b1f"
+        }
+      ],
+      "scriptureLinks": [
+        "Ephesians 4:26–27"
+      ],
+      "referenceTargets": []
+    },
+    {
+      "scopeKey": "JAS.1.19-20",
+      "scopeType": "PASSAGE",
+      "title": "Human anger does not accomplish God’s righteousness",
+      "commentary": "James puts listening before speaking and anger. How quickly we reverse that order! We get angry, speak before we have listened, and then justify our reaction. Human anger does not accomplish God's righteousness.\n\nI have seen this in my own life as a father. When I lash out over something insignificant, the person on the receiving end is not thinking about how much I love Jesus. They are experiencing my anger. What do our reactions communicate to those around us?\n\nHumility requires us to listen, slow down our speech, and restrain our anger rather than take matters into our own hands.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-lopbt8.2026-11-29.JAS.1.19-20",
+          "sermonId": "media-lopbt8",
+          "sermonDate": "2026-11-29",
+          "nodeRef": "media-lopbt8.n008",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
+          "cueIds": [
+            417,
+            418,
+            419,
+            421,
+            422,
+            424,
+            425,
+            427,
+            491,
+            493,
+            495,
+            496,
+            499,
+            501,
+            502,
+            505,
+            507,
+            526,
+            527
+          ],
+          "startSeconds": 1083.966,
+          "endSeconds": 1351.316,
+          "sourceSHA256": "6e5044209267c9373b0f5a86fd95b116f8b536d632beac92e8d097b0b4979b1f"
+        }
+      ],
+      "scriptureLinks": [
+        "James 1:19–20"
+      ],
+      "referenceTargets": []
+    },
+    {
+      "scopeKey": "ROM.12.20",
+      "scopeType": "PASSAGE",
+      "title": "Answer an enemy with genuine goodness",
+      "commentary": "Taking revenge hinders our witness. Paul draws from Proverbs to show us what to do instead: feed our hungry enemy and give drink to our thirsty enemy.\n\nWe lose sight of our testimony when we try to get others on our side against someone who wronged us. Nor are we to be kind to someone's face while tearing them down behind their back. God desires genuine goodness, not counterfeit kindness.\n\nWhat does it mean to heap burning coals on someone's head? Genuine generosity in the face of hostility can awaken a person's conscience and help them recognize the wrong they have done. Our goal is not to humiliate our enemy, but to point them to Christ. What a wonderful thing it would be for an enemy to become a brother or sister in the Lord!\n\nWe show others the forgiveness we have received by forgiving them, though they may seem undeserving. Neither did we deserve forgiveness. We cannot guarantee repentance, but kindness from a right heart can accomplish what revenge never could.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-lopbt8.2026-11-29.ROM.12.20",
+          "sermonId": "media-lopbt8",
+          "sermonDate": "2026-11-29",
+          "nodeRef": "media-lopbt8.n011",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
+          "cueIds": [
+            580,
+            581,
+            582,
+            586,
+            588,
+            591,
+            594,
+            595,
+            603,
+            605,
+            610,
+            611,
+            612,
+            614,
+            624,
+            629,
+            631,
+            632,
+            635,
+            636,
+            638,
+            639,
+            645,
+            646,
+            653,
+            655,
+            656,
+            657,
+            658
+          ],
+          "startSeconds": 1498.15,
+          "endSeconds": 1722.483,
+          "sourceSHA256": "6e5044209267c9373b0f5a86fd95b116f8b536d632beac92e8d097b0b4979b1f"
+        }
+      ],
+      "scriptureLinks": [
+        "Romans 12:20"
+      ],
+      "referenceTargets": [
+        {
+          "reference": "PRO.25.21-22",
+          "type": "EXPLAINS",
+          "rationale": "Paul quotes the wisdom instruction to meet an enemy’s hunger and thirst."
+        },
+        {
+          "reference": "EPH.4.32",
+          "type": "SUPPORTS",
+          "rationale": "Christ-grounded forgiveness motivates sincere enemy-kindness."
+        }
+      ]
+    },
+    {
+      "scopeKey": "PRO.25.21-22",
+      "scopeType": "PASSAGE",
+      "title": "Meet the real needs of an enemy",
+      "commentary": "Proverbs tells us to feed a hungry enemy and give water to a thirsty enemy. Paul brings this instruction into Romans 12. We are called not merely to refrain from evil, but to do real good for those who wrong us.\n\nThe Lord's reward is no reason to practice deceptive kindness. The burning coals can be understood in light of what genuine generosity accomplishes: it may awaken another person's conscience and open a door to repentance. Our desire should be that even our enemies turn to the Lord, not that they suffer at our hands.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-lopbt8.2026-11-29.PRO.25.21-22",
+          "sermonId": "media-lopbt8",
+          "sermonDate": "2026-11-29",
+          "nodeRef": "media-lopbt8.n012",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
+          "cueIds": [
+            591,
+            592,
+            593,
+            594,
+            611,
+            612,
+            613,
+            614,
+            632,
+            633,
+            635,
+            636,
+            637,
+            638,
+            639,
+            657
+          ],
+          "startSeconds": 1532.283,
+          "endSeconds": 1719.133,
+          "sourceSHA256": "6e5044209267c9373b0f5a86fd95b116f8b536d632beac92e8d097b0b4979b1f"
+        }
+      ],
+      "scriptureLinks": [
+        "Proverbs 25:21–22"
+      ],
+      "referenceTargets": []
+    },
+    {
+      "scopeKey": "EPH.4.32",
+      "scopeType": "PASSAGE",
+      "title": "Forgive as we have been forgiven",
+      "commentary": "Paul calls us to be kind, tenderhearted, and forgiving because God in Christ has forgiven us. We can forgive those who seem undeserving because neither did we deserve the forgiveness we received through Jesus Christ.\n\nOur goal, even with an enemy, should be to point that person to Christ. Genuine kindness and forgiveness may awaken a conscience and lead toward repentance in a way that revenge never could. We cannot control their response, but we can faithfully represent our Savior.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-lopbt8.2026-11-29.EPH.4.32",
+          "sermonId": "media-lopbt8",
+          "sermonDate": "2026-11-29",
+          "nodeRef": "media-lopbt8.n013",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
+          "cueIds": [
+            645,
+            646,
+            649,
+            650,
+            651,
+            652,
+            653,
+            654,
+            655,
+            656,
+            657,
+            658
+          ],
+          "startSeconds": 1678.033,
+          "endSeconds": 1722.483,
+          "sourceSHA256": "6e5044209267c9373b0f5a86fd95b116f8b536d632beac92e8d097b0b4979b1f"
+        }
+      ],
+      "scriptureLinks": [
+        "Ephesians 4:32"
+      ],
+      "referenceTargets": []
+    },
+    {
+      "scopeKey": "ROM.12.21",
+      "scopeType": "PASSAGE",
+      "title": "Overcome evil one decision at a time",
+      "commentary": "When we devote ourselves to getting even, we are overcome by the very evil we oppose. Paul calls us instead to overcome evil with good. Why perpetuate pain and suffering when we can allow God to work what is right through us?\n\nWe live this out one decision at a time. God sees the anger we may hide from others, and He wants to help us. We must renew our thinking according to His Word. It is often easier to serve the Lord with excitement for a moment than to remain consistent over a lifetime. May we be overwhelmed not merely by the responsibility of the Christian life, but by its immense blessing. We are not perfect, but we know the One who is. May we strive for Him.\n\nThe hurt someone caused is real, but bitterness continues to hurt us. Ask whether our response draws people closer to God or further from Him. Even if that person is appropriately no longer in our lives, we can bring our hearts before the Lord and allow Him to help us overcome evil with good.",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-lopbt8.2026-11-29.ROM.12.21",
+          "sermonId": "media-lopbt8",
+          "sermonDate": "2026-11-29",
+          "nodeRef": "media-lopbt8.n014",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
+          "cueIds": [
+            663,
+            664,
+            665,
+            666,
+            667,
+            668,
+            671,
+            672,
+            683,
+            685,
+            686,
+            691,
+            693,
+            694,
+            695,
+            716,
+            721,
+            723,
+            725,
+            742,
+            743,
+            745,
+            746,
+            748,
+            749,
+            750,
+            751,
+            752,
+            755,
+            757,
+            759,
+            761,
+            762,
+            763,
+            764,
+            765
+          ],
+          "startSeconds": 1741.2,
+          "endSeconds": 2063.566,
+          "sourceSHA256": "6e5044209267c9373b0f5a86fd95b116f8b536d632beac92e8d097b0b4979b1f"
+        }
+      ],
+      "scriptureLinks": [
+        "Romans 12:21"
+      ],
+      "referenceTargets": [
+        {
+          "reference": "ROM.12.17-18",
+          "type": "EXPLAINS",
+          "rationale": "The closing command completes the earlier prohibition of repayment and call to peace."
+        }
+      ]
     }
   ],
   "history": [
@@ -879,6 +1344,68 @@
         }
       ],
       "note": "All four complete new commentary scopes accepted unchanged on 2026-11-21; original approval receipt and full content hashes in CGBC private release evidence. No public upload performed."
+    },
+    {
+      "revision": 5,
+      "date": "2026-11-29",
+      "sermonId": "media-lopbt8",
+      "kind": "OWNER_APPROVED_EIGHT_NEW_ONE_REVISED_SCOPE_STAGED_NOT_INSTALLED",
+      "newScopeCount": 8,
+      "revisedScopeCount": 1,
+      "note": "All nine concise scopes accepted by owner on November 29, 2026 (local date). Prior accepted chapter prose and occasions retained. Not installed.",
+      "updatedScopeCount": 1,
+      "updatedScopes": [
+        {
+          "scopeKey": "ROM.12",
+          "priorVersion": 2,
+          "currentVersion": 3,
+          "priorCommentarySHA256": "28d1f5a412a5d7966be3c1d574cb0d789f708cd41f5d4c9a965608219bcef220",
+          "currentCommentarySHA256": "c03d38fc545737f2cb24ae19cbcd6d920cef2cb512baf967d9db2001a97dbda1",
+          "priorFullTextRecoveryStatus": "REVISION_HISTORY_PORTABILITY_PENDING",
+          "priorSourceRecords": [
+            "api/jacob-lannom/v1/source-records/media-fie2dj.json",
+            "api/jacob-lannom/v1/source-records/media-wqvm4d.json"
+          ]
+        }
+      ],
+      "approvedCommentarySHA256": [
+        {
+          "scopeKey": "ROM.12",
+          "sha256": "c03d38fc545737f2cb24ae19cbcd6d920cef2cb512baf967d9db2001a97dbda1"
+        },
+        {
+          "scopeKey": "ROM.12.1-2",
+          "sha256": "b1e23281cc92cbf04b6b550218f3ea316e9ef6fc12b0dd8a208f15cbbd5b1000"
+        },
+        {
+          "scopeKey": "ROM.12.19",
+          "sha256": "10058c42bba944dc6c54ffe44c35da6e00d75d8d5612c65adf88c81fa0c28540"
+        },
+        {
+          "scopeKey": "EPH.4.26-27",
+          "sha256": "d4556fae61e087927c6b637ff2c13d94a3d1843167039cc8f7578d4d65622de9"
+        },
+        {
+          "scopeKey": "JAS.1.19-20",
+          "sha256": "dcea734078d9dcbd113eea78ea0e9feed6e578b4902583e15b1c3bda436ec1d6"
+        },
+        {
+          "scopeKey": "ROM.12.20",
+          "sha256": "5663f4ead96043649f37f86fd978f4ddb4a53a2cca63e90cc079597a631b031e"
+        },
+        {
+          "scopeKey": "PRO.25.21-22",
+          "sha256": "79a937a5785d39e79919e8ca8c6efe19bfed1df70871ccc7e28e0eb12de94d3b"
+        },
+        {
+          "scopeKey": "EPH.4.32",
+          "sha256": "82531b83ac835db64d29fcc8cbcb72f7918ed135e66bc935d2ca8aac25f9ddce"
+        },
+        {
+          "scopeKey": "ROM.12.21",
+          "sha256": "8d2d8d7e4bdac8fd1bb15735994014899b689e2a587a27aac75e62a93b7931e3"
+        }
+      ]
     }
   ],
   "policy": {

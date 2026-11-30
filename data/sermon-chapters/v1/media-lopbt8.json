@@ -1,0 +1,456 @@
+{
+  "schemaVersion": "cgbc-sermon-chapter-markers-v1",
+  "kind": "DERIVED_SERMON_CHAPTER_NAVIGATION_NOT_CANONICAL_MEANING",
+  "status": "EXPORT_READY_PLAYER_INTEGRATION_NOT_VERIFIED",
+  "source": {
+    "sermonStableId": "media-lopbt8",
+    "sermonDate": "2026-11-29",
+    "canonicalSourceRepository": "joelpsadler/CGBC-Sermon-Player",
+    "canonicalInfoMapPath": "knowledge/2026/2026-11-29_the-impact-of-the-gospel-in-relationships-pt-13-overcoming-evil-with-good.json",
+    "canonicalInfoMapSha256": "a72a42b4642a7c09a4368ad3a67ca55761822894fb660ebea1ce77c014baf625",
+    "sourceTimeClock": "ORIGINAL_SRT"
+  },
+  "media": {
+    "audioAvailable": true,
+    "videoAvailable": true,
+    "audioSourceUrl": "https://mcdn.podbean.com/mf/web/izgi7cfz5kpd6mkh/26_11_29_S.mp3",
+    "videoSourceUrl": "https://www.youtube.com/watch?v=L2b-OWsJWcI",
+    "youtubeId": "L2b-OWsJWcI",
+    "durationSeconds": 2091.599
+  },
+  "adapter": {
+    "resolutionStatus": "ADAPTER_NOT_VERIFIED",
+    "playerBaseUrl": null,
+    "verifiedPlayerSourceBlob": null
+  },
+  "chapters": [
+    {
+      "id": "media-lopbt8.ch01",
+      "order": 1,
+      "title": "Opening: living what we believe",
+      "startSeconds": 1.266,
+      "endSeconds": 80.099,
+      "startCueId": "1",
+      "endCueId": "26",
+      "scriptureScopes": [
+        "Romans 12:1–2"
+      ],
+      "nodeRefs": [
+        "media-lopbt8.n001"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch01",
+            "startSeconds": 1.266,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch01",
+            "startSeconds": 1.266,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-lopbt8.ch02",
+      "order": 2,
+      "title": "Renewed thinking and obedience",
+      "startSeconds": 80.166,
+      "endSeconds": 451.733,
+      "startCueId": "27",
+      "endCueId": "193",
+      "scriptureScopes": [
+        "Romans 12:1–2"
+      ],
+      "nodeRefs": [
+        "media-lopbt8.n002"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch02",
+            "startSeconds": 80.166,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch02",
+            "startSeconds": 80.166,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-lopbt8.ch03",
+      "order": 3,
+      "title": "One body, sincere love and peace",
+      "startSeconds": 452.699,
+      "endSeconds": 557.883,
+      "startCueId": "194",
+      "endCueId": "230",
+      "scriptureScopes": [
+        "Romans 12:4–5",
+        "Romans 12:9–18"
+      ],
+      "nodeRefs": [
+        "media-lopbt8.n003",
+        "media-lopbt8.n004"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch03",
+            "startSeconds": 452.699,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch03",
+            "startSeconds": 452.699,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-lopbt8.ch04",
+      "order": 4,
+      "title": "Reading Romans 12:19–21 and the desire for revenge",
+      "startSeconds": 558.066,
+      "endSeconds": 779.95,
+      "startCueId": "231",
+      "endCueId": "311",
+      "scriptureScopes": [
+        "Romans 12:19–21"
+      ],
+      "nodeRefs": [
+        "media-lopbt8.n016"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch04",
+            "startSeconds": 558.066,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch04",
+            "startSeconds": 558.066,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-lopbt8.ch05",
+      "order": 5,
+      "title": "Leave vengeance to God",
+      "startSeconds": 781.799,
+      "endSeconds": 924.0,
+      "startCueId": "312",
+      "endCueId": "361",
+      "scriptureScopes": [
+        "Romans 12:19"
+      ],
+      "nodeRefs": [
+        "media-lopbt8.n005",
+        "media-lopbt8.n006",
+        "media-lopbt8.n015",
+        "media-lopbt8.n016"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch05",
+            "startSeconds": 781.799,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch05",
+            "startSeconds": 781.799,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-lopbt8.ch06",
+      "order": 6,
+      "title": "Restrain human anger",
+      "startSeconds": 924.666,
+      "endSeconds": 1301.65,
+      "startCueId": "362",
+      "endCueId": "510",
+      "scriptureScopes": [
+        "Ephesians 4:26–27",
+        "James 1:19–20"
+      ],
+      "nodeRefs": [
+        "media-lopbt8.n005",
+        "media-lopbt8.n007",
+        "media-lopbt8.n008",
+        "media-lopbt8.n017"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch06",
+            "startSeconds": 924.666,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch06",
+            "startSeconds": 924.666,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-lopbt8.ch07",
+      "order": 7,
+      "title": "Trust God with hurt and judgment",
+      "startSeconds": 1302.733,
+      "endSeconds": 1498.016,
+      "startCueId": "511",
+      "endCueId": "579",
+      "scriptureScopes": [
+        "Romans 12:19",
+        "Proverbs 20:22"
+      ],
+      "nodeRefs": [
+        "media-lopbt8.n005",
+        "media-lopbt8.n010",
+        "media-lopbt8.n018"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch07",
+            "startSeconds": 1302.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch07",
+            "startSeconds": 1302.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-lopbt8.ch08",
+      "order": 8,
+      "title": "Kindness protects our witness",
+      "startSeconds": 1498.15,
+      "endSeconds": 1689.416,
+      "startCueId": "580",
+      "endCueId": "648",
+      "scriptureScopes": [
+        "Romans 12:20",
+        "Proverbs 25:21–22"
+      ],
+      "nodeRefs": [
+        "media-lopbt8.n005",
+        "media-lopbt8.n011",
+        "media-lopbt8.n012"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch08",
+            "startSeconds": 1498.15,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch08",
+            "startSeconds": 1498.15,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-lopbt8.ch09",
+      "order": 9,
+      "title": "Forgive as Christ forgave us",
+      "startSeconds": 1691.95,
+      "endSeconds": 1730.816,
+      "startCueId": "649",
+      "endCueId": "660",
+      "scriptureScopes": [
+        "Ephesians 4:32"
+      ],
+      "nodeRefs": [
+        "media-lopbt8.n011",
+        "media-lopbt8.n013"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch09",
+            "startSeconds": 1691.95,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch09",
+            "startSeconds": 1691.95,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-lopbt8.ch10",
+      "order": 10,
+      "title": "Overcome evil with good",
+      "startSeconds": 1730.833,
+      "endSeconds": 2091.599,
+      "startCueId": "661",
+      "endCueId": "777",
+      "scriptureScopes": [
+        "Romans 12:21"
+      ],
+      "nodeRefs": [
+        "media-lopbt8.n014",
+        "media-lopbt8.n019",
+        "media-lopbt8.n020"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch10",
+            "startSeconds": 1730.833,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-lopbt8",
+            "chapterId": "media-lopbt8.ch10",
+            "startSeconds": 1730.833,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    }
+  ]
+}

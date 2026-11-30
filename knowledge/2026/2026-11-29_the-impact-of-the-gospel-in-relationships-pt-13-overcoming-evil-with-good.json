@@ -1,0 +1,4334 @@
+{
+  "buildProvenance": {
+    "buildMode": "WEEKLY_NEW_SERMON",
+    "builtAt": "2026-11-30T05:24:40.256596+00:00",
+    "freshEvidenceAttestation": {
+      "independentInterpretationRecordedBeforeCommentary": true,
+      "priorGeneratedResearchExcluded": true,
+      "qaComparedOnlyAfterFreeze": true
+    },
+    "githubMain": "16c8ce4a3d220351940fac3f97bfc9bdb06d2302",
+    "governingReferences": [
+      "00_START_HERE.md",
+      "SPP_WEEKLY_EXECUTION_GATES.md",
+      "SPP_OPERATING_STANDARD.md"
+    ],
+    "researchStandard": "SPP_SINGLE_PASS",
+    "validationStatus": "PASSED"
+  },
+  "conceptRegistryRef": {
+    "path": "knowledge/CGBC_CONCEPT_REGISTRY_v2.json",
+    "registryStateAtBuild": "ACTIVE",
+    "registryVersion": "2.0",
+    "schemaPath": "knowledge/CGBC_CONCEPT_REGISTRY_SCHEMA_v2.json"
+  },
+  "discover": [
+    {
+      "id": "media-lopbt8.d01",
+      "question": "Why is refusing revenge a sign of strength?",
+      "answer": "It takes faith to entrust justice to God instead of substituting our imperfect anger for His righteous judgment.",
+      "nodeRefs": [
+        "media-lopbt8.n005"
+      ],
+      "scripture": [
+        "Romans 12:19"
+      ],
+      "start": 782.35
+    },
+    {
+      "id": "media-lopbt8.d02",
+      "question": "Can justified anger still lead to sin?",
+      "answer": "Yes. Even anger over a real wrong must be restrained rather than allowed to become resentment, malice, or slander.",
+      "nodeRefs": [
+        "media-lopbt8.n007"
+      ],
+      "scripture": [
+        "Ephesians 4:26–27"
+      ],
+      "start": 897.85
+    },
+    {
+      "id": "media-lopbt8.d03",
+      "question": "What can genuine kindness do that revenge cannot?",
+      "answer": "It meets a real need, protects our witness, and can awaken another person’s conscience. It must not be disguised hostility.",
+      "nodeRefs": [
+        "media-lopbt8.n011"
+      ],
+      "scripture": [
+        "Romans 12:20"
+      ],
+      "start": 1498.15
+    },
+    {
+      "id": "media-lopbt8.d04",
+      "question": "How can we overcome evil in ordinary life?",
+      "answer": "Choose obedience and goodness one decision at a time, rather than allowing bitterness to determine our conduct.",
+      "nodeRefs": [
+        "media-lopbt8.n014"
+      ],
+      "scripture": [
+        "Romans 12:21"
+      ],
+      "start": 1741.2
+    }
+  ],
+  "editorialFlags": [
+    "ORIGINAL_SLIDES_UNAVAILABLE",
+    "MEDIA_CLOCK_SYNC_NOT_VERIFIED",
+    "INDEPENDENT_MORPHOLOGY_NOT_MATERIALIZED_IN_LOCKED_RESEARCH",
+    "SOTW_HISTORICAL_WITNESS_PAYLOAD_NOT_MATERIALIZED_IN_LOCKED_RESEARCH"
+  ],
+  "generatedAt": "2026-11-30T05:24:40.256568+00:00",
+  "implementation": {
+    "canonicalPath": "knowledge/2026/2026-11-29_the-impact-of-the-gospel-in-relationships-pt-13-overcoming-evil-with-good.json",
+    "schemaPath": "knowledge/CGBC_INFO_MAP_SCHEMA_v3_0.json",
+    "sourceArchivePath": "Sermon Source Archive/2026/11_29_26/",
+    "validationRulesPath": "knowledge/CGBC_INFO_MAP_VALIDATION_RULES_v3_0.md"
+  },
+  "nodes": [
+    {
+      "id": "media-lopbt8.n001",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "The gospel changes relationships",
+      "text": "Paul closes the chapter by showing us how a transformed life responds to wrongdoing. We pursue peace as far as it depends on us, entrust vengeance to God, and meet an enemy's needs with genuine goodness. Personal revenge risks making us overcome by the evil we oppose, and our witness is at stake. Living as a sacrifice means choosing to honor God day by day, even when obedience is difficult.",
+      "audiences": [
+        "author",
+        "discover",
+        "search"
+      ],
+      "sourceRefs": [
+        "src-original-srt"
+      ],
+      "segmentIndexes": [
+        15,
+        19,
+        22,
+        35,
+        36,
+        51,
+        75,
+        81,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        225,
+        228,
+        230,
+        320,
+        580,
+        663,
+        665,
+        671,
+        672,
+        721,
+        723,
+        748,
+        749,
+        750
+      ],
+      "scripture": [
+        "Romans 12:1–21"
+      ],
+      "concepts": [
+        {
+          "conceptId": "cgbc-grace",
+          "significance": "supporting"
+        },
+        {
+          "conceptId": "cgbc-service",
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-lopbt8.n002",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Renewed thinking and embodied worship",
+      "text": "If we are going to change the way we act, we have to change the way we think. Paul appeals to the mercies of God and calls us to offer our lives to Him in worship. Our minds must be renewed rather than shaped by the world.\n\nHow we view the things of God directs how we live them out. We cannot fit Scripture around our lives; our lives must be brought into line with Scripture. How can we spend years among believers and still serve no one but ourselves?\n\nFreedom in Christ is not a license to sin, and obedience is not an attempt to earn salvation. A renewed mind is seen in our willingness to do the difficult things God calls us to do, including how we treat others.",
+      "start": 80.166,
+      "end": 349.916,
+      "segmentIndexes": [
+        27,
+        35,
+        36,
+        44,
+        51,
+        74,
+        75,
+        81,
+        82,
+        85,
+        86,
+        134
+      ],
+      "scripture": [
+        "Romans 12:1–2"
+      ],
+      "audiences": [
+        "search",
+        "deepDive",
+        "author",
+        "discover"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "Renewed thinking and embodied worship"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "Romans 12:1–2",
+          "role": "cross-reference",
+          "functions": [
+            "explanation",
+            "application"
+          ],
+          "significance": "supporting"
+        }
+      ],
+      "concepts": [
+        {
+          "conceptId": "cgbc-grace",
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-lopbt8.n003",
+      "type": "observation",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Different gifts, one body",
+      "text": "Serving Jesus includes serving one another as members of the same body. Our differing gifts are given for building up the body of Christ.",
+      "start": 452.699,
+      "end": 482.883,
+      "segmentIndexes": [
+        194,
+        203
+      ],
+      "scripture": [
+        "Romans 12:4–5"
+      ],
+      "audiences": [
+        "search",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "Different gifts, one body"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "Romans 12:4–5",
+          "role": "cross-reference",
+          "functions": [
+            "context"
+          ],
+          "significance": "supporting"
+        }
+      ],
+      "concepts": [
+        {
+          "conceptId": "cgbc-service",
+          "significance": "primary"
+        }
+      ]
+    },
+    {
+      "id": "media-lopbt8.n004",
+      "type": "observation",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Sincere love, blessing and peace",
+      "text": "Romans 12 describes sincere love, devotion and humility, blessing instead of cursing, and peace as far as it depends on us. These earlier commands frame the last three verses.",
+      "start": 482.883,
+      "end": 557.883,
+      "segmentIndexes": [
+        204,
+        230
+      ],
+      "scripture": [
+        "Romans 12:9–18"
+      ],
+      "audiences": [
+        "search",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "Sincere love, blessing and peace"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "Romans 12:9–18",
+          "role": "cross-reference",
+          "functions": [
+            "context"
+          ],
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-lopbt8.n005",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Vengeance belongs to God",
+      "text": "Our culture celebrates revenge, but Paul tells us never to take our own. When we do, we put our imperfect wrath in the place of God's righteous judgment.\n\nLeaving room for God's wrath is submission, not a limitation on His power. Even when we have a proper reason to be angry, we must exercise restraint. Before we go overturning tables in someone else's life, we ought to deal with the sin in our own. What we call righteous indignation may be pride concealing our own faults.\n\nI know from experience how quickly anger can lead me to speak out of turn and take matters into my own hands. Nothing good came out of it. Trusting God with vengeance is not weakness. It takes strength to trust Him to do what He has promised. The wrong is real, and entrusting judgment to God does not remove the pain or need for justice. It means we refuse to make ourselves the instrument of personal payback.\n\nIf we have been born again, our identity is found in our heavenly Father, not in the hurt someone caused us. He knows what happened, and we can trust Him to handle vengeance in His own perfect way and timing.",
+      "start": 781.799,
+      "end": 1501.383,
+      "segmentIndexes": [
+        313,
+        315,
+        320,
+        322,
+        327,
+        332,
+        335,
+        336,
+        348,
+        350,
+        359,
+        402,
+        404,
+        415,
+        417,
+        507,
+        512,
+        516,
+        526,
+        529,
+        531,
+        532,
+        533,
+        542,
+        545,
+        546,
+        547,
+        564,
+        568,
+        570,
+        573,
+        576
+      ],
+      "scripture": [
+        "Romans 12:19"
+      ],
+      "audiences": [
+        "search",
+        "deepDive",
+        "author",
+        "discover"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "Vengeance belongs to God"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "Romans 12:19",
+          "role": "primary-text",
+          "functions": [
+            "explanation",
+            "application"
+          ],
+          "significance": "primary"
+        }
+      ],
+      "conceptCandidates": [
+        {
+          "label": "Entrusting divine justice",
+          "significance": "primary",
+          "candidateKey": "candidate.divine-justice",
+          "reason": "The central argument distinguishes God’s righteous judgment from imperfect personal retaliation."
+        }
+      ],
+      "doctrine": [
+        "Theology Proper"
+      ],
+      "teachingStance": "affirmed"
+    },
+    {
+      "id": "media-lopbt8.n006",
+      "type": "observation",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "The Lord’s promise of repayment",
+      "text": "The promise of divine repayment supplies the reason Paul forbids personal vengeance.",
+      "start": 811.333,
+      "end": 826.083,
+      "segmentIndexes": [
+        323,
+        326
+      ],
+      "scripture": [
+        "Deuteronomy 32:35"
+      ],
+      "audiences": [
+        "search",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "The Lord’s promise of repayment"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "Deuteronomy 32:35",
+          "role": "cross-reference",
+          "functions": [
+            "context"
+          ],
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-lopbt8.n007",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Anger under restraint",
+      "text": "Being angry is not always a sin, but having a proper reason to be angry does not make our gossip, slander, or lashing out right. Paul tells us not to sin in our anger, not to let it linger, and not to give the devil an opportunity. Even justified anger can become resentment and malice if we refuse to deal with it.\n\nJesus acted in perfect righteousness. We are called to become more like Him, but we are not Him. Before we claim righteous indignation and start turning over tables in other people's lives, we need to deal with the sin in our own. We must not use anger to cover up pride or excuse disobedience.",
+      "start": 924.666,
+      "end": 1080.65,
+      "segmentIndexes": [
+        350,
+        352,
+        356,
+        359,
+        362,
+        364,
+        368,
+        369,
+        370,
+        371,
+        374,
+        377,
+        378,
+        382,
+        383,
+        390,
+        395,
+        404,
+        415
+      ],
+      "scripture": [
+        "Ephesians 4:26–27"
+      ],
+      "audiences": [
+        "search",
+        "deepDive",
+        "author",
+        "discover"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "Anger under restraint"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "Ephesians 4:26–27",
+          "role": "cross-reference",
+          "functions": [
+            "explanation",
+            "application"
+          ],
+          "significance": "supporting"
+        }
+      ],
+      "conceptCandidates": [
+        {
+          "label": "Restraint of anger",
+          "significance": "primary",
+          "candidateKey": "candidate.anger-restraint",
+          "reason": "Jake explains the warning not to let anger become sinful or persist into malice."
+        }
+      ],
+      "doctrine": [
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed"
+    },
+    {
+      "id": "media-lopbt8.n008",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Listening, speaking, anger",
+      "text": "James puts listening before speaking and anger. How quickly we reverse that order! We get angry, speak before we have listened, and then justify our reaction. Human anger does not accomplish God's righteousness.\n\nI have seen this in my own life as a father. When I lash out over something insignificant, the person on the receiving end is not thinking about how much I love Jesus. They are experiencing my anger. What do our reactions communicate to those around us?\n\nHumility requires us to listen, slow down our speech, and restrain our anger rather than take matters into our own hands.",
+      "start": 1087.033,
+      "end": 1301.65,
+      "segmentIndexes": [
+        417,
+        418,
+        419,
+        421,
+        422,
+        424,
+        425,
+        427,
+        491,
+        493,
+        495,
+        496,
+        499,
+        501,
+        502,
+        505,
+        507,
+        526,
+        527
+      ],
+      "scripture": [
+        "James 1:19–20"
+      ],
+      "audiences": [
+        "search",
+        "deepDive",
+        "author",
+        "discover"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "Listening, speaking, anger"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "James 1:19–20",
+          "role": "cross-reference",
+          "functions": [
+            "explanation",
+            "application"
+          ],
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-lopbt8.n009",
+      "type": "observation",
+      "provenance": "INDEPENDENT BIBLICAL ANALYSIS",
+      "title": "Personal vengeance and public justice",
+      "text": "Jake emphasizes that entrusting vengeance to God does not eliminate the need for justice; Romans 13 is independent context, not a newly expounded text.",
+      "scripture": [
+        "Romans 13:1–4"
+      ],
+      "audiences": [
+        "search",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-locked-study"
+      ],
+      "topics": [
+        "Personal vengeance and public justice"
+      ]
+    },
+    {
+      "id": "media-lopbt8.n010",
+      "type": "observation",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Wait for the Lord",
+      "text": "Rather than seeking personal repayment, entrust judgment and its timing to God.",
+      "start": 1405.2,
+      "end": 1437.716,
+      "segmentIndexes": [
+        550,
+        561
+      ],
+      "scripture": [
+        "Proverbs 20:22"
+      ],
+      "audiences": [
+        "search",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "Wait for the Lord"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "Proverbs 20:22",
+          "role": "cross-reference",
+          "functions": [
+            "context"
+          ],
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-lopbt8.n011",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Genuine care for enemies",
+      "text": "Taking revenge hinders our witness. Paul draws from Proverbs to show us what to do instead: feed our hungry enemy and give drink to our thirsty enemy.\n\nWe lose sight of our testimony when we try to get others on our side against someone who wronged us. Nor are we to be kind to someone's face while tearing them down behind their back. God desires genuine goodness, not counterfeit kindness.\n\nWhat does it mean to heap burning coals on someone's head? Genuine generosity in the face of hostility can awaken a person's conscience and help them recognize the wrong they have done. Our goal is not to humiliate our enemy, but to point them to Christ. What a wonderful thing it would be for an enemy to become a brother or sister in the Lord!\n\nWe show others the forgiveness we have received by forgiving them, though they may seem undeserving. Neither did we deserve forgiveness. We cannot guarantee repentance, but kindness from a right heart can accomplish what revenge never could.",
+      "start": 1498.15,
+      "end": 1730.816,
+      "segmentIndexes": [
+        580,
+        581,
+        582,
+        586,
+        588,
+        591,
+        594,
+        595,
+        603,
+        605,
+        610,
+        611,
+        612,
+        614,
+        624,
+        629,
+        631,
+        632,
+        635,
+        636,
+        638,
+        639,
+        645,
+        646,
+        653,
+        655,
+        656,
+        657,
+        658
+      ],
+      "scripture": [
+        "Romans 12:20"
+      ],
+      "audiences": [
+        "search",
+        "deepDive",
+        "author",
+        "discover"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "Genuine care for enemies"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "Romans 12:20",
+          "role": "primary-text",
+          "functions": [
+            "explanation",
+            "application"
+          ],
+          "significance": "primary"
+        }
+      ],
+      "conceptCandidates": [
+        {
+          "label": "Sincere enemy-kindness",
+          "significance": "primary",
+          "candidateKey": "candidate.enemy-kindness",
+          "reason": "Jake contrasts genuine kindness that serves a real need with retaliation or hypocritical friendliness."
+        }
+      ],
+      "doctrine": [
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed"
+    },
+    {
+      "id": "media-lopbt8.n012",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Generosity exposes hostility",
+      "text": "Proverbs tells us to feed a hungry enemy and give water to a thirsty enemy. Paul brings this instruction into Romans 12. We are called not merely to refrain from evil, but to do real good for those who wrong us.\n\nThe Lord's reward is no reason to practice deceptive kindness. The burning coals can be understood in light of what genuine generosity accomplishes: it may awaken another person's conscience and open a door to repentance. Our desire should be that even our enemies turn to the Lord, not that they suffer at our hands.",
+      "start": 1532.283,
+      "end": 1660.75,
+      "segmentIndexes": [
+        591,
+        592,
+        593,
+        594,
+        611,
+        612,
+        613,
+        614,
+        632,
+        633,
+        635,
+        636,
+        637,
+        638,
+        639,
+        657
+      ],
+      "scripture": [
+        "Proverbs 25:21–22"
+      ],
+      "audiences": [
+        "search",
+        "deepDive",
+        "author",
+        "discover"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "Generosity exposes hostility"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "Proverbs 25:21–22",
+          "role": "cross-reference",
+          "functions": [
+            "explanation",
+            "application"
+          ],
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-lopbt8.n013",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Christ-grounded forgiveness",
+      "text": "Paul calls us to be kind, tenderhearted, and forgiving because God in Christ has forgiven us. We can forgive those who seem undeserving because neither did we deserve the forgiveness we received through Jesus Christ.\n\nOur goal, even with an enemy, should be to point that person to Christ. Genuine kindness and forgiveness may awaken a conscience and lead toward repentance in a way that revenge never could. We cannot control their response, but we can faithfully represent our Savior.",
+      "start": 1691.95,
+      "end": 1722.483,
+      "segmentIndexes": [
+        645,
+        646,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658
+      ],
+      "scripture": [
+        "Ephesians 4:32"
+      ],
+      "audiences": [
+        "search",
+        "deepDive",
+        "author",
+        "discover"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "Christ-grounded forgiveness"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "Ephesians 4:32",
+          "role": "cross-reference",
+          "functions": [
+            "explanation",
+            "application"
+          ],
+          "significance": "supporting"
+        }
+      ],
+      "conceptCandidates": [
+        {
+          "label": "Forgiving as forgiven",
+          "significance": "primary",
+          "candidateKey": "candidate.forgiveness",
+          "reason": "Jake explains the believer’s forgiveness of others in light of forgiveness received in Christ."
+        }
+      ],
+      "doctrine": [
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed"
+    },
+    {
+      "id": "media-lopbt8.n014",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Overcome evil with good",
+      "text": "When we devote ourselves to getting even, we are overcome by the very evil we oppose. Paul calls us instead to overcome evil with good. Why perpetuate pain and suffering when we can allow God to work what is right through us?\n\nWe live this out one decision at a time. God sees the anger we may hide from others, and He wants to help us. We must renew our thinking according to His Word. It is often easier to serve the Lord with excitement for a moment than to remain consistent over a lifetime. May we be overwhelmed not merely by the responsibility of the Christian life, but by its immense blessing. We are not perfect, but we know the One who is. May we strive for Him.\n\nThe hurt someone caused is real, but bitterness continues to hurt us. Ask whether our response draws people closer to God or further from Him. Even if that person is appropriately no longer in our lives, we can bring our hearts before the Lord and allow Him to help us overcome evil with good.",
+      "start": 1730.833,
+      "end": 2091.599,
+      "segmentIndexes": [
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        671,
+        672,
+        683,
+        685,
+        686,
+        691,
+        693,
+        694,
+        695,
+        716,
+        721,
+        723,
+        725,
+        742,
+        743,
+        745,
+        746,
+        748,
+        749,
+        750,
+        751,
+        752,
+        755,
+        757,
+        759,
+        761,
+        762,
+        763,
+        764,
+        765
+      ],
+      "scripture": [
+        "Romans 12:21"
+      ],
+      "audiences": [
+        "search",
+        "deepDive",
+        "author",
+        "discover"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-locked-study"
+      ],
+      "topics": [
+        "Overcome evil with good"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "Romans 12:21",
+          "role": "primary-text",
+          "functions": [
+            "explanation",
+            "application"
+          ],
+          "significance": "primary"
+        }
+      ],
+      "conceptCandidates": [
+        {
+          "label": "Overcoming evil with good",
+          "significance": "primary",
+          "candidateKey": "candidate.overcome-evil-with-good",
+          "reason": "Jake explains how revenge can reproduce evil and how daily faithfulness resists it."
+        }
+      ],
+      "doctrine": [
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed"
+    },
+    {
+      "id": "media-lopbt8.n015",
+      "type": "definition",
+      "definedTerm": "Revenge",
+      "title": "Revenge as personal retribution",
+      "text": "Jake describes revenge as seeking vindication or retribution for a wrong. He uses this to contrast personal repayment with entrusting judgment to God. The named Lexham source in his notes is not independently verified in this sealed research; no Greek parsing is asserted.",
+      "provenance": "PASTOR RESOURCE / EXTERNAL SUPPORT",
+      "start": 782.35,
+      "end": 791.7,
+      "segmentIndexes": [
+        313,
+        314,
+        315
+      ],
+      "scripture": [
+        "Romans 12:19"
+      ],
+      "audiences": [
+        "deepDive",
+        "search"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1",
+        "src-locked-study",
+        "src-cited-lexham"
+      ]
+    },
+    {
+      "id": "media-lopbt8.n016",
+      "title": "Popular revenge narratives",
+      "type": "illustration",
+      "illustrationOrigin": "external-source",
+      "illustrationForm": "example",
+      "text": "Jake uses a familiar film to show how people can celebrate personal revenge because they recognize an injustice. No film dialogue is reproduced.",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "start": 709.799,
+      "end": 783.899,
+      "segmentIndexes": [
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313
+      ],
+      "scripture": [
+        "Romans 12:19"
+      ],
+      "audiences": [
+        "search",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-cited-gladiator"
+      ]
+    },
+    {
+      "id": "media-lopbt8.n017",
+      "title": "Anger in ordinary family life",
+      "type": "illustration",
+      "illustrationOrigin": "personal",
+      "illustrationForm": "testimony",
+      "text": "Jake describes regretting an angry response in a minor family situation; his point is that an angry reaction communicates anger rather than godliness. Family identifying details are withheld.",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "start": 1242.666,
+      "end": 1301.65,
+      "segmentIndexes": [
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510
+      ],
+      "scripture": [
+        "Romans 12:19"
+      ],
+      "audiences": [
+        "search",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt"
+      ]
+    },
+    {
+      "id": "media-lopbt8.n018",
+      "title": "Learning restraint through experience",
+      "type": "illustration",
+      "illustrationOrigin": "personal",
+      "illustrationForm": "testimony",
+      "text": "Jake recounts his own tendency to lash out when younger and earlier in ministry; he says uncontrolled anger accomplished nothing good and grieved the Spirit.",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "start": 1302.733,
+      "end": 1358.95,
+      "segmentIndexes": [
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530
+      ],
+      "scripture": [
+        "Romans 12:19"
+      ],
+      "audiences": [
+        "search",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt"
+      ]
+    },
+    {
+      "id": "media-lopbt8.n019",
+      "title": "Faithfulness in small decisions",
+      "type": "illustration",
+      "illustrationOrigin": "external-source",
+      "illustrationForm": "example",
+      "text": "Jake uses an attributed illustration contrasting a dramatic act of sacrifice with sustained everyday obedience. Third-party wording is withheld.",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "start": 1847.483,
+      "end": 1907.283,
+      "segmentIndexes": [
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716
+      ],
+      "scripture": [
+        "Romans 12:21"
+      ],
+      "audiences": [
+        "search",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-cited-larson"
+      ]
+    },
+    {
+      "id": "media-lopbt8.n020",
+      "title": "Maintain the course",
+      "type": "illustration",
+      "illustrationOrigin": "personal",
+      "illustrationForm": "testimony",
+      "text": "Jake draws on an exercise illustration to explain the difference between momentary intensity and perseverance on the chosen course.",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "start": 1953.983,
+      "end": 2002.683,
+      "segmentIndexes": [
+        730,
+        731,
+        732,
+        733,
+        734,
+        735,
+        736,
+        737,
+        738,
+        739,
+        740,
+        741,
+        742,
+        743,
+        744,
+        745
+      ],
+      "scripture": [
+        "Romans 12:21"
+      ],
+      "audiences": [
+        "search",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt"
+      ]
+    }
+  ],
+  "passageResearch": {
+    "freshEvidenceAttestation": {
+      "independentInterpretationRecordedBeforeCommentary": true,
+      "priorGeneratedResearchExcluded": true,
+      "qaComparedOnlyAfterFreeze": true
+    },
+    "localFactualRecords": [],
+    "profile": "CGBC_PASSAGE_RESEARCH_3_0",
+    "quoteCandidates": [],
+    "records": [
+      {
+        "id": "media-lopbt8.pr.renewal",
+        "reference": "Romans 12:1–2",
+        "contextReference": "Romans 12:1–21",
+        "nodeRefs": [
+          "media-lopbt8.n002"
+        ],
+        "jake": {
+          "treatment": "explained",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 27,
+              "start": 80.166,
+              "end": 81.599,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 35,
+              "start": 103.799,
+              "end": 104.516,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 36,
+              "start": 104.766,
+              "end": 108.066,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 44,
+              "start": 126.849,
+              "end": 129.183,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 51,
+              "start": 144.9,
+              "end": 147.949,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 74,
+              "start": 198.133,
+              "end": 200.533,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 75,
+              "start": 201.0,
+              "end": 204.05,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 81,
+              "start": 216.9,
+              "end": 217.966,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 82,
+              "start": 218.05,
+              "end": 218.516,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 85,
+              "start": 225.433,
+              "end": 227.466,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 86,
+              "start": 227.583,
+              "end": 228.716,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 134,
+              "start": 332.949,
+              "end": 334.983,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "If we are going to change the way we act, we have to change the way we think. Paul appeals to the mercies of God and calls us to offer our lives to Him in worship. Our minds must be renewed rather than shaped by the world.\n\nHow we view the things of God directs how we live them out. We cannot fit Scripture around our lives; our lives must be brought into line with Scripture. How can we spend years among believers and still serve no one but ourselves?\n\nFreedom in Christ is not a license to sin, and obedience is not an attempt to earn salvation. A renewed mind is seen in our willingness to do the difficult things God calls us to do, including how we treat others.",
+          "faithfulSynthesis": {
+            "text": "If we are going to change the way we act, we have to change the way we think. Paul appeals to the mercies of God and calls us to offer our lives to Him in worship. Our minds must be renewed rather than shaped by the world.\n\nHow we view the things of God directs how we live them out. We cannot fit Scripture around our lives; our lives must be brought into line with Scripture. How can we spend years among believers and still serve no one but ourselves?\n\nFreedom in Christ is not a license to sin, and obedience is not an attempt to earn salvation. A renewed mind is seen in our willingness to do the difficult things God calls us to do, including how we treat others.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              27,
+              35,
+              36,
+              44,
+              51,
+              74,
+              75,
+              81,
+              82,
+              85,
+              86,
+              134
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Romans 12:1–21",
+          "provisionalInterpretation": "God’s mercies ground the ethical appeal; bodily offering and mind renewal establish the basis for obedience. Changed conduct flows from transformed thinking.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [
+            "No claim that outward obedience earns salvation."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "No claim that outward obedience earns salvation.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.body",
+        "reference": "Romans 12:4–5",
+        "contextReference": "Romans 12:1–8",
+        "nodeRefs": [
+          "media-lopbt8.n003"
+        ],
+        "jake": {
+          "treatment": "applied",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 194,
+              "start": 452.699,
+              "end": 455.699,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 203,
+              "start": 479.833,
+              "end": 482.883,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "Serving Jesus includes serving one another as members of the same body. Our differing gifts are given for building up the body of Christ.",
+          "faithfulSynthesis": {
+            "text": "Serving Jesus includes serving one another as members of the same body. Our differing gifts are given for building up the body of Christ.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              194,
+              203
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Romans 12:1–8",
+          "provisionalInterpretation": "Paul’s members-of-one-body image establishes mutual service; differences in function do not remove shared belonging.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [
+            "A short recap of previously taught gifts; not a new detailed passage exposition."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "A short recap of previously taught gifts; not a new detailed passage exposition.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.love",
+        "reference": "Romans 12:9–18",
+        "contextReference": "Romans 12:9–21",
+        "nodeRefs": [
+          "media-lopbt8.n004"
+        ],
+        "jake": {
+          "treatment": "referenced",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 204,
+              "start": 482.883,
+              "end": 486.483,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 230,
+              "start": 554.533,
+              "end": 557.883,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "Romans 12 describes sincere love, devotion and humility, blessing instead of cursing, and peace as far as it depends on us. These earlier commands frame the last three verses.",
+          "faithfulSynthesis": {
+            "text": "Romans 12 describes sincere love, devotion and humility, blessing instead of cursing, and peace as far as it depends on us. These earlier commands frame the last three verses.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              204,
+              230
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Romans 12:9–21",
+          "provisionalInterpretation": "Sincere love, blessing persecutors, refusing evil repayment and seeking peace where possible frame the following commands.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [
+            "Recap and Scripture reading rather than new full exposition."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "Recap and Scripture reading rather than new full exposition.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.vengeance",
+        "reference": "Romans 12:19",
+        "contextReference": "Romans 12:17–21",
+        "nodeRefs": [
+          "media-lopbt8.n005"
+        ],
+        "jake": {
+          "treatment": "interpreted",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 313,
+              "start": 782.35,
+              "end": 783.899,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 315,
+              "start": 788.583,
+              "end": 791.7,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 320,
+              "start": 803.649,
+              "end": 805.45,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 322,
+              "start": 807.549,
+              "end": 811.266,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 327,
+              "start": 826.75,
+              "end": 830.399,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 332,
+              "start": 840.299,
+              "end": 843.716,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 335,
+              "start": 849.133,
+              "end": 852.25,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 336,
+              "start": 852.25,
+              "end": 855.483,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 348,
+              "start": 893.533,
+              "end": 894.899,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 350,
+              "start": 897.85,
+              "end": 898.566,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 359,
+              "start": 917.466,
+              "end": 918.366,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 402,
+              "start": 1041.849,
+              "end": 1042.266,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 404,
+              "start": 1044.0,
+              "end": 1046.216,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 415,
+              "start": 1077.299,
+              "end": 1080.65,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 417,
+              "start": 1083.966,
+              "end": 1085.333,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 507,
+              "start": 1290.983,
+              "end": 1292.766,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 512,
+              "start": 1305.0,
+              "end": 1306.799,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 516,
+              "start": 1318.033,
+              "end": 1321.083,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 526,
+              "start": 1345.566,
+              "end": 1348.566,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 529,
+              "start": 1354.5,
+              "end": 1356.716,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 531,
+              "start": 1360.033,
+              "end": 1363.2,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 532,
+              "start": 1363.2,
+              "end": 1366.016,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 533,
+              "start": 1366.15,
+              "end": 1369.266,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 542,
+              "start": 1381.083,
+              "end": 1384.133,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 545,
+              "start": 1390.933,
+              "end": 1393.45,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 546,
+              "start": 1394.95,
+              "end": 1397.65,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 547,
+              "start": 1397.7,
+              "end": 1399.966,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 564,
+              "start": 1446.0,
+              "end": 1448.033,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 568,
+              "start": 1459.45,
+              "end": 1461.483,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 570,
+              "start": 1466.533,
+              "end": 1468.799,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 573,
+              "start": 1474.983,
+              "end": 1477.983,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 576,
+              "start": 1483.566,
+              "end": 1485.116,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "Our culture celebrates revenge, but Paul tells us never to take our own. When we do, we put our imperfect wrath in the place of God's righteous judgment.\n\nLeaving room for God's wrath is submission, not a limitation on His power. Even when we have a proper reason to be angry, we must exercise restraint. Before we go overturning tables in someone else's life, we ought to deal with the sin in our own. What we call righteous indignation may be pride concealing our own faults.\n\nI know from experience how quickly anger can lead me to speak out of turn and take matters into my own hands. Nothing good came out of it. Trusting God with vengeance is not weakness. It takes strength to trust Him to do what He has promised. The wrong is real, and entrusting judgment to God does not remove the pain or need for justice. It means we refuse to make ourselves the instrument of personal payback.\n\nIf we have been born again, our identity is found in our heavenly Father, not in the hurt someone caused us. He knows what happened, and we can trust Him to handle vengeance in His own perfect way and timing.",
+          "faithfulSynthesis": {
+            "text": "Our culture celebrates revenge, but Paul tells us never to take our own. When we do, we put our imperfect wrath in the place of God's righteous judgment.\n\nLeaving room for God's wrath is submission, not a limitation on His power. Even when we have a proper reason to be angry, we must exercise restraint. Before we go overturning tables in someone else's life, we ought to deal with the sin in our own. What we call righteous indignation may be pride concealing our own faults.\n\nI know from experience how quickly anger can lead me to speak out of turn and take matters into my own hands. Nothing good came out of it. Trusting God with vengeance is not weakness. It takes strength to trust Him to do what He has promised. The wrong is real, and entrusting judgment to God does not remove the pain or need for justice. It means we refuse to make ourselves the instrument of personal payback.\n\nIf we have been born again, our identity is found in our heavenly Father, not in the hurt someone caused us. He knows what happened, and we can trust Him to handle vengeance in His own perfect way and timing.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              313,
+              315,
+              320,
+              322,
+              327,
+              332,
+              335,
+              336,
+              348,
+              350,
+              359,
+              402,
+              404,
+              415,
+              417,
+              507,
+              512,
+              516,
+              526,
+              529,
+              531,
+              532,
+              533,
+              542,
+              545,
+              546,
+              547,
+              564,
+              568,
+              570,
+              573,
+              576
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Romans 12:17–21",
+          "provisionalInterpretation": "Paul prohibits private retaliation and appeals to divine repayment. Leaving room for divine wrath does not limit God’s sovereignty. Injury and justice remain real; the prohibition does not forbid protection of victims or proper public justice.",
+          "evidenceSupport": "QUALIFIED",
+          "keyWords": [],
+          "textualIssues": [
+            "Jake’s statement that an offender sins against God must not deny actual sin against another person. The reported lexicon sense is retained as Jake’s teaching; independent Greek morphology was not locked."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [
+          {
+            "id": "media-lopbt8.pr.vengeance.rel01",
+            "question": "Paul cites the divine-vengeance claim to rule out private retaliation.",
+            "destination": {
+              "type": "scripture",
+              "reference": "DEU.32.35"
+            },
+            "fallbackSummary": "Paul cites the divine-vengeance claim to rule out private retaliation.",
+            "sourceEvidenceRefs": [
+              "src-locked-links"
+            ]
+          },
+          {
+            "id": "media-lopbt8.pr.vengeance.rel03",
+            "question": "Personal nonretaliation is distinguished from public governing justice.",
+            "destination": {
+              "type": "scripture",
+              "reference": "ROM.13.1-4"
+            },
+            "fallbackSummary": "Personal nonretaliation is distinguished from public governing justice.",
+            "sourceEvidenceRefs": [
+              "src-locked-links"
+            ]
+          },
+          {
+            "id": "media-lopbt8.pr.vengeance.rel04",
+            "question": "Waiting for the Lord opposes taking repayment into one’s own hands.",
+            "destination": {
+              "type": "scripture",
+              "reference": "PRO.20.22"
+            },
+            "fallbackSummary": "Waiting for the Lord opposes taking repayment into one’s own hands.",
+            "sourceEvidenceRefs": [
+              "src-locked-links"
+            ]
+          },
+          {
+            "id": "media-lopbt8.pr.vengeance.rel05",
+            "question": "Human anger does not accomplish divine righteousness.",
+            "destination": {
+              "type": "scripture",
+              "reference": "JAS.1.19-20"
+            },
+            "fallbackSummary": "Human anger does not accomplish divine righteousness.",
+            "sourceEvidenceRefs": [
+              "src-locked-links"
+            ]
+          },
+          {
+            "id": "media-lopbt8.pr.vengeance.rel06",
+            "question": "Anger must not become sinful or persist unchecked.",
+            "destination": {
+              "type": "scripture",
+              "reference": "EPH.4.26-27"
+            },
+            "fallbackSummary": "Anger must not become sinful or persist unchecked.",
+            "sourceEvidenceRefs": [
+              "src-locked-links"
+            ]
+          }
+        ],
+        "reviewGates": [
+          {
+            "issue": "Jake’s statement that an offender sins against God must not deny actual sin against another person. The reported lexicon sense is retained as Jake’s teaching; independent Greek morphology was not locked.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "QUALIFIED",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.deut",
+        "reference": "Deuteronomy 32:35",
+        "contextReference": "Romans 12:19; Deuteronomy 32:35",
+        "nodeRefs": [
+          "media-lopbt8.n006"
+        ],
+        "jake": {
+          "treatment": "referenced",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 323,
+              "start": 811.333,
+              "end": 812.883,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 326,
+              "start": 822.549,
+              "end": 826.083,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ]
+        },
+        "independentStudy": {
+          "literaryContext": "Romans 12:19; Deuteronomy 32:35",
+          "provisionalInterpretation": "Paul invokes the divine-vengeance claim to rule out private retaliation. Ultimate vindication belongs to God.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [
+            "Quoted through Romans; no distinct treatment of Deuteronomy’s historical setting."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "Quoted through Romans; no distinct treatment of Deuteronomy’s historical setting.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.anger",
+        "reference": "Ephesians 4:26–27",
+        "contextReference": "Ephesians 4:26–27; Romans 12:19",
+        "nodeRefs": [
+          "media-lopbt8.n007"
+        ],
+        "jake": {
+          "treatment": "explained",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 350,
+              "start": 897.85,
+              "end": 898.566,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 352,
+              "start": 903.25,
+              "end": 907.2,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 356,
+              "start": 911.233,
+              "end": 913.383,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 359,
+              "start": 917.466,
+              "end": 918.366,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 362,
+              "start": 924.666,
+              "end": 926.466,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 364,
+              "start": 929.7,
+              "end": 932.75,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 368,
+              "start": 941.283,
+              "end": 943.383,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 369,
+              "start": 944.533,
+              "end": 948.666,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 370,
+              "start": 948.666,
+              "end": 953.033,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 371,
+              "start": 953.883,
+              "end": 955.799,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 374,
+              "start": 960.483,
+              "end": 963.533,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 377,
+              "start": 970.2,
+              "end": 973.2,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 378,
+              "start": 973.2,
+              "end": 976.366,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 382,
+              "start": 983.883,
+              "end": 986.883,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 383,
+              "start": 986.883,
+              "end": 989.1,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 390,
+              "start": 1008.066,
+              "end": 1010.399,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 395,
+              "start": 1023.183,
+              "end": 1026.299,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 404,
+              "start": 1044.0,
+              "end": 1046.216,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 415,
+              "start": 1077.299,
+              "end": 1080.65,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "Being angry is not always a sin, but having a proper reason to be angry does not make our gossip, slander, or lashing out right. Paul tells us not to sin in our anger, not to let it linger, and not to give the devil an opportunity. Even justified anger can become resentment and malice if we refuse to deal with it.\n\nJesus acted in perfect righteousness. We are called to become more like Him, but we are not Him. Before we claim righteous indignation and start turning over tables in other people's lives, we need to deal with the sin in our own. We must not use anger to cover up pride or excuse disobedience.",
+          "faithfulSynthesis": {
+            "text": "Being angry is not always a sin, but having a proper reason to be angry does not make our gossip, slander, or lashing out right. Paul tells us not to sin in our anger, not to let it linger, and not to give the devil an opportunity. Even justified anger can become resentment and malice if we refuse to deal with it.\n\nJesus acted in perfect righteousness. We are called to become more like Him, but we are not Him. Before we claim righteous indignation and start turning over tables in other people's lives, we need to deal with the sin in our own. We must not use anger to cover up pride or excuse disobedience.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              350,
+              352,
+              356,
+              359,
+              362,
+              364,
+              368,
+              369,
+              370,
+              371,
+              374,
+              377,
+              378,
+              382,
+              383,
+              390,
+              395,
+              404,
+              415
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Ephesians 4:26–27; Romans 12:19",
+          "provisionalInterpretation": "Anger is not intrinsically sinful, but the passage warns against sin, prolonged anger and opportunity for the devil.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [
+            "Jake’s temple-cleansing illustration emphasizes Christ’s perfect righteousness; no claim about an independently verified number of temple clearings."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "Jake’s temple-cleansing illustration emphasizes Christ’s perfect righteousness; no claim about an independently verified number of temple clearings.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.james",
+        "reference": "James 1:19–20",
+        "contextReference": "James 1:19–20; Romans 12:19",
+        "nodeRefs": [
+          "media-lopbt8.n008"
+        ],
+        "jake": {
+          "treatment": "explained",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 417,
+              "start": 1083.966,
+              "end": 1085.333,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 418,
+              "start": 1087.033,
+              "end": 1089.783,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 419,
+              "start": 1089.849,
+              "end": 1092.9,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 421,
+              "start": 1095.9,
+              "end": 1099.133,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 422,
+              "start": 1099.15,
+              "end": 1102.616,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 424,
+              "start": 1107.066,
+              "end": 1108.983,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 425,
+              "start": 1110.9,
+              "end": 1114.016,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 427,
+              "start": 1116.483,
+              "end": 1117.5,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 491,
+              "start": 1242.666,
+              "end": 1244.333,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 493,
+              "start": 1248.599,
+              "end": 1249.133,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 495,
+              "start": 1249.933,
+              "end": 1250.833,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 496,
+              "start": 1250.883,
+              "end": 1251.483,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 499,
+              "start": 1260.066,
+              "end": 1264.016,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 501,
+              "start": 1268.099,
+              "end": 1268.866,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 502,
+              "start": 1269.483,
+              "end": 1273.383,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 505,
+              "start": 1281.549,
+              "end": 1285.2,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 507,
+              "start": 1290.983,
+              "end": 1292.766,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 526,
+              "start": 1345.566,
+              "end": 1348.566,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 527,
+              "start": 1348.566,
+              "end": 1351.316,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "James puts listening before speaking and anger. How quickly we reverse that order! We get angry, speak before we have listened, and then justify our reaction. Human anger does not accomplish God's righteousness.\n\nI have seen this in my own life as a father. When I lash out over something insignificant, the person on the receiving end is not thinking about how much I love Jesus. They are experiencing my anger. What do our reactions communicate to those around us?\n\nHumility requires us to listen, slow down our speech, and restrain our anger rather than take matters into our own hands.",
+          "faithfulSynthesis": {
+            "text": "James puts listening before speaking and anger. How quickly we reverse that order! We get angry, speak before we have listened, and then justify our reaction. Human anger does not accomplish God's righteousness.\n\nI have seen this in my own life as a father. When I lash out over something insignificant, the person on the receiving end is not thinking about how much I love Jesus. They are experiencing my anger. What do our reactions communicate to those around us?\n\nHumility requires us to listen, slow down our speech, and restrain our anger rather than take matters into our own hands.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              417,
+              418,
+              419,
+              421,
+              422,
+              424,
+              425,
+              427,
+              491,
+              493,
+              495,
+              496,
+              499,
+              501,
+              502,
+              505,
+              507,
+              526,
+              527
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "James 1:19–20; Romans 12:19",
+          "provisionalInterpretation": "Quick hearing and slow speech/anger stand in contrast to human anger, which does not accomplish God’s righteousness.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [
+            "Personal example illustrates the difference; identifying family details are excluded from public prose."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "Personal example illustrates the difference; identifying family details are excluded from public prose.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.civil",
+        "reference": "Romans 13:1–4",
+        "contextReference": "Romans 12:17–21; Romans 13:1–4",
+        "nodeRefs": [
+          "media-lopbt8.n009"
+        ],
+        "jake": {
+          "treatment": "referenced",
+          "spokenEvidence": []
+        },
+        "independentStudy": {
+          "literaryContext": "Romans 12:17–21; Romans 13:1–4",
+          "provisionalInterpretation": "The locked independent study distinguishes public governing justice from personal retaliation.",
+          "evidenceSupport": "QUALIFIED",
+          "keyWords": [],
+          "textualIssues": [
+            "Independent contextual qualification only; not asserted as Jake’s distinct exposition of Romans 13."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-locked-study"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "Independent contextual qualification only; not asserted as Jake’s distinct exposition of Romans 13.",
+            "status": "QUALIFIED",
+            "action": "Independent qualification; do not attribute to a separate Jake exposition.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "QUALIFIED",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.wait",
+        "reference": "Proverbs 20:22",
+        "contextReference": "Proverbs 20:22; Romans 12:19",
+        "nodeRefs": [
+          "media-lopbt8.n010"
+        ],
+        "jake": {
+          "treatment": "referenced",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 550,
+              "start": 1405.2,
+              "end": 1408.5,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 561,
+              "start": 1435.75,
+              "end": 1437.716,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ]
+        },
+        "independentStudy": {
+          "literaryContext": "Proverbs 20:22; Romans 12:19",
+          "provisionalInterpretation": "Waiting for the Lord opposes announcing personal repayment.",
+          "evidenceSupport": "QUALIFIED",
+          "keyWords": [],
+          "textualIssues": [
+            "Reference appears in Jake’s use of a proprietary study-software explanation; no standalone exposition of the proverb or public reproduction of that explanation."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "Reference appears in Jake’s use of a proprietary study-software explanation; no standalone exposition of the proverb or public reproduction of that explanation.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "QUALIFIED",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.enemy",
+        "reference": "Romans 12:20",
+        "contextReference": "Romans 12:17–21; Proverbs 25:21–22",
+        "nodeRefs": [
+          "media-lopbt8.n011"
+        ],
+        "jake": {
+          "treatment": "interpreted",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 580,
+              "start": 1498.15,
+              "end": 1501.383,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 581,
+              "start": 1503.0,
+              "end": 1506.533,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 582,
+              "start": 1506.599,
+              "end": 1509.716,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 586,
+              "start": 1518.25,
+              "end": 1519.383,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 588,
+              "start": 1521.433,
+              "end": 1524.849,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 591,
+              "start": 1532.283,
+              "end": 1535.583,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 594,
+              "start": 1541.583,
+              "end": 1543.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 595,
+              "start": 1544.533,
+              "end": 1548.666,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 603,
+              "start": 1565.099,
+              "end": 1568.033,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 605,
+              "start": 1571.233,
+              "end": 1571.65,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 610,
+              "start": 1583.049,
+              "end": 1585.316,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 611,
+              "start": 1587.133,
+              "end": 1591.15,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 612,
+              "start": 1592.7,
+              "end": 1596.716,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 614,
+              "start": 1600.083,
+              "end": 1601.933,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 624,
+              "start": 1622.4,
+              "end": 1624.5,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 629,
+              "start": 1629.233,
+              "end": 1630.2,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 631,
+              "start": 1632.666,
+              "end": 1633.683,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 632,
+              "start": 1633.75,
+              "end": 1634.4,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 635,
+              "start": 1641.849,
+              "end": 1646.099,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 636,
+              "start": 1646.099,
+              "end": 1647.416,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 638,
+              "start": 1655.233,
+              "end": 1658.233,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 639,
+              "start": 1658.233,
+              "end": 1660.75,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 645,
+              "start": 1678.033,
+              "end": 1678.933,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 646,
+              "start": 1682.283,
+              "end": 1683.9,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 653,
+              "start": 1703.883,
+              "end": 1707.0,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 655,
+              "start": 1709.766,
+              "end": 1710.066,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 656,
+              "start": 1710.599,
+              "end": 1712.45,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 657,
+              "start": 1715.533,
+              "end": 1719.133,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 658,
+              "start": 1720.45,
+              "end": 1722.483,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "Taking revenge hinders our witness. Paul draws from Proverbs to show us what to do instead: feed our hungry enemy and give drink to our thirsty enemy.\n\nWe lose sight of our testimony when we try to get others on our side against someone who wronged us. Nor are we to be kind to someone's face while tearing them down behind their back. God desires genuine goodness, not counterfeit kindness.\n\nWhat does it mean to heap burning coals on someone's head? Genuine generosity in the face of hostility can awaken a person's conscience and help them recognize the wrong they have done. Our goal is not to humiliate our enemy, but to point them to Christ. What a wonderful thing it would be for an enemy to become a brother or sister in the Lord!\n\nWe show others the forgiveness we have received by forgiving them, though they may seem undeserving. Neither did we deserve forgiveness. We cannot guarantee repentance, but kindness from a right heart can accomplish what revenge never could.",
+          "faithfulSynthesis": {
+            "text": "Taking revenge hinders our witness. Paul draws from Proverbs to show us what to do instead: feed our hungry enemy and give drink to our thirsty enemy.\n\nWe lose sight of our testimony when we try to get others on our side against someone who wronged us. Nor are we to be kind to someone's face while tearing them down behind their back. God desires genuine goodness, not counterfeit kindness.\n\nWhat does it mean to heap burning coals on someone's head? Genuine generosity in the face of hostility can awaken a person's conscience and help them recognize the wrong they have done. Our goal is not to humiliate our enemy, but to point them to Christ. What a wonderful thing it would be for an enemy to become a brother or sister in the Lord!\n\nWe show others the forgiveness we have received by forgiving them, though they may seem undeserving. Neither did we deserve forgiveness. We cannot guarantee repentance, but kindness from a right heart can accomplish what revenge never could.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              580,
+              581,
+              582,
+              586,
+              588,
+              591,
+              594,
+              595,
+              603,
+              605,
+              610,
+              611,
+              612,
+              614,
+              624,
+              629,
+              631,
+              632,
+              635,
+              636,
+              638,
+              639,
+              645,
+              646,
+              653,
+              655,
+              656,
+              657,
+              658
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Romans 12:17–21; Proverbs 25:21–22",
+          "provisionalInterpretation": "Paul quotes Proverbs’ command to provide actual food and drink. Enemy-kindness is an active alternative to revenge, not deceptive harm.",
+          "evidenceSupport": "QUALIFIED",
+          "keyWords": [],
+          "textualIssues": [
+            "The coals image is debated; conscience and possible repentance are Jake’s reading, not a verified exclusive historical explanation or guarantee."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [
+          {
+            "id": "media-lopbt8.pr.enemy.rel02",
+            "question": "Paul quotes the wisdom instruction to meet an enemy’s hunger and thirst.",
+            "destination": {
+              "type": "scripture",
+              "reference": "PRO.25.21-22"
+            },
+            "fallbackSummary": "Paul quotes the wisdom instruction to meet an enemy’s hunger and thirst.",
+            "sourceEvidenceRefs": [
+              "src-locked-links"
+            ]
+          },
+          {
+            "id": "media-lopbt8.pr.enemy.rel07",
+            "question": "Christ-grounded forgiveness motivates sincere enemy-kindness.",
+            "destination": {
+              "type": "scripture",
+              "reference": "EPH.4.32"
+            },
+            "fallbackSummary": "Christ-grounded forgiveness motivates sincere enemy-kindness.",
+            "sourceEvidenceRefs": [
+              "src-locked-links"
+            ]
+          }
+        ],
+        "reviewGates": [
+          {
+            "issue": "The coals image is debated; conscience and possible repentance are Jake’s reading, not a verified exclusive historical explanation or guarantee.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "QUALIFIED",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.proverbs",
+        "reference": "Proverbs 25:21–22",
+        "contextReference": "Proverbs 25:21–22; Romans 12:20",
+        "nodeRefs": [
+          "media-lopbt8.n012"
+        ],
+        "jake": {
+          "treatment": "explained",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 591,
+              "start": 1532.283,
+              "end": 1535.583,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 592,
+              "start": 1535.583,
+              "end": 1538.583,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 593,
+              "start": 1538.583,
+              "end": 1541.583,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 594,
+              "start": 1541.583,
+              "end": 1543.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 611,
+              "start": 1587.133,
+              "end": 1591.15,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 612,
+              "start": 1592.7,
+              "end": 1596.716,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 613,
+              "start": 1597.866,
+              "end": 1600.016,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 614,
+              "start": 1600.083,
+              "end": 1601.933,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 632,
+              "start": 1633.75,
+              "end": 1634.4,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 633,
+              "start": 1634.7,
+              "end": 1637.816,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 635,
+              "start": 1641.849,
+              "end": 1646.099,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 636,
+              "start": 1646.099,
+              "end": 1647.416,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 637,
+              "start": 1649.049,
+              "end": 1653.183,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 638,
+              "start": 1655.233,
+              "end": 1658.233,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 639,
+              "start": 1658.233,
+              "end": 1660.75,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 657,
+              "start": 1715.533,
+              "end": 1719.133,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "Proverbs tells us to feed a hungry enemy and give water to a thirsty enemy. Paul brings this instruction into Romans 12. We are called not merely to refrain from evil, but to do real good for those who wrong us.\n\nThe Lord's reward is no reason to practice deceptive kindness. The burning coals can be understood in light of what genuine generosity accomplishes: it may awaken another person's conscience and open a door to repentance. Our desire should be that even our enemies turn to the Lord, not that they suffer at our hands.",
+          "faithfulSynthesis": {
+            "text": "Proverbs tells us to feed a hungry enemy and give water to a thirsty enemy. Paul brings this instruction into Romans 12. We are called not merely to refrain from evil, but to do real good for those who wrong us.\n\nThe Lord's reward is no reason to practice deceptive kindness. The burning coals can be understood in light of what genuine generosity accomplishes: it may awaken another person's conscience and open a door to repentance. Our desire should be that even our enemies turn to the Lord, not that they suffer at our hands.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              591,
+              592,
+              593,
+              594,
+              611,
+              612,
+              613,
+              614,
+              632,
+              633,
+              635,
+              636,
+              637,
+              638,
+              639,
+              657
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Proverbs 25:21–22; Romans 12:20",
+          "provisionalInterpretation": "The wisdom passage directs real help for a hungry or thirsty enemy and associates it with the coals image and divine reward.",
+          "evidenceSupport": "QUALIFIED",
+          "keyWords": [],
+          "textualIssues": [
+            "No independently verified ancient ritual or guaranteed repentance; preserve Jake’s pastoral reading distinctly."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "No independently verified ancient ritual or guaranteed repentance; preserve Jake’s pastoral reading distinctly.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "QUALIFIED",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.forgive",
+        "reference": "Ephesians 4:32",
+        "contextReference": "Ephesians 4:32; Romans 12:20",
+        "nodeRefs": [
+          "media-lopbt8.n013"
+        ],
+        "jake": {
+          "treatment": "explained",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 645,
+              "start": 1678.033,
+              "end": 1678.933,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 646,
+              "start": 1682.283,
+              "end": 1683.9,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 649,
+              "start": 1691.95,
+              "end": 1694.049,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 650,
+              "start": 1694.833,
+              "end": 1696.866,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 651,
+              "start": 1697.65,
+              "end": 1700.816,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 652,
+              "start": 1700.833,
+              "end": 1702.566,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 653,
+              "start": 1703.883,
+              "end": 1707.0,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 654,
+              "start": 1707.0,
+              "end": 1709.7,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 655,
+              "start": 1709.766,
+              "end": 1710.066,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 656,
+              "start": 1710.599,
+              "end": 1712.45,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 657,
+              "start": 1715.533,
+              "end": 1719.133,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 658,
+              "start": 1720.45,
+              "end": 1722.483,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "Paul calls us to be kind, tenderhearted, and forgiving because God in Christ has forgiven us. We can forgive those who seem undeserving because neither did we deserve the forgiveness we received through Jesus Christ.\n\nOur goal, even with an enemy, should be to point that person to Christ. Genuine kindness and forgiveness may awaken a conscience and lead toward repentance in a way that revenge never could. We cannot control their response, but we can faithfully represent our Savior.",
+          "faithfulSynthesis": {
+            "text": "Paul calls us to be kind, tenderhearted, and forgiving because God in Christ has forgiven us. We can forgive those who seem undeserving because neither did we deserve the forgiveness we received through Jesus Christ.\n\nOur goal, even with an enemy, should be to point that person to Christ. Genuine kindness and forgiveness may awaken a conscience and lead toward repentance in a way that revenge never could. We cannot control their response, but we can faithfully represent our Savior.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              645,
+              646,
+              649,
+              650,
+              651,
+              652,
+              653,
+              654,
+              655,
+              656,
+              657,
+              658
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Ephesians 4:32; Romans 12:20",
+          "provisionalInterpretation": "Kindness and forgiveness are grounded in forgiveness received through Christ.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [
+            "Forgiveness is not denial of danger or absence of accountability."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "Forgiveness is not denial of danger or absence of accountability.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-lopbt8.pr.overcome",
+        "reference": "Romans 12:21",
+        "contextReference": "Romans 12:17–21",
+        "nodeRefs": [
+          "media-lopbt8.n014"
+        ],
+        "jake": {
+          "treatment": "interpreted",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 663,
+              "start": 1741.2,
+              "end": 1744.666,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 664,
+              "start": 1744.75,
+              "end": 1748.466,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 665,
+              "start": 1750.033,
+              "end": 1751.283,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 666,
+              "start": 1751.533,
+              "end": 1754.283,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 667,
+              "start": 1755.599,
+              "end": 1757.816,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 668,
+              "start": 1759.083,
+              "end": 1763.4,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 671,
+              "start": 1771.883,
+              "end": 1772.833,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 672,
+              "start": 1772.95,
+              "end": 1775.166,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 683,
+              "start": 1809.783,
+              "end": 1810.316,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 685,
+              "start": 1813.083,
+              "end": 1813.316,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 686,
+              "start": 1815.25,
+              "end": 1817.049,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 691,
+              "start": 1832.049,
+              "end": 1833.116,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 693,
+              "start": 1836.25,
+              "end": 1836.966,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 694,
+              "start": 1839.083,
+              "end": 1841.883,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 695,
+              "start": 1842.783,
+              "end": 1846.016,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 716,
+              "start": 1904.233,
+              "end": 1907.283,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 721,
+              "start": 1925.033,
+              "end": 1927.266,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 723,
+              "start": 1930.033,
+              "end": 1931.533,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 725,
+              "start": 1935.633,
+              "end": 1936.5,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 742,
+              "start": 1990.383,
+              "end": 1991.233,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 743,
+              "start": 1991.7,
+              "end": 1995.9,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 745,
+              "start": 2000.883,
+              "end": 2002.683,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 746,
+              "start": 2004.599,
+              "end": 2007.9,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 748,
+              "start": 2009.833,
+              "end": 2010.966,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 749,
+              "start": 2013.299,
+              "end": 2017.549,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 750,
+              "start": 2018.833,
+              "end": 2020.799,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 751,
+              "start": 2020.866,
+              "end": 2021.816,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 752,
+              "start": 2022.883,
+              "end": 2024.4,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 755,
+              "start": 2035.533,
+              "end": 2036.349,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 757,
+              "start": 2040.983,
+              "end": 2041.566,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 759,
+              "start": 2045.049,
+              "end": 2047.45,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 761,
+              "start": 2050.033,
+              "end": 2050.566,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 762,
+              "start": 2053.633,
+              "end": 2054.4,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 763,
+              "start": 2056.333,
+              "end": 2059.333,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 764,
+              "start": 2059.383,
+              "end": 2063.033,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 765,
+              "start": 2063.099,
+              "end": 2063.566,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "When we devote ourselves to getting even, we are overcome by the very evil we oppose. Paul calls us instead to overcome evil with good. Why perpetuate pain and suffering when we can allow God to work what is right through us?\n\nWe live this out one decision at a time. God sees the anger we may hide from others, and He wants to help us. We must renew our thinking according to His Word. It is often easier to serve the Lord with excitement for a moment than to remain consistent over a lifetime. May we be overwhelmed not merely by the responsibility of the Christian life, but by its immense blessing. We are not perfect, but we know the One who is. May we strive for Him.\n\nThe hurt someone caused is real, but bitterness continues to hurt us. Ask whether our response draws people closer to God or further from Him. Even if that person is appropriately no longer in our lives, we can bring our hearts before the Lord and allow Him to help us overcome evil with good.",
+          "faithfulSynthesis": {
+            "text": "When we devote ourselves to getting even, we are overcome by the very evil we oppose. Paul calls us instead to overcome evil with good. Why perpetuate pain and suffering when we can allow God to work what is right through us?\n\nWe live this out one decision at a time. God sees the anger we may hide from others, and He wants to help us. We must renew our thinking according to His Word. It is often easier to serve the Lord with excitement for a moment than to remain consistent over a lifetime. May we be overwhelmed not merely by the responsibility of the Christian life, but by its immense blessing. We are not perfect, but we know the One who is. May we strive for Him.\n\nThe hurt someone caused is real, but bitterness continues to hurt us. Ask whether our response draws people closer to God or further from Him. Even if that person is appropriately no longer in our lives, we can bring our hearts before the Lord and allow Him to help us overcome evil with good.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              663,
+              664,
+              665,
+              666,
+              667,
+              668,
+              671,
+              672,
+              683,
+              685,
+              686,
+              691,
+              693,
+              694,
+              695,
+              716,
+              721,
+              723,
+              725,
+              742,
+              743,
+              745,
+              746,
+              748,
+              749,
+              750,
+              751,
+              752,
+              755,
+              757,
+              759,
+              761,
+              762,
+              763,
+              764,
+              765
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Romans 12:17–21",
+          "provisionalInterpretation": "The final antithesis makes goodness an active response to evil. Personal revenge perpetuates the very evil that the believer seeks to resist.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [
+            "Daily faithful obedience is Jake’s application. No extended Larson illustration or unverified text is reproduced."
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-locked-study"
+        ],
+        "relatedStudy": [
+          {
+            "id": "media-lopbt8.pr.overcome.rel08",
+            "question": "The closing command completes the earlier prohibition of repayment and call to peace.",
+            "destination": {
+              "type": "scripture",
+              "reference": "ROM.12.17-18"
+            },
+            "fallbackSummary": "The closing command completes the earlier prohibition of repayment and call to peace.",
+            "sourceEvidenceRefs": [
+              "src-locked-links"
+            ]
+          }
+        ],
+        "reviewGates": [
+          {
+            "issue": "Daily faithful obedience is Jake’s application. No extended Larson illustration or unverified text is reproduced.",
+            "status": "QUALIFIED",
+            "action": "Preserve the distinction and do not make unsupported claims.",
+            "blocks": [
+              "none"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": false
+        }
+      }
+    ],
+    "researchStandardVersion": "SPP-1.2.0-compatible"
+  },
+  "provenance": {
+    "lanes": [
+      "JAKE - EXISTING TEACHING SYNTHESIS",
+      "INDEPENDENT BIBLICAL ANALYSIS",
+      "ANALYSIS - GENERATED QUESTION",
+      "PASTOR - PREPARED",
+      "PASTOR RESOURCE / EXTERNAL SUPPORT"
+    ],
+    "policy": "SEPARATE_EVIDENCE_LANES",
+    "notes": "Original SRT and notes remain byte-identical in sealed private Phase A handoff. Native canonical record distinguishes commissioned first-person prose from speech and independent qualifications. Neither historical v3 commentary witness payload nor verified morphology rows were present in the sealed research; no such claims are presented as verified."
+  },
+  "quoteCurationRef": {
+    "authorityPath": "config/quote-curation.json",
+    "authorityRole": "OWNER_CURATION_SOURCE_OF_TRUTH",
+    "policy": "Reviewed quote status is resolved from quote curation; canonical sermon knowledge stores only source-grounded quote evidence and UNREVIEWED research candidates.",
+    "sermonStableId": "media-lopbt8"
+  },
+  "recordType": "CGBC_SERMON_KNOWLEDGE",
+  "recordVersion": "3.0",
+  "schemaVersion": "3.0",
+  "search": {
+    "topics": [
+      "personal vengeance",
+      "divine justice",
+      "righteous anger",
+      "restraint",
+      "sincere kindness",
+      "enemy love",
+      "forgiveness",
+      "Christian witness",
+      "renewed mind",
+      "daily obedience"
+    ],
+    "scriptureReferences": [
+      "Romans 12:1–2",
+      "Romans 12:4–5",
+      "Romans 12:9–18",
+      "Romans 12:19",
+      "Deuteronomy 32:35",
+      "Ephesians 4:26–27",
+      "James 1:19–20",
+      "Romans 13:1–4",
+      "Proverbs 20:22",
+      "Romans 12:20",
+      "Proverbs 25:21–22",
+      "Ephesians 4:32",
+      "Romans 12:21"
+    ]
+  },
+  "sermon": {
+    "bookTags": [
+      "Romans",
+      "Deuteronomy",
+      "Proverbs",
+      "Ephesians",
+      "James"
+    ],
+    "collections": [],
+    "date": "2026-11-29",
+    "durationSeconds": 2091.599,
+    "references": [
+      "Romans 12:1–2",
+      "Romans 12:4–5",
+      "Romans 12:9–21",
+      "Deuteronomy 32:35",
+      "Proverbs 25:21–22",
+      "James 1:19–20",
+      "Ephesians 4:26–27",
+      "Ephesians 4:32"
+    ],
+    "scripture": "Romans 12:19–21",
+    "series": "Romans Chapter 12",
+    "seriesType": "expositional",
+    "sourceArchivePath": "Sermon Source Archive/2026/11_29_26/",
+    "speaker": "Jacob Lannom",
+    "stableId": "media-lopbt8",
+    "study": "The Book of Romans",
+    "subtitle": "Overcoming Evil with Good",
+    "title": "The Impact of the Gospel (In Relationships) Pt. 13 (Overcoming Evil with Good)",
+    "youtubeId": "L2b-OWsJWcI",
+    "audioUrl": "https://mcdn.podbean.com/mf/web/izgi7cfz5kpd6mkh/26_11_29_S.mp3",
+    "videoUrl": "https://www.youtube.com/watch?v=L2b-OWsJWcI",
+    "publishedMediaDurationSeconds": 2112,
+    "durationClock": "ORIGINAL_SRT",
+    "transcriptPaths": {
+      "incomingSrt": "transcripts_incoming/2026-11-29.srt",
+      "cleanSrt": "transcripts_clean/en/2026-11-29_the-impact-of-the-gospel-in-relationships-pt-13.srt",
+      "faithfulJson": "data/transcripts/en/2026-11-29_the-impact-of-the-gospel-in-relationships-pt-13.json",
+      "displaySrt": "transcripts_display/en/2026-11-29_the-impact-of-the-gospel-in-relationships-pt-13.srt",
+      "displayJson": "data/transcripts/en/2026-11-29_the-impact-of-the-gospel-in-relationships-pt-13.display.json"
+    }
+  },
+  "slideMap": [],
+  "sources": [
+    {
+      "authorityRole": "AUTHORITATIVE_ARCHIVE",
+      "id": "src-original-srt",
+      "kind": "ORIGINAL_SRT",
+      "pathOrName": "originals/2026-11-29.srt",
+      "rightsUse": "CGBC_OWNED_OR_AUTHORIZED",
+      "sha256": "6e5044209267c9373b0f5a86fd95b116f8b536d632beac92e8d097b0b4979b1f",
+      "evidenceEligible": true,
+      "notes": "Immutable original SRT clock and cue IDs; not verified independent media synchronization."
+    },
+    {
+      "authorityRole": "AUTHORITATIVE_ARCHIVE",
+      "id": "src-original-notes-1",
+      "kind": "ORIGINAL_LOGOS_NOTES",
+      "pathOrName": "originals/The Impact of the Gospel (In Relationships) (13).pdf",
+      "rightsUse": "LINK / REFERENCE ONLY",
+      "sha256": "a29999d38a8dba5450cf599a7cee2c10a33b7500e61da177b9b5309f7751835e",
+      "evidenceEligible": true,
+      "notes": "Private prepared notes. Reference/hash only; proprietary quotations not reproduced."
+    },
+    {
+      "id": "src-locked-study",
+      "kind": "LOCKED_PHASE_A_RESEARCH",
+      "pathOrName": "research/PASS1_PASS2_RECONCILED_STUDY.md (private sealed handoff)",
+      "authorityRole": "FAITHFUL_DERIVED",
+      "derivedFromSourceRef": "src-original-srt",
+      "sha256": "96300ad435ddfe6f7286c58f9dc661b01ff661e9c87eb02a12b8aea90e1ff855",
+      "rightsUse": "RESEARCH + SYNTHESIS",
+      "notes": "Private study reference; independent findings distinct from Jake’s voice. No new source retrieval in Phase B."
+    },
+    {
+      "id": "src-locked-links",
+      "kind": "LOCKED_TYPED_LINKS",
+      "pathOrName": "research/TYPED_LINKS_AND_REUSE.json (private sealed handoff)",
+      "authorityRole": "FAITHFUL_DERIVED",
+      "sha256": "9a1bfd1a5aabc13e5c3fa36bd78477bc1c3e767ced5a6df74a2a0cc8ea38d927",
+      "rightsUse": "RESEARCH + SYNTHESIS"
+    },
+    {
+      "id": "src-accepted-author-baseline",
+      "kind": "SOTW_ACCEPTED_AUTHOR_BASELINE",
+      "pathOrName": "api/jacob-lannom/v1/current-commentary.json",
+      "authorityRole": "EXTERNAL_RESEARCH",
+      "sha256": "5515788fb3e8ad65cea2457e0233d2037630b18802b87da5c509097443e671a7",
+      "rightsUse": "CGBC_OWNED_OR_AUTHORIZED",
+      "notes": "Pinned prior accepted cumulative commentary, used only for scope reconciliation after locked fresh research."
+    },
+    {
+      "id": "src-cited-lexham",
+      "kind": "JAKE_CITED_RESOURCE",
+      "pathOrName": "Lexham Theological Wordbook | Prepared notes p. 4; original cues 313–315",
+      "authorityRole": "OTHER",
+      "rightsUse": "LINK / REFERENCE ONLY",
+      "evidenceEligible": false,
+      "notes": "CITED_SOURCE_UNVERIFIED; original sermon/notes prove reference only. No protected text republished."
+    },
+    {
+      "id": "src-cited-baker",
+      "kind": "JAKE_CITED_RESOURCE",
+      "pathOrName": "Baker Encyclopedia of the Bible | Prepared notes p. 5; original cues 385–388",
+      "authorityRole": "OTHER",
+      "rightsUse": "LINK / REFERENCE ONLY",
+      "evidenceEligible": false,
+      "notes": "CITED_SOURCE_UNVERIFIED; original sermon/notes prove reference only. No protected text republished."
+    },
+    {
+      "id": "src-cited-logos",
+      "kind": "JAKE_CITED_RESOURCE",
+      "pathOrName": "Logos study-software explanation (specific underlying source not identified) | Prepared notes pp. 4, 6; original cues 341–345 and 550–561",
+      "authorityRole": "OTHER",
+      "rightsUse": "LINK / REFERENCE ONLY",
+      "evidenceEligible": false,
+      "notes": "CITED_SOURCE_UNVERIFIED; original sermon/notes prove reference only. No protected text republished."
+    },
+    {
+      "id": "src-cited-larson",
+      "kind": "JAKE_CITED_RESOURCE",
+      "pathOrName": "Craig Larson sermon illustration (work/edition not independently verified) | Prepared notes p. 9; original cues 696–716",
+      "authorityRole": "OTHER",
+      "rightsUse": "LINK / REFERENCE ONLY",
+      "evidenceEligible": false,
+      "notes": "CITED_SOURCE_UNVERIFIED; original sermon/notes prove reference only. No protected text republished."
+    },
+    {
+      "id": "src-cited-gladiator",
+      "kind": "JAKE_CITED_RESOURCE",
+      "pathOrName": "Gladiator, film illustration (not a historical claim) | Prepared notes pp. 3–4; original cues 285–313",
+      "authorityRole": "OTHER",
+      "rightsUse": "LINK / REFERENCE ONLY",
+      "evidenceEligible": false,
+      "notes": "CITED_SOURCE_UNVERIFIED; original sermon/notes prove reference only. No protected text republished."
+    }
+  ],
+  "structure": {
+    "status": "COMMENTARY_REVIEW_PENDING",
+    "scriptureConnections": [
+      {
+        "from": "ROM.12.19",
+        "to": "DEU.32.35",
+        "type": "SUPPORTS",
+        "rationale": "Paul cites the divine-vengeance claim to rule out private retaliation.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.20",
+        "to": "PRO.25.21-22",
+        "type": "EXPLAINS",
+        "rationale": "Paul quotes the wisdom instruction to meet an enemy’s hunger and thirst.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.19",
+        "to": "ROM.13.1-4",
+        "type": "QUALIFIES",
+        "rationale": "Personal nonretaliation is distinguished from public governing justice.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.19",
+        "to": "PRO.20.22",
+        "type": "PARALLEL",
+        "rationale": "Waiting for the Lord opposes taking repayment into one’s own hands.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.19",
+        "to": "JAS.1.19-20",
+        "type": "SUPPORTS",
+        "rationale": "Human anger does not accomplish divine righteousness.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.19",
+        "to": "EPH.4.26-27",
+        "type": "QUALIFIES",
+        "rationale": "Anger must not become sinful or persist unchecked.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.20",
+        "to": "EPH.4.32",
+        "type": "SUPPORTS",
+        "rationale": "Christ-grounded forgiveness motivates sincere enemy-kindness.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.21",
+        "to": "ROM.12.17-18",
+        "type": "EXPLAINS",
+        "rationale": "The closing command completes the earlier prohibition of repayment and call to peace.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.19-21",
+        "to": "ROM.12.1-2",
+        "type": "SUPPORTS",
+        "rationale": "Renewed thinking under God’s mercies enables changed relational conduct.",
+        "status": "SOURCE_SUPPORTED"
+      }
+    ],
+    "chapterNavigation": [
+      {
+        "id": "media-lopbt8.ch01",
+        "title": "Opening: living what we believe",
+        "startSeconds": 1.266,
+        "endSeconds": 80.099,
+        "startCueId": "1",
+        "endCueId": "26",
+        "basis": "SRT_CUE_ALIGNED",
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+        "scripture": [
+          "Romans 12:1–2"
+        ],
+        "nodeRefs": [
+          "media-lopbt8.n001"
+        ]
+      },
+      {
+        "id": "media-lopbt8.ch02",
+        "title": "Renewed thinking and obedience",
+        "startSeconds": 80.166,
+        "endSeconds": 451.733,
+        "startCueId": "27",
+        "endCueId": "193",
+        "basis": "SRT_CUE_ALIGNED",
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+        "scripture": [
+          "Romans 12:1–2"
+        ],
+        "nodeRefs": [
+          "media-lopbt8.n002"
+        ]
+      },
+      {
+        "id": "media-lopbt8.ch03",
+        "title": "One body, sincere love and peace",
+        "startSeconds": 452.699,
+        "endSeconds": 557.883,
+        "startCueId": "194",
+        "endCueId": "230",
+        "basis": "SRT_CUE_ALIGNED",
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+        "scripture": [
+          "Romans 12:4–5",
+          "Romans 12:9–18"
+        ],
+        "nodeRefs": [
+          "media-lopbt8.n003",
+          "media-lopbt8.n004"
+        ]
+      },
+      {
+        "id": "media-lopbt8.ch04",
+        "title": "Reading Romans 12:19–21 and the desire for revenge",
+        "startSeconds": 558.066,
+        "endSeconds": 779.95,
+        "startCueId": "231",
+        "endCueId": "311",
+        "basis": "SRT_CUE_ALIGNED",
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+        "scripture": [
+          "Romans 12:19–21"
+        ],
+        "nodeRefs": [
+          "media-lopbt8.n016"
+        ]
+      },
+      {
+        "id": "media-lopbt8.ch05",
+        "title": "Leave vengeance to God",
+        "startSeconds": 781.799,
+        "endSeconds": 924.0,
+        "startCueId": "312",
+        "endCueId": "361",
+        "basis": "SRT_CUE_ALIGNED",
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+        "scripture": [
+          "Romans 12:19"
+        ],
+        "nodeRefs": [
+          "media-lopbt8.n005",
+          "media-lopbt8.n006",
+          "media-lopbt8.n015",
+          "media-lopbt8.n016"
+        ]
+      },
+      {
+        "id": "media-lopbt8.ch06",
+        "title": "Restrain human anger",
+        "startSeconds": 924.666,
+        "endSeconds": 1301.65,
+        "startCueId": "362",
+        "endCueId": "510",
+        "basis": "SRT_CUE_ALIGNED",
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+        "scripture": [
+          "Ephesians 4:26–27",
+          "James 1:19–20"
+        ],
+        "nodeRefs": [
+          "media-lopbt8.n005",
+          "media-lopbt8.n007",
+          "media-lopbt8.n008",
+          "media-lopbt8.n017"
+        ]
+      },
+      {
+        "id": "media-lopbt8.ch07",
+        "title": "Trust God with hurt and judgment",
+        "startSeconds": 1302.733,
+        "endSeconds": 1498.016,
+        "startCueId": "511",
+        "endCueId": "579",
+        "basis": "SRT_CUE_ALIGNED",
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+        "scripture": [
+          "Romans 12:19",
+          "Proverbs 20:22"
+        ],
+        "nodeRefs": [
+          "media-lopbt8.n005",
+          "media-lopbt8.n010",
+          "media-lopbt8.n018"
+        ]
+      },
+      {
+        "id": "media-lopbt8.ch08",
+        "title": "Kindness protects our witness",
+        "startSeconds": 1498.15,
+        "endSeconds": 1689.416,
+        "startCueId": "580",
+        "endCueId": "648",
+        "basis": "SRT_CUE_ALIGNED",
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+        "scripture": [
+          "Romans 12:20",
+          "Proverbs 25:21–22"
+        ],
+        "nodeRefs": [
+          "media-lopbt8.n005",
+          "media-lopbt8.n011",
+          "media-lopbt8.n012"
+        ]
+      },
+      {
+        "id": "media-lopbt8.ch09",
+        "title": "Forgive as Christ forgave us",
+        "startSeconds": 1691.95,
+        "endSeconds": 1730.816,
+        "startCueId": "649",
+        "endCueId": "660",
+        "basis": "SRT_CUE_ALIGNED",
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+        "scripture": [
+          "Ephesians 4:32"
+        ],
+        "nodeRefs": [
+          "media-lopbt8.n011",
+          "media-lopbt8.n013"
+        ]
+      },
+      {
+        "id": "media-lopbt8.ch10",
+        "title": "Overcome evil with good",
+        "startSeconds": 1730.833,
+        "endSeconds": 2091.599,
+        "startCueId": "661",
+        "endCueId": "777",
+        "basis": "SRT_CUE_ALIGNED",
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+        "scripture": [
+          "Romans 12:21"
+        ],
+        "nodeRefs": [
+          "media-lopbt8.n014",
+          "media-lopbt8.n019",
+          "media-lopbt8.n020"
+        ]
+      }
+    ],
+    "commentaryIndex": [
+      {
+        "scopeKey": "ROM.12",
+        "scopeType": "CHAPTER_INTRODUCTION",
+        "title": "Mercy, renewal, and a changed life",
+        "commentary": "Paul closes the chapter by showing us how a transformed life responds to wrongdoing. We pursue peace as far as it depends on us, entrust vengeance to God, and meet an enemy's needs with genuine goodness. Personal revenge risks making us overcome by the evil we oppose, and our witness is at stake. Living as a sacrifice means choosing to honor God day by day, even when obedience is difficult.",
+        "commentarySHA256": "6f0ae8c2f7a26d31bc0f0fafa55b3c6980be8bc7d40e782e66d4fcf703b9b781",
+        "primaryNodeRef": "media-lopbt8.n001",
+        "teachingOccasionId": "media-lopbt8.2026-11-29.ROM.12",
+        "sourceSermonStableId": "media-lopbt8",
+        "cueIds": [
+          15,
+          19,
+          22,
+          35,
+          36,
+          51,
+          75,
+          81,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          225,
+          228,
+          230,
+          320,
+          580,
+          663,
+          665,
+          671,
+          672,
+          721,
+          723,
+          748,
+          749,
+          750
+        ],
+        "startSeconds": 47.649,
+        "endSeconds": 2020.799,
+        "sermonChapterId": "media-lopbt8.ch01",
+        "evidenceStatus": "COMMISSIONED_COMMENTARY_OWNER_ACCEPTED_SRT_CUES_VERIFIED",
+        "provenance": [
+          "ORIGINAL_SRT",
+          "OWNER_AUTHORIZED_COMMISSIONED_COMMENTARY"
+        ],
+        "synthesisIsNotVerbatim": true
+      },
+      {
+        "scopeKey": "ROM.12.1-2",
+        "scopeType": "PASSAGE",
+        "title": "A renewed mind changes our conduct",
+        "commentary": "If we are going to change the way we act, we have to change the way we think. Paul appeals to the mercies of God and calls us to offer our lives to Him in worship. Our minds must be renewed rather than shaped by the world.\n\nHow we view the things of God directs how we live them out. We cannot fit Scripture around our lives; our lives must be brought into line with Scripture. How can we spend years among believers and still serve no one but ourselves?\n\nFreedom in Christ is not a license to sin, and obedience is not an attempt to earn salvation. A renewed mind is seen in our willingness to do the difficult things God calls us to do, including how we treat others.",
+        "commentarySHA256": "b1e23281cc92cbf04b6b550218f3ea316e9ef6fc12b0dd8a208f15cbbd5b1000",
+        "primaryNodeRef": "media-lopbt8.n002",
+        "teachingOccasionId": "media-lopbt8.2026-11-29.ROM.12.1-2",
+        "sourceSermonStableId": "media-lopbt8",
+        "cueIds": [
+          27,
+          35,
+          36,
+          44,
+          51,
+          74,
+          75,
+          81,
+          82,
+          85,
+          86,
+          134
+        ],
+        "startSeconds": 80.166,
+        "endSeconds": 334.983,
+        "sermonChapterId": "media-lopbt8.ch02",
+        "evidenceStatus": "COMMISSIONED_COMMENTARY_OWNER_ACCEPTED_SRT_CUES_VERIFIED",
+        "provenance": [
+          "ORIGINAL_SRT",
+          "OWNER_AUTHORIZED_COMMISSIONED_COMMENTARY"
+        ],
+        "synthesisIsNotVerbatim": true
+      },
+      {
+        "scopeKey": "ROM.12.19",
+        "scopeType": "PASSAGE",
+        "title": "Leave vengeance to God",
+        "commentary": "Our culture celebrates revenge, but Paul tells us never to take our own. When we do, we put our imperfect wrath in the place of God's righteous judgment.\n\nLeaving room for God's wrath is submission, not a limitation on His power. Even when we have a proper reason to be angry, we must exercise restraint. Before we go overturning tables in someone else's life, we ought to deal with the sin in our own. What we call righteous indignation may be pride concealing our own faults.\n\nI know from experience how quickly anger can lead me to speak out of turn and take matters into my own hands. Nothing good came out of it. Trusting God with vengeance is not weakness. It takes strength to trust Him to do what He has promised. The wrong is real, and entrusting judgment to God does not remove the pain or need for justice. It means we refuse to make ourselves the instrument of personal payback.\n\nIf we have been born again, our identity is found in our heavenly Father, not in the hurt someone caused us. He knows what happened, and we can trust Him to handle vengeance in His own perfect way and timing.",
+        "commentarySHA256": "10058c42bba944dc6c54ffe44c35da6e00d75d8d5612c65adf88c81fa0c28540",
+        "primaryNodeRef": "media-lopbt8.n005",
+        "teachingOccasionId": "media-lopbt8.2026-11-29.ROM.12.19",
+        "sourceSermonStableId": "media-lopbt8",
+        "cueIds": [
+          313,
+          315,
+          320,
+          322,
+          327,
+          332,
+          335,
+          336,
+          348,
+          350,
+          359,
+          402,
+          404,
+          415,
+          417,
+          507,
+          512,
+          516,
+          526,
+          529,
+          531,
+          532,
+          533,
+          542,
+          545,
+          546,
+          547,
+          564,
+          568,
+          570,
+          573,
+          576
+        ],
+        "startSeconds": 782.35,
+        "endSeconds": 1485.116,
+        "sermonChapterId": "media-lopbt8.ch05",
+        "evidenceStatus": "COMMISSIONED_COMMENTARY_OWNER_ACCEPTED_SRT_CUES_VERIFIED",
+        "provenance": [
+          "ORIGINAL_SRT",
+          "OWNER_AUTHORIZED_COMMISSIONED_COMMENTARY"
+        ],
+        "synthesisIsNotVerbatim": true
+      },
+      {
+        "scopeKey": "EPH.4.26-27",
+        "scopeType": "PASSAGE",
+        "title": "Restrain anger before it becomes sin",
+        "commentary": "Being angry is not always a sin, but having a proper reason to be angry does not make our gossip, slander, or lashing out right. Paul tells us not to sin in our anger, not to let it linger, and not to give the devil an opportunity. Even justified anger can become resentment and malice if we refuse to deal with it.\n\nJesus acted in perfect righteousness. We are called to become more like Him, but we are not Him. Before we claim righteous indignation and start turning over tables in other people's lives, we need to deal with the sin in our own. We must not use anger to cover up pride or excuse disobedience.",
+        "commentarySHA256": "d4556fae61e087927c6b637ff2c13d94a3d1843167039cc8f7578d4d65622de9",
+        "primaryNodeRef": "media-lopbt8.n007",
+        "teachingOccasionId": "media-lopbt8.2026-11-29.EPH.4.26-27",
+        "sourceSermonStableId": "media-lopbt8",
+        "cueIds": [
+          350,
+          352,
+          356,
+          359,
+          362,
+          364,
+          368,
+          369,
+          370,
+          371,
+          374,
+          377,
+          378,
+          382,
+          383,
+          390,
+          395,
+          404,
+          415
+        ],
+        "startSeconds": 897.85,
+        "endSeconds": 1080.65,
+        "sermonChapterId": "media-lopbt8.ch05",
+        "evidenceStatus": "COMMISSIONED_COMMENTARY_OWNER_ACCEPTED_SRT_CUES_VERIFIED",
+        "provenance": [
+          "ORIGINAL_SRT",
+          "OWNER_AUTHORIZED_COMMISSIONED_COMMENTARY"
+        ],
+        "synthesisIsNotVerbatim": true
+      },
+      {
+        "scopeKey": "JAS.1.19-20",
+        "scopeType": "PASSAGE",
+        "title": "Human anger does not accomplish God’s righteousness",
+        "commentary": "James puts listening before speaking and anger. How quickly we reverse that order! We get angry, speak before we have listened, and then justify our reaction. Human anger does not accomplish God's righteousness.\n\nI have seen this in my own life as a father. When I lash out over something insignificant, the person on the receiving end is not thinking about how much I love Jesus. They are experiencing my anger. What do our reactions communicate to those around us?\n\nHumility requires us to listen, slow down our speech, and restrain our anger rather than take matters into our own hands.",
+        "commentarySHA256": "dcea734078d9dcbd113eea78ea0e9feed6e578b4902583e15b1c3bda436ec1d6",
+        "primaryNodeRef": "media-lopbt8.n008",
+        "teachingOccasionId": "media-lopbt8.2026-11-29.JAS.1.19-20",
+        "sourceSermonStableId": "media-lopbt8",
+        "cueIds": [
+          417,
+          418,
+          419,
+          421,
+          422,
+          424,
+          425,
+          427,
+          491,
+          493,
+          495,
+          496,
+          499,
+          501,
+          502,
+          505,
+          507,
+          526,
+          527
+        ],
+        "startSeconds": 1083.966,
+        "endSeconds": 1351.316,
+        "sermonChapterId": "media-lopbt8.ch06",
+        "evidenceStatus": "COMMISSIONED_COMMENTARY_OWNER_ACCEPTED_SRT_CUES_VERIFIED",
+        "provenance": [
+          "ORIGINAL_SRT",
+          "OWNER_AUTHORIZED_COMMISSIONED_COMMENTARY"
+        ],
+        "synthesisIsNotVerbatim": true
+      },
+      {
+        "scopeKey": "ROM.12.20",
+        "scopeType": "PASSAGE",
+        "title": "Answer an enemy with genuine goodness",
+        "commentary": "Taking revenge hinders our witness. Paul draws from Proverbs to show us what to do instead: feed our hungry enemy and give drink to our thirsty enemy.\n\nWe lose sight of our testimony when we try to get others on our side against someone who wronged us. Nor are we to be kind to someone's face while tearing them down behind their back. God desires genuine goodness, not counterfeit kindness.\n\nWhat does it mean to heap burning coals on someone's head? Genuine generosity in the face of hostility can awaken a person's conscience and help them recognize the wrong they have done. Our goal is not to humiliate our enemy, but to point them to Christ. What a wonderful thing it would be for an enemy to become a brother or sister in the Lord!\n\nWe show others the forgiveness we have received by forgiving them, though they may seem undeserving. Neither did we deserve forgiveness. We cannot guarantee repentance, but kindness from a right heart can accomplish what revenge never could.",
+        "commentarySHA256": "5663f4ead96043649f37f86fd978f4ddb4a53a2cca63e90cc079597a631b031e",
+        "primaryNodeRef": "media-lopbt8.n011",
+        "teachingOccasionId": "media-lopbt8.2026-11-29.ROM.12.20",
+        "sourceSermonStableId": "media-lopbt8",
+        "cueIds": [
+          580,
+          581,
+          582,
+          586,
+          588,
+          591,
+          594,
+          595,
+          603,
+          605,
+          610,
+          611,
+          612,
+          614,
+          624,
+          629,
+          631,
+          632,
+          635,
+          636,
+          638,
+          639,
+          645,
+          646,
+          653,
+          655,
+          656,
+          657,
+          658
+        ],
+        "startSeconds": 1498.15,
+        "endSeconds": 1722.483,
+        "sermonChapterId": "media-lopbt8.ch08",
+        "evidenceStatus": "COMMISSIONED_COMMENTARY_OWNER_ACCEPTED_SRT_CUES_VERIFIED",
+        "provenance": [
+          "ORIGINAL_SRT",
+          "OWNER_AUTHORIZED_COMMISSIONED_COMMENTARY"
+        ],
+        "synthesisIsNotVerbatim": true
+      },
+      {
+        "scopeKey": "PRO.25.21-22",
+        "scopeType": "PASSAGE",
+        "title": "Meet the real needs of an enemy",
+        "commentary": "Proverbs tells us to feed a hungry enemy and give water to a thirsty enemy. Paul brings this instruction into Romans 12. We are called not merely to refrain from evil, but to do real good for those who wrong us.\n\nThe Lord's reward is no reason to practice deceptive kindness. The burning coals can be understood in light of what genuine generosity accomplishes: it may awaken another person's conscience and open a door to repentance. Our desire should be that even our enemies turn to the Lord, not that they suffer at our hands.",
+        "commentarySHA256": "79a937a5785d39e79919e8ca8c6efe19bfed1df70871ccc7e28e0eb12de94d3b",
+        "primaryNodeRef": "media-lopbt8.n012",
+        "teachingOccasionId": "media-lopbt8.2026-11-29.PRO.25.21-22",
+        "sourceSermonStableId": "media-lopbt8",
+        "cueIds": [
+          591,
+          592,
+          593,
+          594,
+          611,
+          612,
+          613,
+          614,
+          632,
+          633,
+          635,
+          636,
+          637,
+          638,
+          639,
+          657
+        ],
+        "startSeconds": 1532.283,
+        "endSeconds": 1719.133,
+        "sermonChapterId": "media-lopbt8.ch08",
+        "evidenceStatus": "COMMISSIONED_COMMENTARY_OWNER_ACCEPTED_SRT_CUES_VERIFIED",
+        "provenance": [
+          "ORIGINAL_SRT",
+          "OWNER_AUTHORIZED_COMMISSIONED_COMMENTARY"
+        ],
+        "synthesisIsNotVerbatim": true
+      },
+      {
+        "scopeKey": "EPH.4.32",
+        "scopeType": "PASSAGE",
+        "title": "Forgive as we have been forgiven",
+        "commentary": "Paul calls us to be kind, tenderhearted, and forgiving because God in Christ has forgiven us. We can forgive those who seem undeserving because neither did we deserve the forgiveness we received through Jesus Christ.\n\nOur goal, even with an enemy, should be to point that person to Christ. Genuine kindness and forgiveness may awaken a conscience and lead toward repentance in a way that revenge never could. We cannot control their response, but we can faithfully represent our Savior.",
+        "commentarySHA256": "82531b83ac835db64d29fcc8cbcb72f7918ed135e66bc935d2ca8aac25f9ddce",
+        "primaryNodeRef": "media-lopbt8.n013",
+        "teachingOccasionId": "media-lopbt8.2026-11-29.EPH.4.32",
+        "sourceSermonStableId": "media-lopbt8",
+        "cueIds": [
+          645,
+          646,
+          649,
+          650,
+          651,
+          652,
+          653,
+          654,
+          655,
+          656,
+          657,
+          658
+        ],
+        "startSeconds": 1678.033,
+        "endSeconds": 1722.483,
+        "sermonChapterId": "media-lopbt8.ch08",
+        "evidenceStatus": "COMMISSIONED_COMMENTARY_OWNER_ACCEPTED_SRT_CUES_VERIFIED",
+        "provenance": [
+          "ORIGINAL_SRT",
+          "OWNER_AUTHORIZED_COMMISSIONED_COMMENTARY"
+        ],
+        "synthesisIsNotVerbatim": true
+      },
+      {
+        "scopeKey": "ROM.12.21",
+        "scopeType": "PASSAGE",
+        "title": "Overcome evil one decision at a time",
+        "commentary": "When we devote ourselves to getting even, we are overcome by the very evil we oppose. Paul calls us instead to overcome evil with good. Why perpetuate pain and suffering when we can allow God to work what is right through us?\n\nWe live this out one decision at a time. God sees the anger we may hide from others, and He wants to help us. We must renew our thinking according to His Word. It is often easier to serve the Lord with excitement for a moment than to remain consistent over a lifetime. May we be overwhelmed not merely by the responsibility of the Christian life, but by its immense blessing. We are not perfect, but we know the One who is. May we strive for Him.\n\nThe hurt someone caused is real, but bitterness continues to hurt us. Ask whether our response draws people closer to God or further from Him. Even if that person is appropriately no longer in our lives, we can bring our hearts before the Lord and allow Him to help us overcome evil with good.",
+        "commentarySHA256": "8d2d8d7e4bdac8fd1bb15735994014899b689e2a587a27aac75e62a93b7931e3",
+        "primaryNodeRef": "media-lopbt8.n014",
+        "teachingOccasionId": "media-lopbt8.2026-11-29.ROM.12.21",
+        "sourceSermonStableId": "media-lopbt8",
+        "cueIds": [
+          663,
+          664,
+          665,
+          666,
+          667,
+          668,
+          671,
+          672,
+          683,
+          685,
+          686,
+          691,
+          693,
+          694,
+          695,
+          716,
+          721,
+          723,
+          725,
+          742,
+          743,
+          745,
+          746,
+          748,
+          749,
+          750,
+          751,
+          752,
+          755,
+          757,
+          759,
+          761,
+          762,
+          763,
+          764,
+          765
+        ],
+        "startSeconds": 1741.2,
+        "endSeconds": 2063.566,
+        "sermonChapterId": "media-lopbt8.ch10",
+        "evidenceStatus": "COMMISSIONED_COMMENTARY_OWNER_ACCEPTED_SRT_CUES_VERIFIED",
+        "provenance": [
+          "ORIGINAL_SRT",
+          "OWNER_AUTHORIZED_COMMISSIONED_COMMENTARY"
+        ],
+        "synthesisIsNotVerbatim": true
+      }
+    ],
+    "outline": [
+      {
+        "title": "Opening: living what we believe",
+        "chapterId": "media-lopbt8.ch01"
+      },
+      {
+        "title": "Renewed thinking and obedience",
+        "chapterId": "media-lopbt8.ch02"
+      },
+      {
+        "title": "One body, sincere love and peace",
+        "chapterId": "media-lopbt8.ch03"
+      },
+      {
+        "title": "Reading Romans 12:19–21 and the desire for revenge",
+        "chapterId": "media-lopbt8.ch04"
+      },
+      {
+        "title": "Leave vengeance to God",
+        "chapterId": "media-lopbt8.ch05"
+      },
+      {
+        "title": "Restrain human anger",
+        "chapterId": "media-lopbt8.ch06"
+      },
+      {
+        "title": "Trust God with hurt and judgment",
+        "chapterId": "media-lopbt8.ch07"
+      },
+      {
+        "title": "Kindness protects our witness",
+        "chapterId": "media-lopbt8.ch08"
+      },
+      {
+        "title": "Forgive as Christ forgave us",
+        "chapterId": "media-lopbt8.ch09"
+      },
+      {
+        "title": "Overcome evil with good",
+        "chapterId": "media-lopbt8.ch10"
+      }
+    ],
+    "slidesStatus": "ORIGINAL_SLIDES_UNAVAILABLE",
+    "authorArchiveRef": {
+      "path": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
+      "sourceSHA256": "5ca7a318c5a3a20f35dd5a694711dab5dc4e6f0fcce4a9094db2359842af7bf4",
+      "status": "OWNER_CONTENT_APPROVED_STAGED_NOT_INSTALLED",
+      "authority": "SOTW_PRIMARY"
+    },
+    "playbackAdapterVerification": {
+      "repository": "joelpsadler/CGBC-Sermon-Player",
+      "commit": "d76f8ad897b2b67f65de8890b38748353d47e55b",
+      "path": "index.html",
+      "gitBlobSHA": "a6d233fe2ef851ea3c9e8a72cd8d154c8ce5c7fb",
+      "verification": "SOURCE_GRAMMAR_ONLY",
+      "sourceLines": [
+        2903,
+        3792,
+        4825,
+        4875
+      ],
+      "mediaClockStatus": "SRT_CLOCK_MEDIA_OFFSET_UNVERIFIED"
+    },
+    "scriptureRights": {
+      "translationReferenced": "NASB1995",
+      "licensedVerseTextReproduced": 0,
+      "ledgerPath": "knowledge/CGBC_NASB95_VERSE_USAGE_LEDGER.json",
+      "referenceCatalogPath": "knowledge/CGBC_SCRIPTURE_REFERENCE_CATALOG.json"
+    }
+  },
+  "scriptureMap": {
+    "primary": [
+      "Romans 12:19–21"
+    ],
+    "typedConnections": [
+      {
+        "from": "ROM.12.19",
+        "to": "DEU.32.35",
+        "type": "SUPPORTS",
+        "rationale": "Paul cites the divine-vengeance claim to rule out private retaliation.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.20",
+        "to": "PRO.25.21-22",
+        "type": "EXPLAINS",
+        "rationale": "Paul quotes the wisdom instruction to meet an enemy’s hunger and thirst.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.19",
+        "to": "ROM.13.1-4",
+        "type": "QUALIFIES",
+        "rationale": "Personal nonretaliation is distinguished from public governing justice.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.19",
+        "to": "PRO.20.22",
+        "type": "PARALLEL",
+        "rationale": "Waiting for the Lord opposes taking repayment into one’s own hands.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.19",
+        "to": "JAS.1.19-20",
+        "type": "SUPPORTS",
+        "rationale": "Human anger does not accomplish divine righteousness.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.19",
+        "to": "EPH.4.26-27",
+        "type": "QUALIFIES",
+        "rationale": "Anger must not become sinful or persist unchecked.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.20",
+        "to": "EPH.4.32",
+        "type": "SUPPORTS",
+        "rationale": "Christ-grounded forgiveness motivates sincere enemy-kindness.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.21",
+        "to": "ROM.12.17-18",
+        "type": "EXPLAINS",
+        "rationale": "The closing command completes the earlier prohibition of repayment and call to peace.",
+        "status": "SOURCE_SUPPORTED"
+      },
+      {
+        "from": "ROM.12.19-21",
+        "to": "ROM.12.1-2",
+        "type": "SUPPORTS",
+        "rationale": "Renewed thinking under God’s mercies enables changed relational conduct.",
+        "status": "SOURCE_SUPPORTED"
+      }
+    ],
+    "supportingReferences": [
+      "Romans 12:1–2",
+      "Romans 12:4–5",
+      "Romans 12:9–21",
+      "Deuteronomy 32:35",
+      "Proverbs 25:21–22",
+      "James 1:19–20",
+      "Ephesians 4:26–27",
+      "Ephesians 4:32"
+    ]
+  }
+}
