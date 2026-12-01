@@ -8,7 +8,7 @@
     {
       "sermonId": "media-daqi89",
       "path": "api/jacob-lannom/v1/source-records/media-daqi89.json",
-      "sourceSHA256": "4495e91f6e8c16f3dc308f0c570248eae83094e22e28031132a7f0850875b945",
+      "sourceSHA256": "f38454931afd82cf28ffa56c85c3143e687f260792984b9c79fcf71257f3ae69",
       "status": "CGBC_OWNER_AUTHORIZED_COMMISSIONED_SYNTHESIS"
     },
     {
@@ -40,6 +40,12 @@
       "path": "api/jacob-lannom/v1/source-records/media-vo86yt.json",
       "sourceSHA256": "e14eba0178dd4cf6b9e56fec504abd0f987e55d40193ccf500eb33a95937dbf7",
       "status": "CGBC_OWNER_AUTHORIZED_COMMISSIONED_SYNTHESIS"
+    },
+    {
+      "sermonId": "media-f9oh8t",
+      "path": "api/jacob-lannom/v1/source-records/media-f9oh8t.json",
+      "sourceSHA256": "8223b84fe7522ada97107d4de95546ed6d0a47c8e02cc015f0a5dfd318517f52",
+      "status": "OWNER_CONTENT_APPROVED_NOT_INSTALLED"
     }
   ],
   "scopePolicy": "Canonical OSIS scope keys apply unchanged to ASV1901, KJV1769, BSB, and Webster1833; Bible text lives in each edition, not here.",

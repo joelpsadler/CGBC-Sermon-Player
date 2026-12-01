@@ -4,7 +4,7 @@
   "sourceRepository": "SOTW-Historical-Commentaries/historical-commentary-resources",
   "mirrorRepository": "joelpsadler/CGBC-Sermon-Player",
   "mirrorPrefix": "knowledge/author-archive-mirror/sotw-root",
-  "sourceBaselineCommit": "9d5e9c5b7109921be3821cf892efae6685067036",
+  "sourceBaselineCommit": "4237fd66a5ff2bcefa3d3949ce8505d9d56b62c7",
   "scope": "PUBLIC_SAFE_JACOB_AUTHOR_ARCHIVE_ONLY",
   "installStatus": "STAGED_NOT_DEPLOYED",
   "files": [
@@ -29,14 +29,14 @@
     {
       "sotwPath": "api/jacob-lannom/v1/coverage.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/coverage.json",
-      "sha256": "a2b5f562be252e12ae72ac70f6f0e3c34e60c2722a60fdeb06cec243559f80c4",
-      "bytes": 261973
+      "sha256": "b4da2cadd12155a05db4bfc64ffb03ccd8adf821b79b224e2dc406452652c834",
+      "bytes": 354576
     },
     {
       "sotwPath": "api/jacob-lannom/v1/current-commentary.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/current-commentary.json",
-      "sha256": "cb59fe3e65c1b18a104e7128790c867bd63f6a2b0e6241f22cf0c6ab95e45f0c",
-      "bytes": 107011
+      "sha256": "1b5b7ad3b6f48a1dfe0582fe4ea5e2b40766fdf662f161f8b1417a78683d8cbd",
+      "bytes": 142500
     },
     {
       "sotwPath": "api/jacob-lannom/v1/source-records/media-4vosdo.json",
@@ -49,6 +49,12 @@
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/source-records/media-daqi89.json",
       "sha256": "f38454931afd82cf28ffa56c85c3143e687f260792984b9c79fcf71257f3ae69",
       "bytes": 18836
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/source-records/media-f9oh8t.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/source-records/media-f9oh8t.json",
+      "sha256": "8223b84fe7522ada97107d4de95546ed6d0a47c8e02cc015f0a5dfd318517f52",
+      "bytes": 45616
     },
     {
       "sotwPath": "api/jacob-lannom/v1/source-records/media-fie2dj.json",
@@ -89,8 +95,8 @@
     {
       "sotwPath": "api/jake/v1/catalog.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jake/v1/catalog.json",
-      "sha256": "c3ab8376fe9deeaefefe7d7a3d777c10a48e98ec2917af147a10f90e8c4c9b00",
-      "bytes": 2536
+      "sha256": "31c5fe8f3e723b101cc1e6de1ddec9f5c0fe73ed201db83137e14389b85cc128",
+      "bytes": 2798
     }
   ]
 }

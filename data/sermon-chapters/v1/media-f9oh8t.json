@@ -1,0 +1,428 @@
+{
+  "schemaVersion": "cgbc-sermon-chapter-markers-v1",
+  "kind": "DERIVED_SERMON_CHAPTER_NAVIGATION_NOT_CANONICAL_MEANING",
+  "status": "EXPORT_READY_PLAYER_INTEGRATION_NOT_VERIFIED",
+  "source": {
+    "sermonStableId": "media-f9oh8t",
+    "sermonDate": "2026-11-04",
+    "canonicalSourceRepository": "joelpsadler/CGBC-Sermon-Player",
+    "canonicalInfoMapPath": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+    "canonicalInfoMapSha256": "16bba210c58d26e449d295e1437625fa4aea1554b280f2de6678c3f452842316",
+    "sourceTimeClock": "ORIGINAL_SRT"
+  },
+  "media": {
+    "audioAvailable": true,
+    "videoAvailable": true,
+    "audioSourceUrl": "https://mcdn.podbean.com/mf/web/wsb8w3nfhv6ujccp/26_11_04_W.mp3",
+    "videoSourceUrl": "https://www.youtube.com/watch?v=fVARe2bwGN8",
+    "youtubeId": "fVARe2bwGN8",
+    "durationSeconds": 1820.0
+  },
+  "adapter": {
+    "resolutionStatus": "ADAPTER_NOT_VERIFIED",
+    "playerBaseUrl": null,
+    "verifiedPlayerSourceBlob": null
+  },
+  "chapters": [
+    {
+      "id": "media-f9oh8t.ch01",
+      "order": 1,
+      "title": "The rock outreach illustration",
+      "startSeconds": 1.266,
+      "endSeconds": 105.966,
+      "startCueId": "1",
+      "endCueId": "39",
+      "scriptureScopes": [],
+      "nodeRefs": [
+        "media-f9oh8t.n001"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch01",
+            "startSeconds": 1.266,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch01",
+            "startSeconds": 1.266,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-f9oh8t.ch02",
+      "order": 2,
+      "title": "The third angel’s warning",
+      "startSeconds": 106.633,
+      "endSeconds": 308.649,
+      "startCueId": "40",
+      "endCueId": "108",
+      "scriptureScopes": [
+        "REV.14.9-11"
+      ],
+      "nodeRefs": [
+        "media-f9oh8t.n010",
+        "media-f9oh8t.n011"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch02",
+            "startSeconds": 106.633,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch02",
+            "startSeconds": 106.633,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-f9oh8t.ch03",
+      "order": 3,
+      "title": "Universalism and the whole counsel of Scripture",
+      "startSeconds": 309.6,
+      "endSeconds": 750.899,
+      "startCueId": "109",
+      "endCueId": "265",
+      "scriptureScopes": [
+        "MAT.25.31-46",
+        "JHN.14.6",
+        "ACT.4.12",
+        "ROM.5.18",
+        "ROM.11.32",
+        "1CO.15.22",
+        "2CO.5.19",
+        "TIT.2.11"
+      ],
+      "nodeRefs": [
+        "media-f9oh8t.n002",
+        "media-f9oh8t.n003",
+        "media-f9oh8t.n008",
+        "media-f9oh8t.n012",
+        "media-f9oh8t.n013",
+        "media-f9oh8t.n014",
+        "media-f9oh8t.n015",
+        "media-f9oh8t.n016",
+        "media-f9oh8t.n017",
+        "media-f9oh8t.n018",
+        "media-f9oh8t.n019"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch03",
+            "startSeconds": 309.6,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch03",
+            "startSeconds": 309.6,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-f9oh8t.ch04",
+      "order": 4,
+      "title": "Conditional immortality and divine justice",
+      "startSeconds": 751.033,
+      "endSeconds": 965.033,
+      "startCueId": "266",
+      "endCueId": "342",
+      "scriptureScopes": [
+        "PSA.51.4"
+      ],
+      "nodeRefs": [
+        "media-f9oh8t.n004",
+        "media-f9oh8t.n020"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch04",
+            "startSeconds": 751.033,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch04",
+            "startSeconds": 751.033,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-f9oh8t.ch05",
+      "order": 5,
+      "title": "What does it mean to destroy body and soul?",
+      "startSeconds": 965.1,
+      "endSeconds": 1031.816,
+      "startCueId": "343",
+      "endCueId": "362",
+      "scriptureScopes": [
+        "MAT.10.28"
+      ],
+      "nodeRefs": [
+        "media-f9oh8t.n021"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch05",
+            "startSeconds": 965.1,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch05",
+            "startSeconds": 965.1,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-f9oh8t.ch06",
+      "order": 6,
+      "title": "The lake of fire and final judgment",
+      "startSeconds": 1032.599,
+      "endSeconds": 1267.983,
+      "startCueId": "363",
+      "endCueId": "453",
+      "scriptureScopes": [
+        "REV.19.20",
+        "REV.20.10",
+        "REV.20.13-15",
+        "PHP.2.9-11",
+        "1CO.15.51-53"
+      ],
+      "nodeRefs": [
+        "media-f9oh8t.n022",
+        "media-f9oh8t.n023",
+        "media-f9oh8t.n024",
+        "media-f9oh8t.n025",
+        "media-f9oh8t.n026"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch06",
+            "startSeconds": 1032.599,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch06",
+            "startSeconds": 1032.599,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-f9oh8t.ch07",
+      "order": 7,
+      "title": "Accountability and the rich man and Lazarus",
+      "startSeconds": 1269.783,
+      "endSeconds": 1525.266,
+      "startCueId": "454",
+      "endCueId": "556",
+      "scriptureScopes": [
+        "LUK.16.19-31"
+      ],
+      "nodeRefs": [
+        "media-f9oh8t.n005",
+        "media-f9oh8t.n009",
+        "media-f9oh8t.n027"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch07",
+            "startSeconds": 1269.783,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch07",
+            "startSeconds": 1269.783,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-f9oh8t.ch08",
+      "order": 8,
+      "title": "Eternal, conscious torment",
+      "startSeconds": 1527.483,
+      "endSeconds": 1698.183,
+      "startCueId": "557",
+      "endCueId": "623",
+      "scriptureScopes": [
+        "REV.14.9-11",
+        "MRK.9.48",
+        "LUK.16.19-31"
+      ],
+      "nodeRefs": [
+        "media-f9oh8t.n006",
+        "media-f9oh8t.n028"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch08",
+            "startSeconds": 1527.483,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch08",
+            "startSeconds": 1527.483,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-f9oh8t.ch09",
+      "order": 9,
+      "title": "Hope in Christ and urgency of the gospel",
+      "startSeconds": 1699.033,
+      "endSeconds": 1797.716,
+      "startCueId": "624",
+      "endCueId": "659",
+      "scriptureScopes": [
+        "LUK.16.19-31",
+        "JHN.14.6"
+      ],
+      "nodeRefs": [
+        "media-f9oh8t.n007"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch09",
+            "startSeconds": 1699.033,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-f9oh8t",
+            "chapterId": "media-f9oh8t.ch09",
+            "startSeconds": 1699.033,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    }
+  ]
+}
