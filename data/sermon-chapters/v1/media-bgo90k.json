@@ -1,0 +1,473 @@
+{
+  "schemaVersion": "cgbc-sermon-chapter-markers-v1",
+  "kind": "DERIVED_SERMON_CHAPTER_NAVIGATION_NOT_CANONICAL_MEANING",
+  "status": "EXPORT_READY_PLAYER_INTEGRATION_NOT_VERIFIED",
+  "source": {
+    "sermonStableId": "media-bgo90k",
+    "sermonDate": "2026-10-28",
+    "canonicalSourceRepository": "joelpsadler/CGBC-Sermon-Player",
+    "canonicalInfoMapPath": "knowledge/2026/2026-10-28_the-tribulation-pt-16.json",
+    "canonicalInfoMapSha256": "368097c814e840b6bc392cd4572832dd9adbc069ad5059a244079143bb9600c5",
+    "sourceTimeClock": "ORIGINAL_SRT"
+  },
+  "media": {
+    "audioAvailable": true,
+    "videoAvailable": true,
+    "audioSourceUrl": "https://mcdn.podbean.com/mf/web/xgy7eynt2esd2kdm/26_10_28_W.mp3",
+    "videoSourceUrl": "https://www.youtube.com/watch?v=fO3g1hZc0ak",
+    "youtubeId": "fO3g1hZc0ak",
+    "durationSeconds": 1542.0
+  },
+  "adapter": {
+    "resolutionStatus": "ADAPTER_NOT_VERIFIED",
+    "playerBaseUrl": null,
+    "verifiedPlayerSourceBlob": null
+  },
+  "chapters": [
+    {
+      "id": "media-bgo90k.ch01",
+      "order": 1,
+      "title": "From the beasts to the victorious Lamb",
+      "startSeconds": 1.266,
+      "endSeconds": 126.599,
+      "startCueId": "1",
+      "endCueId": "41",
+      "scriptureScopes": [
+        "Revelation 13",
+        "Revelation 14"
+      ],
+      "nodeRefs": [
+        "media-bgo90k.n001",
+        "media-bgo90k.n002"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch01",
+            "startSeconds": 1.266,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch01",
+            "startSeconds": 1.266,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-bgo90k.ch02",
+      "order": 2,
+      "title": "Revelation 14 reading and prayer",
+      "startSeconds": 126.666,
+      "endSeconds": 251.766,
+      "startCueId": "42",
+      "endCueId": "84",
+      "scriptureScopes": [
+        "Revelation 14:1-13"
+      ],
+      "nodeRefs": [
+        "media-bgo90k.n003"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch02",
+            "startSeconds": 126.666,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch02",
+            "startSeconds": 126.666,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-bgo90k.ch03",
+      "order": 3,
+      "title": "The Lamb on Mount Zion",
+      "startSeconds": 252.849,
+      "endSeconds": 350.1,
+      "startCueId": "85",
+      "endCueId": "115",
+      "scriptureScopes": [
+        "Revelation 14:1-5",
+        "Psalm 2:6",
+        "Hebrews 12:22"
+      ],
+      "nodeRefs": [
+        "media-bgo90k.n004",
+        "media-bgo90k.n005"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch03",
+            "startSeconds": 252.849,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch03",
+            "startSeconds": 252.849,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-bgo90k.ch04",
+      "order": 4,
+      "title": "True worship and the heavenly sound",
+      "startSeconds": 350.699,
+      "endSeconds": 522.116,
+      "startCueId": "116",
+      "endCueId": "176",
+      "scriptureScopes": [
+        "Revelation 14:1-5",
+        "Revelation 1:15",
+        "Revelation 6:1",
+        "Revelation 5:8"
+      ],
+      "nodeRefs": [
+        "media-bgo90k.n006",
+        "media-bgo90k.n007",
+        "media-bgo90k.n008"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch04",
+            "startSeconds": 350.699,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch04",
+            "startSeconds": 350.699,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-bgo90k.ch05",
+      "order": 5,
+      "title": "A new song and the victory of Christ",
+      "startSeconds": 523.633,
+      "endSeconds": 679.733,
+      "startCueId": "177",
+      "endCueId": "234",
+      "scriptureScopes": [
+        "Revelation 14:1-5",
+        "Revelation 7:3-8"
+      ],
+      "nodeRefs": [
+        "media-bgo90k.n009",
+        "media-bgo90k.n010",
+        "media-bgo90k.n011",
+        "media-bgo90k.n012"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch05",
+            "startSeconds": 523.633,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch05",
+            "startSeconds": 523.633,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-bgo90k.ch06",
+      "order": 6,
+      "title": "The everlasting gospel and the hour of judgment",
+      "startSeconds": 681.133,
+      "endSeconds": 923.516,
+      "startCueId": "235",
+      "endCueId": "317",
+      "scriptureScopes": [
+        "Revelation 14:6-7",
+        "2 Corinthians 2:14-16"
+      ],
+      "nodeRefs": [
+        "media-bgo90k.n013",
+        "media-bgo90k.n014",
+        "media-bgo90k.n015",
+        "media-bgo90k.n016"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch06",
+            "startSeconds": 681.133,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch06",
+            "startSeconds": 681.133,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-bgo90k.ch07",
+      "order": 7,
+      "title": "Fear, glorify and worship God alone",
+      "startSeconds": 923.583,
+      "endSeconds": 1106.933,
+      "startCueId": "318",
+      "endCueId": "381",
+      "scriptureScopes": [
+        "Revelation 14:6-7",
+        "Exodus 20:3",
+        "Philippians 2:9-11"
+      ],
+      "nodeRefs": [
+        "media-bgo90k.n017",
+        "media-bgo90k.n018",
+        "media-bgo90k.n019",
+        "media-bgo90k.n020"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch07",
+            "startSeconds": 923.583,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch07",
+            "startSeconds": 923.583,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-bgo90k.ch08",
+      "order": 8,
+      "title": "The fall of Babylon",
+      "startSeconds": 1107.0,
+      "endSeconds": 1225.633,
+      "startCueId": "382",
+      "endCueId": "418",
+      "scriptureScopes": [
+        "Revelation 14:8",
+        "Revelation 17",
+        "Revelation 18"
+      ],
+      "nodeRefs": [
+        "media-bgo90k.n021",
+        "media-bgo90k.n022"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch08",
+            "startSeconds": 1107.0,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch08",
+            "startSeconds": 1107.0,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-bgo90k.ch09",
+      "order": 9,
+      "title": "The third angel and the undiluted cup",
+      "startSeconds": 1227.183,
+      "endSeconds": 1445.033,
+      "startCueId": "419",
+      "endCueId": "487",
+      "scriptureScopes": [
+        "Revelation 14:9-11",
+        "Jeremiah 25:15-17"
+      ],
+      "nodeRefs": [
+        "media-bgo90k.n023",
+        "media-bgo90k.n024",
+        "media-bgo90k.n025",
+        "media-bgo90k.n026"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch09",
+            "startSeconds": 1227.183,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch09",
+            "startSeconds": 1227.183,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-bgo90k.ch10",
+      "order": 10,
+      "title": "Readiness, lasting treasure and witness",
+      "startSeconds": 1446.849,
+      "endSeconds": 1521.133,
+      "startCueId": "488",
+      "endCueId": "515",
+      "scriptureScopes": [
+        "Revelation 14:9-11",
+        "Romans 8:18-25",
+        "Matthew 6:19-24",
+        "1 Corinthians 3:5-9"
+      ],
+      "nodeRefs": [
+        "media-bgo90k.n027",
+        "media-bgo90k.n028",
+        "media-bgo90k.n029"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch10",
+            "startSeconds": 1446.849,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-bgo90k",
+            "chapterId": "media-bgo90k.ch10",
+            "startSeconds": 1446.849,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    }
+  ]
+}
