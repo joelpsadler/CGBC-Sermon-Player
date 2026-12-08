@@ -1,0 +1,524 @@
+{
+  "schemaVersion": "cgbc-sermon-chapter-markers-v1",
+  "kind": "DERIVED_SERMON_CHAPTER_NAVIGATION_NOT_CANONICAL_MEANING",
+  "status": "EXPORT_READY_PLAYER_INTEGRATION_NOT_VERIFIED",
+  "source": {
+    "sermonStableId": "media-6xn8kf",
+    "sermonDate": "2026-12-06",
+    "canonicalSourceRepository": "joelpsadler/CGBC-Sermon-Player",
+    "canonicalInfoMapPath": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
+    "canonicalInfoMapSha256": "210cd6cff8f83b4c5aca4f3dd867dd868eb92f39250718d53aac5a4a7c06e66e",
+    "sourceTimeClock": "ORIGINAL_SRT"
+  },
+  "media": {
+    "audioAvailable": true,
+    "videoAvailable": true,
+    "audioSourceUrl": "https://mcdn.podbean.com/mf/web/fsiwygucyzhckup9/261206_S.mp3",
+    "videoSourceUrl": "https://www.youtube.com/watch?v=nL9tNaqLakY",
+    "youtubeId": "nL9tNaqLakY",
+    "durationSeconds": 1923.0
+  },
+  "adapter": {
+    "resolutionStatus": "ADAPTER_NOT_VERIFIED",
+    "playerBaseUrl": null,
+    "verifiedPlayerSourceBlob": null
+  },
+  "chapters": [
+    {
+      "id": "media-6xn8kf.ch01",
+      "order": 1,
+      "title": "The Gospel Changes How We Live",
+      "startSeconds": 1.266,
+      "endSeconds": 156.65,
+      "startCueId": 1,
+      "endCueId": 54,
+      "scriptureScopes": [
+        "ROM"
+      ],
+      "nodeRefs": [
+        "media-6xn8kf.n001",
+        "media-6xn8kf.n030"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch01",
+            "startSeconds": 1.266,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch01",
+            "startSeconds": 1.266,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-6xn8kf.ch02",
+      "order": 2,
+      "title": "Scripture, Obedience, And Romans 13",
+      "startSeconds": 157.683,
+      "endSeconds": 348.233,
+      "startCueId": 55,
+      "endCueId": 123,
+      "scriptureScopes": [
+        "ROM.13",
+        "ROM.13.1",
+        "JAS.1.22"
+      ],
+      "nodeRefs": [
+        "media-6xn8kf.n002",
+        "media-6xn8kf.n003",
+        "media-6xn8kf.n004",
+        "media-6xn8kf.n026"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch02",
+            "startSeconds": 157.683,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch02",
+            "startSeconds": 157.683,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-6xn8kf.ch03",
+      "order": 3,
+      "title": "Earthly Government And The Church’S Responsibility",
+      "startSeconds": 350.05,
+      "endSeconds": 628.383,
+      "startCueId": 124,
+      "endCueId": 219,
+      "scriptureScopes": [
+        "ROM.13.1"
+      ],
+      "nodeRefs": [
+        "media-6xn8kf.n003",
+        "media-6xn8kf.n031"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch03",
+            "startSeconds": 350.05,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch03",
+            "startSeconds": 350.05,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-6xn8kf.ch04",
+      "order": 4,
+      "title": "Citizens Of Heaven",
+      "startSeconds": 629.433,
+      "endSeconds": 682.333,
+      "startCueId": 220,
+      "endCueId": 237,
+      "scriptureScopes": [
+        "PHP.3.20"
+      ],
+      "nodeRefs": [
+        "media-6xn8kf.n007"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch04",
+            "startSeconds": 629.433,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch04",
+            "startSeconds": 629.433,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-6xn8kf.ch05",
+      "order": 5,
+      "title": "Submission Even Under Difficult Rulers",
+      "startSeconds": 683.833,
+      "endSeconds": 924.716,
+      "startCueId": 238,
+      "endCueId": 317,
+      "scriptureScopes": [
+        "ROM.13.1",
+        "ROM.1.7",
+        "ACT.18.2"
+      ],
+      "nodeRefs": [
+        "media-6xn8kf.n003",
+        "media-6xn8kf.n006",
+        "media-6xn8kf.n008",
+        "media-6xn8kf.n027"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch05",
+            "startSeconds": 683.833,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch05",
+            "startSeconds": 683.833,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-6xn8kf.ch06",
+      "order": 6,
+      "title": "Authority Comes From God",
+      "startSeconds": 926.533,
+      "endSeconds": 1049.283,
+      "startCueId": 318,
+      "endCueId": 355,
+      "scriptureScopes": [
+        "ROM.13.1",
+        "DAN.2.20-21",
+        "DAN.4.17"
+      ],
+      "nodeRefs": [
+        "media-6xn8kf.n003",
+        "media-6xn8kf.n009",
+        "media-6xn8kf.n010"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch06",
+            "startSeconds": 926.533,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch06",
+            "startSeconds": 926.533,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-6xn8kf.ch07",
+      "order": 7,
+      "title": "God Raises And Removes Rulers",
+      "startSeconds": 1050.633,
+      "endSeconds": 1270.133,
+      "startCueId": 356,
+      "endCueId": 427,
+      "scriptureScopes": [
+        "JER.27.4-7",
+        "ISA.45.1-7",
+        "PSA.75.6-7",
+        "PRO.8.15-16",
+        "JOB.12.18-19"
+      ],
+      "nodeRefs": [
+        "media-6xn8kf.n011",
+        "media-6xn8kf.n012",
+        "media-6xn8kf.n013",
+        "media-6xn8kf.n014",
+        "media-6xn8kf.n015"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch07",
+            "startSeconds": 1050.633,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch07",
+            "startSeconds": 1050.633,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-6xn8kf.ch08",
+      "order": 8,
+      "title": "Jesus Before Pilate",
+      "startSeconds": 1273.5,
+      "endSeconds": 1359.483,
+      "startCueId": 428,
+      "endCueId": 452,
+      "scriptureScopes": [
+        "JHN.19.10-11"
+      ],
+      "nodeRefs": [
+        "media-6xn8kf.n016",
+        "media-6xn8kf.n028",
+        "media-6xn8kf.n029"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch08",
+            "startSeconds": 1273.5,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch08",
+            "startSeconds": 1273.5,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-6xn8kf.ch09",
+      "order": 9,
+      "title": "Submission Begins With God",
+      "startSeconds": 1362.599,
+      "endSeconds": 1476.533,
+      "startCueId": 453,
+      "endCueId": 494,
+      "scriptureScopes": [
+        "JAS.4.7",
+        "ROM.13.1"
+      ],
+      "nodeRefs": [
+        "media-6xn8kf.n003",
+        "media-6xn8kf.n017"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch09",
+            "startSeconds": 1362.599,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch09",
+            "startSeconds": 1362.599,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-6xn8kf.ch10",
+      "order": 10,
+      "title": "When Obedience To God Conflicts With Man",
+      "startSeconds": 1479.033,
+      "endSeconds": 1650.116,
+      "startCueId": 495,
+      "endCueId": 547,
+      "scriptureScopes": [
+        "EXO.1.15-22",
+        "EXO.2.1-3",
+        "JOS.2.1-6",
+        "DAN.3.14-18",
+        "DAN.6.7-10",
+        "ACT.4.18-20",
+        "ACT.16.22-26",
+        "ACT.5.29-32"
+      ],
+      "nodeRefs": [
+        "media-6xn8kf.n018",
+        "media-6xn8kf.n019",
+        "media-6xn8kf.n020",
+        "media-6xn8kf.n021",
+        "media-6xn8kf.n022",
+        "media-6xn8kf.n023",
+        "media-6xn8kf.n024",
+        "media-6xn8kf.n025"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch10",
+            "startSeconds": 1479.033,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch10",
+            "startSeconds": 1479.033,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-6xn8kf.ch11",
+      "order": 11,
+      "title": "Pride, Joy, And Hope In Christ",
+      "startSeconds": 1652.766,
+      "endSeconds": 1900.2,
+      "startCueId": 548,
+      "endCueId": 622,
+      "scriptureScopes": [
+        "ROM.13.1",
+        "PHP.3.20"
+      ],
+      "nodeRefs": [
+        "media-6xn8kf.n003",
+        "media-6xn8kf.n007",
+        "media-6xn8kf.n033"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch11",
+            "startSeconds": 1652.766,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": true,
+          "target": {
+            "stableId": "media-6xn8kf",
+            "chapterId": "media-6xn8kf.ch11",
+            "startSeconds": 1652.766,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "video"
+          },
+          "resolvedUrl": null
+        }
+      }
+    }
+  ]
+}
