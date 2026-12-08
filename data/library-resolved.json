@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-08T00:09:11.364Z",
+  "generatedAt": "2026-12-08T01:45:22.297Z",
   "version": 1,
   "sourceSummary": {
-    "rssItems": 195,
-    "archiveItems": 195,
-    "videoMatchedItems": 187,
-    "transcriptMatchedItems": 62,
-    "quoteCandidateCount": 4652
+    "rssItems": 196,
+    "archiveItems": 196,
+    "videoMatchedItems": 188,
+    "transcriptMatchedItems": 63,
+    "quoteCandidateCount": 4727
   },
   "totals": {
-    "audioPlaysTotal": 6654,
-    "audioEpisodesTotal": 195
+    "audioPlaysTotal": 6657,
+    "audioEpisodesTotal": 196
   },
   "current": {
     "strategy": "auto_detect_by_sunday_wednesday_lanes",
@@ -20,19 +20,19 @@
       "wednesday": ""
     },
     "seriesKeys": [
-      "romans-chapter-12",
+      "romans-chapter-13",
       "the-tribulation"
     ],
     "lanes": {
       "sunday": {
         "lane": "sunday",
-        "seriesKey": "romans-chapter-12",
-        "seriesName": "Romans Chapter 12",
+        "seriesKey": "romans-chapter-13",
+        "seriesName": "Romans Chapter 13",
         "studyKey": "the-book-of-romans",
         "studyName": "The Book of Romans",
-        "detectedFromEpisode": "media-lopbt8",
-        "detectedFromDate": "2026-11-29",
-        "detectedFromTitle": "The Impact of the Gospel (In Relationships) Pt. 13 (Overcoming Evil with Good)",
+        "detectedFromEpisode": "media-6xn8kf",
+        "detectedFromDate": "2026-12-06",
+        "detectedFromTitle": "The Impact of the Gospel in Relation to the Government Pt. 1 (Tension Between Two Kingdoms)",
         "source": "auto_detected_by_publish_day_lane"
       },
       "wednesday": {
@@ -95,6 +95,464 @@
     }
   ],
   "items": [
+    {
+      "stableId": "media-6xn8kf",
+      "sourceKey": {
+        "mediaUrl": "https://mcdn.podbean.com/mf/web/fsiwygucyzhckup9/261206_S.mp3",
+        "rssGuid": "broJacobcedargrovebaptist.podbean.com/ea3c6454-5f72-3dc1-a45d-868592b4a148"
+      },
+      "links": {
+        "episodeUrl": "https://broJacobcedargrovebaptist.podbean.com/e/asdfasdf-1796689600/",
+        "shareUrl": "https://brojacobcedargrovebaptist.podbean.com/e/asdfasdf-1796689600/"
+      },
+      "title": {
+        "episodeName": "The Impact of the Gospel in Relation to the Government Pt. 1",
+        "subtitle": "Tension Between Two Kingdoms",
+        "display": "The Impact of the Gospel in Relation to the Government Pt. 1 (Tension Between Two Kingdoms)"
+      },
+      "series": {
+        "name": "Romans Chapter 13",
+        "key": "romans-chapter-13",
+        "type": "expositional"
+      },
+      "study": {
+        "name": "The Book of Romans",
+        "key": "the-book-of-romans",
+        "type": "book_study"
+      },
+      "scripture": {
+        "raw": "Romans 13:1",
+        "display": "Romans 13:1",
+        "book": "Romans",
+        "bookKey": "romans",
+        "isVarious": false
+      },
+      "references": {
+        "raw": "Romans 13:2-7, Romans 1:7, Philippians 3:20, Acts 18:2, Daniel 2:20-21, Daniel 4:17, Jeremiah 27:4-7, Isaiah 45:1-7, Psalm 75:6-7, Proverbs 8:15-16, Job 12:18-19, John 19:10-11, James 4:7, Exodus 1:15-22, Exodus 2:1-3, Joshua 2:1-6, Daniel 3:14-18, Daniel 6:7-10, Acts 4:18-20, Acts 16:22-26, Acts 5:29-32",
+        "display": "Romans 13:2-7, Romans 1:7, Philippians 3:20, Acts 18:2, Daniel 2:20-21, Daniel 4:17, Jeremiah 27:4-7, Isaiah 45:1-7, Psalm 75:6-7, Proverbs 8:15-16, Job 12:18-19, John 19:10-11, James 4:7, Exodus 1:15-22, Exodus 2:1-3, Joshua 2:1-6, Daniel 3:14-18, Daniel 6:7-10, Acts 4:18-20, Acts 16:22-26, Acts 5:29-32",
+        "tokens": [
+          "Romans 13:2-7",
+          "Romans 13:2",
+          "Romans 13:3",
+          "Romans 13:4",
+          "Romans 13:5",
+          "Romans 13:6",
+          "Romans 13:7",
+          "Romans 1:7",
+          "Philippians 3:20",
+          "Acts 18:2",
+          "Daniel 2:20-21",
+          "Daniel 2:20",
+          "Daniel 2:21",
+          "Daniel 4:17",
+          "Jeremiah 27:4-7",
+          "Jeremiah 27:4",
+          "Jeremiah 27:5",
+          "Jeremiah 27:6",
+          "Jeremiah 27:7",
+          "Isaiah 45:1-7",
+          "Isaiah 45:1",
+          "Isaiah 45:2",
+          "Isaiah 45:3",
+          "Isaiah 45:4",
+          "Isaiah 45:5",
+          "Isaiah 45:6",
+          "Isaiah 45:7",
+          "Psalm 75:6-7",
+          "Psalm 75:6",
+          "Psalm 75:7",
+          "Proverbs 8:15-16",
+          "Proverbs 8:15",
+          "Proverbs 8:16",
+          "Job 12:18-19",
+          "Job 12:18",
+          "Job 12:19",
+          "John 19:10-11",
+          "John 19:10",
+          "John 19:11",
+          "James 4:7",
+          "Exodus 1:15-22",
+          "Exodus 1:15",
+          "Exodus 1:16",
+          "Exodus 1:17",
+          "Exodus 1:18",
+          "Exodus 1:19",
+          "Exodus 1:20",
+          "Exodus 1:21",
+          "Exodus 1:22",
+          "Exodus 2:1-3",
+          "Exodus 2:1",
+          "Exodus 2:2",
+          "Exodus 2:3",
+          "Joshua 2:1-6",
+          "Joshua 2:1",
+          "Joshua 2:2",
+          "Joshua 2:3",
+          "Joshua 2:4",
+          "Joshua 2:5",
+          "Joshua 2:6",
+          "Daniel 3:14-18",
+          "Daniel 3:14",
+          "Daniel 3:15",
+          "Daniel 3:16",
+          "Daniel 3:17",
+          "Daniel 3:18",
+          "Daniel 6:7-10",
+          "Daniel 6:7",
+          "Daniel 6:8",
+          "Daniel 6:9",
+          "Daniel 6:10",
+          "Acts 4:18-20",
+          "Acts 4:18",
+          "Acts 4:19",
+          "Acts 4:20",
+          "Acts 16:22-26",
+          "Acts 16:22",
+          "Acts 16:23",
+          "Acts 16:24",
+          "Acts 16:25",
+          "Acts 16:26",
+          "Acts 5:29-32",
+          "Acts 5:29",
+          "Acts 5:30",
+          "Acts 5:31",
+          "Acts 5:32"
+        ],
+        "searchTokens": [
+          "Romans 13:1",
+          "Romans 13:2-7",
+          "Romans 13:2",
+          "Romans 13:3",
+          "Romans 13:4",
+          "Romans 13:5",
+          "Romans 13:6",
+          "Romans 13:7",
+          "Romans 1:7",
+          "Philippians 3:20",
+          "Acts 18:2",
+          "Daniel 2:20-21",
+          "Daniel 2:20",
+          "Daniel 2:21",
+          "Daniel 4:17",
+          "Jeremiah 27:4-7",
+          "Jeremiah 27:4",
+          "Jeremiah 27:5",
+          "Jeremiah 27:6",
+          "Jeremiah 27:7",
+          "Isaiah 45:1-7",
+          "Isaiah 45:1",
+          "Isaiah 45:2",
+          "Isaiah 45:3",
+          "Isaiah 45:4",
+          "Isaiah 45:5",
+          "Isaiah 45:6",
+          "Isaiah 45:7",
+          "Psalm 75:6-7",
+          "Psalm 75:6",
+          "Psalm 75:7",
+          "Proverbs 8:15-16",
+          "Proverbs 8:15",
+          "Proverbs 8:16",
+          "Job 12:18-19",
+          "Job 12:18",
+          "Job 12:19",
+          "John 19:10-11",
+          "John 19:10",
+          "John 19:11",
+          "James 4:7",
+          "Exodus 1:15-22",
+          "Exodus 1:15",
+          "Exodus 1:16",
+          "Exodus 1:17",
+          "Exodus 1:18",
+          "Exodus 1:19",
+          "Exodus 1:20",
+          "Exodus 1:21",
+          "Exodus 1:22",
+          "Exodus 2:1-3",
+          "Exodus 2:1",
+          "Exodus 2:2",
+          "Exodus 2:3",
+          "Joshua 2:1-6",
+          "Joshua 2:1",
+          "Joshua 2:2",
+          "Joshua 2:3",
+          "Joshua 2:4",
+          "Joshua 2:5",
+          "Joshua 2:6",
+          "Daniel 3:14-18",
+          "Daniel 3:14",
+          "Daniel 3:15",
+          "Daniel 3:16",
+          "Daniel 3:17",
+          "Daniel 3:18",
+          "Daniel 6:7-10",
+          "Daniel 6:7",
+          "Daniel 6:8",
+          "Daniel 6:9",
+          "Daniel 6:10",
+          "Acts 4:18-20",
+          "Acts 4:18",
+          "Acts 4:19",
+          "Acts 4:20",
+          "Acts 16:22-26",
+          "Acts 16:22",
+          "Acts 16:23",
+          "Acts 16:24",
+          "Acts 16:25",
+          "Acts 16:26",
+          "Acts 5:29-32",
+          "Acts 5:29",
+          "Acts 5:30",
+          "Acts 5:31",
+          "Acts 5:32"
+        ]
+      },
+      "search": {
+        "scriptureTokens": [
+          "Romans 13:1",
+          "Romans 13:2-7",
+          "Romans 13:2",
+          "Romans 13:3",
+          "Romans 13:4",
+          "Romans 13:5",
+          "Romans 13:6",
+          "Romans 13:7",
+          "Romans 1:7",
+          "Philippians 3:20",
+          "Acts 18:2",
+          "Daniel 2:20-21",
+          "Daniel 2:20",
+          "Daniel 2:21",
+          "Daniel 4:17",
+          "Jeremiah 27:4-7",
+          "Jeremiah 27:4",
+          "Jeremiah 27:5",
+          "Jeremiah 27:6",
+          "Jeremiah 27:7",
+          "Isaiah 45:1-7",
+          "Isaiah 45:1",
+          "Isaiah 45:2",
+          "Isaiah 45:3",
+          "Isaiah 45:4",
+          "Isaiah 45:5",
+          "Isaiah 45:6",
+          "Isaiah 45:7",
+          "Psalm 75:6-7",
+          "Psalm 75:6",
+          "Psalm 75:7",
+          "Proverbs 8:15-16",
+          "Proverbs 8:15",
+          "Proverbs 8:16",
+          "Job 12:18-19",
+          "Job 12:18",
+          "Job 12:19",
+          "John 19:10-11",
+          "John 19:10",
+          "John 19:11",
+          "James 4:7",
+          "Exodus 1:15-22",
+          "Exodus 1:15",
+          "Exodus 1:16",
+          "Exodus 1:17",
+          "Exodus 1:18",
+          "Exodus 1:19",
+          "Exodus 1:20",
+          "Exodus 1:21",
+          "Exodus 1:22",
+          "Exodus 2:1-3",
+          "Exodus 2:1",
+          "Exodus 2:2",
+          "Exodus 2:3",
+          "Joshua 2:1-6",
+          "Joshua 2:1",
+          "Joshua 2:2",
+          "Joshua 2:3",
+          "Joshua 2:4",
+          "Joshua 2:5",
+          "Joshua 2:6",
+          "Daniel 3:14-18",
+          "Daniel 3:14",
+          "Daniel 3:15",
+          "Daniel 3:16",
+          "Daniel 3:17",
+          "Daniel 3:18",
+          "Daniel 6:7-10",
+          "Daniel 6:7",
+          "Daniel 6:8",
+          "Daniel 6:9",
+          "Daniel 6:10",
+          "Acts 4:18-20",
+          "Acts 4:18",
+          "Acts 4:19",
+          "Acts 4:20",
+          "Acts 16:22-26",
+          "Acts 16:22",
+          "Acts 16:23",
+          "Acts 16:24",
+          "Acts 16:25",
+          "Acts 16:26",
+          "Acts 5:29-32",
+          "Acts 5:29",
+          "Acts 5:30",
+          "Acts 5:31",
+          "Acts 5:32"
+        ],
+        "hasTranscriptText": true
+      },
+      "collections": [],
+      "bookTags": [
+        {
+          "name": "Romans",
+          "key": "romans"
+        },
+        {
+          "name": "Philippians",
+          "key": "philippians"
+        },
+        {
+          "name": "Acts",
+          "key": "acts"
+        },
+        {
+          "name": "Daniel",
+          "key": "daniel"
+        },
+        {
+          "name": "Jeremiah",
+          "key": "jeremiah"
+        },
+        {
+          "name": "Isaiah",
+          "key": "isaiah"
+        },
+        {
+          "name": "Psalms",
+          "key": "psalms"
+        },
+        {
+          "name": "Proverbs",
+          "key": "proverbs"
+        },
+        {
+          "name": "Job",
+          "key": "job"
+        },
+        {
+          "name": "John",
+          "key": "john"
+        },
+        {
+          "name": "James",
+          "key": "james"
+        },
+        {
+          "name": "Exodus",
+          "key": "exodus"
+        },
+        {
+          "name": "Joshua",
+          "key": "joshua"
+        }
+      ],
+      "speaker": "Pastor Jacob Lannom",
+      "date": {
+        "raw": "12/06/2026",
+        "iso": "2026-12-06",
+        "year": 2026,
+        "month": 12,
+        "monthName": "December",
+        "day": 6
+      },
+      "transcript": {
+        "hasTranscript": true,
+        "defaultLanguage": "en",
+        "languages": {
+          "en": {
+            "language": "en",
+            "incomingFile": "transcripts_incoming/2026-12-06.srt",
+            "cleanFile": "transcripts_clean/en/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.srt",
+            "displayFile": "transcripts_display/en/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.srt",
+            "jsonFile": "data/transcripts/en/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
+            "displayJsonFile": "data/transcripts/en/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.display.json",
+            "segmentCount": 622,
+            "displaySegmentCount": 537
+          }
+        },
+        "incomingFile": "transcripts_incoming/2026-12-06.srt",
+        "cleanFile": "transcripts_clean/en/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.srt",
+        "displayFile": "transcripts_display/en/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.srt",
+        "jsonFile": "data/transcripts/en/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
+        "displayJsonFile": "data/transcripts/en/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.display.json",
+        "segmentCount": 622,
+        "displaySegmentCount": 537
+      },
+      "audio": {
+        "hasAudio": true,
+        "url": "https://mcdn.podbean.com/mf/web/fsiwygucyzhckup9/261206_S.mp3",
+        "plays": 0,
+        "durationSeconds": 1923,
+        "statsMatchStrategy": "media_url"
+      },
+      "video": {
+        "hasVideo": true,
+        "youtubeId": "nL9tNaqLakY",
+        "url": "https://www.youtube.com/watch?v=nL9tNaqLakY",
+        "views": 0
+      },
+      "art": {
+        "episode": {
+          "square": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog17428071/Romans_13_Square_3Kx3K_Web.jpg",
+          "wide": "https://i.ytimg.com/vi/nL9tNaqLakY/maxresdefault.jpg"
+        },
+        "series": {
+          "square": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog17428071/Romans_13_Square_3Kx3K_Web.jpg",
+          "wide": "https://i.ytimg.com/vi/nL9tNaqLakY/maxresdefault.jpg"
+        },
+        "study": {
+          "square": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog17428071/2611129_PC.jpg",
+          "wide": "https://i.ytimg.com/vi/L2b-OWsJWcI/maxresdefault.jpg"
+        }
+      },
+      "memberships": {
+        "series": [
+          "romans-chapter-13"
+        ],
+        "studies": [
+          "the-book-of-romans"
+        ],
+        "bibleBooks": [
+          "romans",
+          "philippians",
+          "acts",
+          "daniel",
+          "jeremiah",
+          "isaiah",
+          "psalms",
+          "proverbs",
+          "job",
+          "john",
+          "james",
+          "exodus",
+          "joshua"
+        ],
+        "collections": [],
+        "byYear": [
+          "2026"
+        ],
+        "byMonth": [
+          "2026-12"
+        ]
+      },
+      "presentation": {
+        "bibleBooksMode": "series_group"
+      },
+      "flags": {
+        "isStandaloneEpisode": false,
+        "includeInAudioTotals": true,
+        "includeInVideoTotals": true
+      }
+    },
     {
       "stableId": "media-lopbt8",
       "sourceKey": {
@@ -595,7 +1053,7 @@
       "audio": {
         "hasAudio": true,
         "url": "https://mcdn.podbean.com/mf/web/cgat4a2ab5m5zpiz/26_11_18_W.mp3",
-        "plays": 5,
+        "plays": 6,
         "durationSeconds": 1732,
         "statsMatchStrategy": "media_url"
       },
@@ -27504,7 +27962,7 @@
       "audio": {
         "hasAudio": true,
         "url": "https://mcdn.podbean.com/mf/web/uqit7qga4s6ys3ms/05_26_24_Results_of_the_Merciful_Wrath_of_God7qbip.mp3",
-        "plays": 36,
+        "plays": 37,
         "durationSeconds": 2064,
         "statsMatchStrategy": "media_url"
       },
@@ -28029,7 +28487,7 @@
       "audio": {
         "hasAudio": true,
         "url": "https://mcdn.podbean.com/mf/web/yc89bydun26y4dsj/4_28_24_Gods_Merciful_Wrath_Pt19k6h7.mp3",
-        "plays": 24,
+        "plays": 25,
         "durationSeconds": 2144,
         "statsMatchStrategy": "media_url"
       },
