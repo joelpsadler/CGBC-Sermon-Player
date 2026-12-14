@@ -4,7 +4,7 @@
   "sourceRepository": "SOTW-Historical-Commentaries/historical-commentary-resources",
   "mirrorRepository": "joelpsadler/CGBC-Sermon-Player",
   "mirrorPrefix": "knowledge/author-archive-mirror/sotw-root",
-  "sourceBaselineCommit": "55d0c72370cc294e216560c9a8bcc5284ffd07d1",
+  "sourceBaselineCommit": "6006469233da229274b5131a3d7d15bac2f7ce71",
   "scope": "PUBLIC_SAFE_JACOB_AUTHOR_ARCHIVE_ONLY",
   "installStatus": "STAGED_NOT_DEPLOYED",
   "files": [
@@ -37,6 +37,450 @@
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/current-commentary.json",
       "sha256": "3d3150c765e067a001eac8f63bb3ae0ed8a9a6eb04db3bdda975f8f1342b10e5",
       "bytes": 212608
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/1CO.13.4-7.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/1CO.13.4-7.json",
+      "sha256": "4a4f2b7bdf11503a2475dd2fe7717962c3b8d5ae6f80717cc98d74271e8da743",
+      "bytes": 382
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/1CO.15.51-53.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/1CO.15.51-53.json",
+      "sha256": "0b1e6642ecfc7611714b08f7b2b363d60ad617fe109aa0cb8a9590d6113935ee",
+      "bytes": 186
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/1CO.5.1-13.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/1CO.5.1-13.json",
+      "sha256": "6b8fe256f5ff6220d0aaa81bf878bdc75450c623e104d44e7636019ee9cf8270",
+      "bytes": 523
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/1SA.24.16-19.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/1SA.24.16-19.json",
+      "sha256": "771701223456eeb25dcb3e6e0256adfd20793c55e90caa0d5c29cb08869fab5a",
+      "bytes": 507
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/1SA.24.3-7.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/1SA.24.3-7.json",
+      "sha256": "e7ff3e8eca42b00ae6406b98986bae669e364972c969afa66e0b35c42f0b2587",
+      "bytes": 476
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/1TH.4.16-18.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/1TH.4.16-18.json",
+      "sha256": "735ccef4cd2bb0eafb9f247d70d9ef3488cd78e3ca226a0bf5906e18af21f204",
+      "bytes": 503
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/2CO.2.14-16.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/2CO.2.14-16.json",
+      "sha256": "935d8d72bcac8a530c3369302c31d73308014fe18de8a9d9de6eb73e618fa587",
+      "bytes": 185
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ACT.18.2.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ACT.18.2.json",
+      "sha256": "b99883f7c7ea33a105061f55b2fb543c16e58ccb992fe695676625f948d7dab9",
+      "bytes": 182
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ACT.2.37-41.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ACT.2.37-41.json",
+      "sha256": "de04e613ae0b66112dbbdf88abc37f8fc0c41063f8d96065a9d166a1794451ad",
+      "bytes": 185
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ACT.2.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ACT.2.json",
+      "sha256": "9e0931224e4c499062b262812bf7ede79bf701597f8ba2f5e0d5b9f7502edb3b",
+      "bytes": 402
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ACT.4.12.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ACT.4.12.json",
+      "sha256": "645e8adde3aa972a49f843d7921333d2244a75616ee7b201879d7ac2728f8d74",
+      "bytes": 182
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ACT.5.29-32.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ACT.5.29-32.json",
+      "sha256": "9c3b5630fded99875a4d01f92187f520cc80f109f9080276607c57be4f793320",
+      "bytes": 185
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ACT.6.1-7.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ACT.6.1-7.json",
+      "sha256": "e6cda44a06da672975c0d927b3bf3d77463a20f32948ee840992b6c60b6dbca2",
+      "bytes": 510
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ACT.7.54-60.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ACT.7.54-60.json",
+      "sha256": "e255be470e37786484c65bae4f243dcb27725de62993a7b555b49bf483f52760",
+      "bytes": 505
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/DAN.2.20-21.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/DAN.2.20-21.json",
+      "sha256": "4cc1f45378128f600d4fd83c18474f3d17bf8af6ec9dd4a4c81ad4339102ed25",
+      "bytes": 185
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/DAN.4.17.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/DAN.4.17.json",
+      "sha256": "40ff2a268dcafc64982b8b01d1d726ffb96a5638e4fedeea98f440b8cc89622f",
+      "bytes": 182
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/EPH.2.1-5.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/EPH.2.1-5.json",
+      "sha256": "ed34ab7031ea0aa2c6e9c8b9c1c8d8a2135df17b96e585ae3617e5c8d0c67f67",
+      "bytes": 183
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/EPH.4.11-16.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/EPH.4.11-16.json",
+      "sha256": "a4cf18ae33a0b4131ae178d61907ef7712049a3b5eb71ad14bcd096c98f90fc0",
+      "bytes": 498
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/EPH.4.26-27.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/EPH.4.26-27.json",
+      "sha256": "2e0098776063417b06cbb8400a84113d109c59b80462c320d6d4da03c07d94d4",
+      "bytes": 185
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/EPH.4.32.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/EPH.4.32.json",
+      "sha256": "34f8702493a103395f752ea7e74498d0cef7fe346f9bc84ee6c6d7f0b1913ed0",
+      "bytes": 182
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/EXO.1.15-22.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/EXO.1.15-22.json",
+      "sha256": "532204f491f42406b1e0141d0561f928587b32b7ca879dc2241fd6f8c21a614d",
+      "bytes": 185
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/EXO.20.3.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/EXO.20.3.json",
+      "sha256": "b15508902afc5c616539db736304f30a15206e125a6cfbb0d727feae69a8a45a",
+      "bytes": 182
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/GAL.6.1.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/GAL.6.1.json",
+      "sha256": "3914b0ef1c8ca7b2e242c9e0e6d0ca648b4a90f97c785a2cf966c1ad01faabfc",
+      "bytes": 503
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/GEN.45.1-8.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/GEN.45.1-8.json",
+      "sha256": "e0926a2db8312f4135f7acc48d5ac6305d4535d7fcb8ffaccb2377ebde9916c0",
+      "bytes": 509
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/HEB.13.11-13.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/HEB.13.11-13.json",
+      "sha256": "0258d1ce17f1b132b3eea859289e2355db285466b42a274141f0bed4326a34ff",
+      "bytes": 517
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/HEB.13.17.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/HEB.13.17.json",
+      "sha256": "8edb3612f163a36f77c7d4885c24bc4a7365cb251313c748123ff48a69a0b2b4",
+      "bytes": 492
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ISA.45.1-7.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ISA.45.1-7.json",
+      "sha256": "c6ba76a20dc271118f70e4facdf6c9373bf2c7604dac20a52e60343af2221daf",
+      "bytes": 184
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/JAS.1.19-20.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/JAS.1.19-20.json",
+      "sha256": "87045765e2d01b0eef3e6d91341c1900ffdc576a74daa6f41b2e5ac827bab8da",
+      "bytes": 185
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/JAS.4.7.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/JAS.4.7.json",
+      "sha256": "c7294d0294e122269f8f177c2d7b0b7761ee04193931b6e7629b6cc411314188",
+      "bytes": 181
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/JER.25.15-17.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/JER.25.15-17.json",
+      "sha256": "0a3ae9b30c0ebd3a951042b1d190aa543f7b248078113570ee7fa691598a4e63",
+      "bytes": 186
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/JER.27.4-7.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/JER.27.4-7.json",
+      "sha256": "d27d35184ccc6dd7816062aaa76e6626b7c3d40cbd2a42814a9500a3eb31881e",
+      "bytes": 184
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/JHN.14.6.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/JHN.14.6.json",
+      "sha256": "dfc7e94478b118675aecfe3706d59a34483e57d145f2121fc618093f8e408099",
+      "bytes": 182
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/JHN.15.12-13.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/JHN.15.12-13.json",
+      "sha256": "8f74db47cb2e38e157302bbb87e1aa60f65f7458d392102afdef79d587f47fba",
+      "bytes": 412
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/JHN.19.10-11.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/JHN.19.10-11.json",
+      "sha256": "8a60700640055a417107c6787fb8c56bc9b8e5b2c9f3a851c533bd9e1b6c86f7",
+      "bytes": 186
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/LUK.16.19-31.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/LUK.16.19-31.json",
+      "sha256": "dedd89b345aa3c2b8cffa81e90117aa084cf7d2dbf1324dc7fee0a289ee6c77d",
+      "bytes": 507
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/LUK.23.34.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/LUK.23.34.json",
+      "sha256": "179b44714b8ef75b8874ca38d00a0a9d0dc0c7d78917f2d3b1ee86b5a1a1e9ec",
+      "bytes": 512
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/MAT.10.28.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/MAT.10.28.json",
+      "sha256": "7793d0f0be29d49e1ef5683ce7ae40c0409f4676c83b1c5f1725b27290473da1",
+      "bytes": 387
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/MAT.16.15-19.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/MAT.16.15-19.json",
+      "sha256": "922dc8eeae32a41f78f68bfabd21e042f6a7c259880c8a77c96aadb940dbcd87",
+      "bytes": 393
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/MAT.25.31-46.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/MAT.25.31-46.json",
+      "sha256": "58e58fc7698be98e79d8ac9c0f6c0e0ce2c28b84550008cec49959bb01fa9b9a",
+      "bytes": 186
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/MAT.28.18-20.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/MAT.28.18-20.json",
+      "sha256": "a8d261d4bcb988724b0ed92b27a8282ec26c25d3b175b879ca6259c2202e6fa3",
+      "bytes": 409
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/MRK.16.14-15.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/MRK.16.14-15.json",
+      "sha256": "2a3b7871e0d44803fd58af3963635911fee22c940fc960c82002af2abd3de2bc",
+      "bytes": 186
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/MRK.9.48.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/MRK.9.48.json",
+      "sha256": "b193f6f1b6ca471a80497ccf5ba3557226b226f36870d529cf034c77fedbe607",
+      "bytes": 182
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/PHP.2.9-11.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/PHP.2.9-11.json",
+      "sha256": "048f146c3c4400815344cc64f0f5d571dfb56e431298ceaf8bd16c5cf82feb60",
+      "bytes": 184
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/PHP.3.20.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/PHP.3.20.json",
+      "sha256": "d8a48fcc8f6798b86311d32ecf8016a567b54bbf7194ab1dc70c0628d93c42b4",
+      "bytes": 182
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/PRO.25.21-22.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/PRO.25.21-22.json",
+      "sha256": "2f03ce062b87ae7ec93735d063e80cca90c4cd31933fe600b2626c839c4ae347",
+      "bytes": 186
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/PRO.8.15-16.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/PRO.8.15-16.json",
+      "sha256": "0eeddd6bb848bf6f315c473a647786d344a95f51067b0300f38fe887e23b7824",
+      "bytes": 185
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/PSA.25.4-5.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/PSA.25.4-5.json",
+      "sha256": "f41b85ef3b9cc566f1aac20312c5c41a95c110736f85aeca6c9bfa0ad61a2533",
+      "bytes": 398
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/PSA.51.4.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/PSA.51.4.json",
+      "sha256": "fbc6de62acf3a9277a712df533d9882a8cf66af192baf932714dee47b0074cc2",
+      "bytes": 182
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/PSA.75.6-7.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/PSA.75.6-7.json",
+      "sha256": "39bb7c87d3d0f2bad5e80d74924142124b5d6d05cb27c78805a8efa07dd7ba09",
+      "bytes": 184
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/REV.13.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/REV.13.json",
+      "sha256": "4723a3681a775a3dc3c81abb71f2de89c85cfbf02b69c97524c7fd652120aadd",
+      "bytes": 180
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/REV.14.1-5.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/REV.14.1-5.json",
+      "sha256": "e5a804cae6cd0860809750d813f53b04686e6332a3b27f2c211d63619dc3b37a",
+      "bytes": 502
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/REV.14.14-16.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/REV.14.14-16.json",
+      "sha256": "335e87853dcb0811998407b1cb382239a493489077c2b476ac2867fb6984eedc",
+      "bytes": 498
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/REV.14.17-20.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/REV.14.17-20.json",
+      "sha256": "dc1dfec503ba196653534fe0ff24789d354bd3d424bfd5b060c77daa483819e0",
+      "bytes": 691
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/REV.14.6-7.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/REV.14.6-7.json",
+      "sha256": "bfefa6f97ccaf846c2867d147b2dc5dbc57d64736eb675b477f55f2ffb0e62c7",
+      "bytes": 513
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/REV.14.8.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/REV.14.8.json",
+      "sha256": "3c6808755890c23dd0a99518a397f73e04f87ec0f585e06ae4de22962f7e5ce2",
+      "bytes": 182
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/REV.14.9-11.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/REV.14.9-11.json",
+      "sha256": "b7dc524eb667cd542e99e7d82b495737f97b24149db7d73c399c527a7f77a65e",
+      "bytes": 411
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/REV.14.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/REV.14.json",
+      "sha256": "023ce036f3a4de928ba0c982343e1856337f7707b63ebd0c058da32600c628ff",
+      "bytes": 392
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/REV.19.20.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/REV.19.20.json",
+      "sha256": "a14e50261e4aa27815e4ff6edb4dd3174421390565f75756cef1827a723c8232",
+      "bytes": 183
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/REV.20.10.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/REV.20.10.json",
+      "sha256": "340a559ed254df808259793a02feb2c8ee84dbb0bdd21117dbaf8d6095d335d4",
+      "bytes": 183
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/REV.20.13-15.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/REV.20.13-15.json",
+      "sha256": "5f17457b25d7e22610a8bf51589eec9ebc7357f7c45dc71cad78e9759542d147",
+      "bytes": 401
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.1.7.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.1.7.json",
+      "sha256": "ea4a1ae79b24a1fbb7bf053955500a7a8a6c3dcf62b01f48ba79882ead06cc3c",
+      "bytes": 181
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.10.9-15.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.10.9-15.json",
+      "sha256": "31472f06f9f0d9f947671f05d42098589fc6baab0e41f16bc8f62931c832e72d",
+      "bytes": 522
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.12.1-2.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.12.1-2.json",
+      "sha256": "10015fc81cbaba71a107f226345fc678dfa542904699e40eddd427841ac8331b",
+      "bytes": 184
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.12.17.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.12.17.json",
+      "sha256": "9999a0f9097a3e14f7fb83e78d223d2178ec372bbe8e0e8ed704146ce89a2afc",
+      "bytes": 822
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.12.18.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.12.18.json",
+      "sha256": "8cea3d77705b878f339723aa7d8cf40fd435eba8ad3fd5f3bc16648b0ba5c84d",
+      "bytes": 598
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.12.19.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.12.19.json",
+      "sha256": "134bea8b830f21e46622f3dd8ba840af97320fa69f76cfbb8b189d3b0948d9c4",
+      "bytes": 616
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.12.20.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.12.20.json",
+      "sha256": "47bad4764f09de5352e38b2226d20512695c8ff206f6e8dde99c9846fdea457a",
+      "bytes": 612
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.12.21.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.12.21.json",
+      "sha256": "b359bcb8594cd676c3e3bc5bc4acdbe20f041cd1ceabc4dcf9172a51cc7951d8",
+      "bytes": 482
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.12.9.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.12.9.json",
+      "sha256": "a23ea89f9fbce17a18c60a11095d481a7745605b978d5ccf3352e32f6355df33",
+      "bytes": 182
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.12.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.12.json",
+      "sha256": "1de0ca0b6c727172a3e55ffe6923d6dd100cae253fcaddbad2de1cb076a9f6e9",
+      "bytes": 811
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.13.1.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.13.1.json",
+      "sha256": "3a2b4efb1bd5b6d83c54b79e2ddcc4d7bbf066d418f2c1a1025cc7d9bc83f70a",
+      "bytes": 791
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.13.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.13.json",
+      "sha256": "e0f8ff5d382b43b60e87dbb287f499f9b976eaae1c3ed4d9565f8b1d365124fe",
+      "bytes": 180
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.5.8.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.5.8.json",
+      "sha256": "891fbe1fef45acaa62d17d9470f53e019adf02faaf6f5210573750eae1edb0bd",
+      "bytes": 397
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/navigation/ROM.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/navigation/ROM.json",
+      "sha256": "acde508dbad73f9a7f220ca1c5fb3963e265e3b573d2881b6309ee6fdf117b84",
+      "bytes": 628
     },
     {
       "sotwPath": "api/jacob-lannom/v1/source-records/media-4vosdo.json",
