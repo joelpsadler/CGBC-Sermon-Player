@@ -4,7 +4,7 @@
   "sourceRepository": "SOTW-Historical-Commentaries/historical-commentary-resources",
   "mirrorRepository": "joelpsadler/CGBC-Sermon-Player",
   "mirrorPrefix": "knowledge/author-archive-mirror/sotw-root",
-  "sourceBaselineCommit": "6006469233da229274b5131a3d7d15bac2f7ce71",
+  "sourceBaselineCommit": "a6de343e0928f66e5a4d5aacfe9b6b641479f16e",
   "scope": "PUBLIC_SAFE_JACOB_AUTHOR_ARCHIVE_ONLY",
   "installStatus": "STAGED_NOT_DEPLOYED",
   "files": [
@@ -535,6 +535,78 @@
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/source-records/media-wqvm4d.json",
       "sha256": "99ad9a95ec0f7332e90b9917ac4be756f8ea04d2f835d462efce7c589a03621b",
       "bytes": 19636
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/catalog.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/catalog.json",
+      "sha256": "1b3848d4e0d39870ee6575f99d683c328d00c52023c8c8e894f8e8157721d813",
+      "bytes": 7843
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/media-4vosdo.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-4vosdo.json",
+      "sha256": "25f82a9b95ec04fabb7d6897e9aeb6ead91e41de638766c842e9327398901f1a",
+      "bytes": 40682
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/media-6xn8kf.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-6xn8kf.json",
+      "sha256": "a05925f23cfec6e3f7af9732f065618497c704e7e56c9ddc466dcb7f17f6e044",
+      "bytes": 277724
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/media-bgo90k.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-bgo90k.json",
+      "sha256": "14a08e893b16358c8bff262b1451bf4ba3d9a037c08bee86873edb3606fd49de",
+      "bytes": 304610
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/media-daqi89.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-daqi89.json",
+      "sha256": "7498af6aaf461597be02ee01d6136900b706c8d93b369ef306359f12814a939b",
+      "bytes": 152885
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/media-f9oh8t.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-f9oh8t.json",
+      "sha256": "6508ce1f8decca8168f7b8d42a57b9040d23881ce8de60606888a06414add620",
+      "bytes": 247514
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/media-fie2dj.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-fie2dj.json",
+      "sha256": "3bcd2664257439cc570b58f0016816d7481ff33a3903587fa8d6f8e7d2b9517d",
+      "bytes": 43061
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/media-lopbt8.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-lopbt8.json",
+      "sha256": "6cfff67f6bd1b2b636285bc54c11d16f65e9508c2f61d716b76975806a4b50b2",
+      "bytes": 144720
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/media-vo86yt.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-vo86yt.json",
+      "sha256": "7869e446c4186f6f17315776f182c5ec06fc06693e024daa17c3e521e7c5d63c",
+      "bytes": 286745
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/media-wqvm4d.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-wqvm4d.json",
+      "sha256": "5b9feae474310f824b6edfefda54cd1b7a6497710b21126e659c8a103c798b2c",
+      "bytes": 65113
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/rights/CGBC_NASB95_VERSE_USAGE_LEDGER.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/rights/CGBC_NASB95_VERSE_USAGE_LEDGER.json",
+      "sha256": "2e6a0000e5f873beb9ec5e99b10fd892eb5c1c7d3f884df42be6fc2f52427cf4",
+      "bytes": 3074
+    },
+    {
+      "sotwPath": "api/jacob-lannom/v1/study-assets/rights/CGBC_SCRIPTURE_REFERENCE_CATALOG.json",
+      "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/rights/CGBC_SCRIPTURE_REFERENCE_CATALOG.json",
+      "sha256": "c1dfed62c8e67fa98bf860b6772a19d10bb1fb1c50714bbedb075b1ba0ed3daa",
+      "bytes": 13829
     },
     {
       "sotwPath": "api/jacob-lannom/v1/translation-lookup.json",
