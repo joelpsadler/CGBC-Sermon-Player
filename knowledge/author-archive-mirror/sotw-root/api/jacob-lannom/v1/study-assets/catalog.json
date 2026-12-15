@@ -173,30 +173,53 @@
         "quotes": 0,
         "sourceRecords": 1
       }
+    },
+    {
+      "sermonId": "media-14syhl",
+      "date": "2026-12-13",
+      "path": "api/jacob-lannom/v1/study-assets/media-14syhl.json",
+      "canonicalPath": "knowledge/2026/2026-12-13_the-impact-of-the-gospel-in-relation-to-the-government-pt-2.json",
+      "canonicalCommit": null,
+      "canonicalPublicationStatus": "STAGED_NOT_INSTALLED",
+      "expectedBaseCommit": "56ee9439030ff8a6dad5ee5fcb08f7dd9444cd88",
+      "canonicalGitBlobSha": "5abd8febd736c17f578011f6c02389c70d136e85",
+      "canonicalSHA256": "f4e79ac1f53b3307b18bcae1a8ab1d26b62db4eefe68ce98e354bb3f8184ee3c",
+      "sha256": "75f61d958d431e13df908e9871954ea7af49911ae87248e76421a1d85bb4ad01",
+      "bytes": 241021,
+      "counts": {
+        "nodes": 31,
+        "discover": 3,
+        "deepDive": 31,
+        "research": 16,
+        "localFacts": 8,
+        "quotes": 0,
+        "sourceRecords": 1
+      }
     }
   ],
   "counts": {
-    "nodes": 176,
-    "discover": 23,
-    "deepDive": 165,
-    "research": 128,
-    "localFacts": 8,
+    "nodes": 207,
+    "discover": 26,
+    "deepDive": 196,
+    "research": 144,
+    "localFacts": 16,
     "quotes": 4,
-    "sourceRecords": 9
+    "sourceRecords": 10
   },
   "rights": {
     "ledgerPath": "api/jacob-lannom/v1/study-assets/rights/CGBC_NASB95_VERSE_USAGE_LEDGER.json",
     "referenceCatalogPath": "api/jacob-lannom/v1/study-assets/rights/CGBC_SCRIPTURE_REFERENCE_CATALOG.json",
     "sourceLedgerGitBlobSha": "852a1bae0dc30dc0310a7641ebf4dfbfd4a5f37e",
-    "sourceCatalogGitBlobSha": "90545062e685a1a46e5120022ed2254f730a65a3",
+    "sourceCatalogGitBlobSha": "ffea57aea39eb87f1aade91f871f62ec4cb6d88e",
     "copyIsReferenceOnly": true
   },
   "conceptRegistryPath": "api/jacob-lannom/v1/concepts/v2/registry.json",
-  "sourceIdentityPolicy": "Canonical Info Map remains unchanged; stable sermon/node IDs and original study fields are retained. Reader routing and display eligibility must be verified independently.",
+  "sourceIdentityPolicy": "Canonical Info Map remains unchanged; stable sermon/node IDs and original study fields are retained. Reader routing and display eligibility must be verified independently. New staged records carry exact canonical blob/SHA-256, expected base commit and null canonicalCommit until installed; historical record identities are unchanged.",
   "exclusions": [
     "Full canonical Info Map, raw originals, private Logos/Author Corpus and church/player-only media/navigation/build data stay in their existing archive.",
     "Private source file paths and notes are omitted; stable source IDs and hashes remain.",
     "Quote candidates remain UNREVIEWED; owner quote curation alone governs status. No playback links in commentary.",
     "Direct display restrictions and provenance remain; storage does not authorize verbatim display or attribution to Jacob."
-  ]
+  ],
+  "latestStagedCanonicalBaseCommit": "56ee9439030ff8a6dad5ee5fcb08f7dd9444cd88"
 }

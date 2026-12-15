@@ -1,0 +1,461 @@
+{
+  "schemaVersion": "cgbc-sermon-chapter-markers-v1",
+  "kind": "DERIVED_SERMON_CHAPTER_NAVIGATION_NOT_CANONICAL_MEANING",
+  "status": "EXPORT_READY_PLAYER_INTEGRATION_NOT_VERIFIED",
+  "source": {
+    "sermonStableId": "media-14syhl",
+    "sermonDate": "2026-12-13",
+    "canonicalSourceRepository": "joelpsadler/CGBC-Sermon-Player",
+    "canonicalInfoMapPath": "knowledge/2026/2026-12-13_the-impact-of-the-gospel-in-relation-to-the-government-pt-2.json",
+    "canonicalInfoMapSha256": "f4e79ac1f53b3307b18bcae1a8ab1d26b62db4eefe68ce98e354bb3f8184ee3c",
+    "sourceTimeClock": "ORIGINAL_SRT"
+  },
+  "media": {
+    "audioAvailable": true,
+    "videoAvailable": false,
+    "audioSourceUrl": "https://mcdn.podbean.com/mf/web/rt8pufdqdrczecji/261213_S.mp3",
+    "videoSourceUrl": null,
+    "youtubeId": null,
+    "durationSeconds": 1966.733
+  },
+  "adapter": {
+    "resolutionStatus": "ADAPTER_NOT_VERIFIED",
+    "playerBaseUrl": null,
+    "verifiedPlayerSourceBlob": null
+  },
+  "chapters": [
+    {
+      "id": "media-14syhl.chapter01",
+      "order": 1,
+      "title": "A Living Sacrifice and a Renewed Mind",
+      "startSeconds": 1.266,
+      "endSeconds": 434.733,
+      "startCueId": "1",
+      "endCueId": "139",
+      "scriptureScopes": [
+        "ROM.12.1-2",
+        "ROM.6.1-2"
+      ],
+      "nodeRefs": [
+        "media-14syhl.n017",
+        "media-14syhl.n001",
+        "media-14syhl.n002",
+        "media-14syhl.n003",
+        "media-14syhl.n028"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-14syhl",
+            "chapterId": "media-14syhl.chapter01",
+            "startSeconds": 1.266,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-14syhl.chapter02",
+      "order": 2,
+      "title": "The Tension Between Kingdoms",
+      "startSeconds": 437.733,
+      "endSeconds": 543.733,
+      "startCueId": "140",
+      "endCueId": "176",
+      "scriptureScopes": [
+        "ROM.13.1",
+        "PHP.3.20",
+        "1PE.2.11"
+      ],
+      "nodeRefs": [
+        "media-14syhl.n018",
+        "media-14syhl.n001",
+        "media-14syhl.n004",
+        "media-14syhl.n005",
+        "media-14syhl.n015"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-14syhl",
+            "chapterId": "media-14syhl.chapter02",
+            "startSeconds": 437.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-14syhl.chapter03",
+      "order": 3,
+      "title": "Resisting God’s Ordinance",
+      "startSeconds": 545.733,
+      "endSeconds": 769.733,
+      "startCueId": "177",
+      "endCueId": "257",
+      "scriptureScopes": [
+        "ROM.13.2",
+        "EPH.4.26"
+      ],
+      "nodeRefs": [
+        "media-14syhl.n019",
+        "media-14syhl.n004",
+        "media-14syhl.n006",
+        "media-14syhl.n016",
+        "media-14syhl.n029"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-14syhl",
+            "chapterId": "media-14syhl.chapter03",
+            "startSeconds": 545.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-14syhl.chapter04",
+      "order": 4,
+      "title": "Maturity Means Loving Our Enemies",
+      "startSeconds": 771.733,
+      "endSeconds": 886.733,
+      "startCueId": "258",
+      "endCueId": "289",
+      "scriptureScopes": [
+        "MAT.5.43-48",
+        "GEN.1.26-27"
+      ],
+      "nodeRefs": [
+        "media-14syhl.n020",
+        "media-14syhl.n008",
+        "media-14syhl.n030"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-14syhl",
+            "chapterId": "media-14syhl.chapter04",
+            "startSeconds": 771.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-14syhl.chapter05",
+      "order": 5,
+      "title": "Jesus Rebukes Hostility",
+      "startSeconds": 889.733,
+      "endSeconds": 1145.733,
+      "startCueId": "290",
+      "endCueId": "376",
+      "scriptureScopes": [
+        "LUK.9.51-56",
+        "LUK.19.10"
+      ],
+      "nodeRefs": [
+        "media-14syhl.n021",
+        "media-14syhl.n009"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-14syhl",
+            "chapterId": "media-14syhl.chapter05",
+            "startSeconds": 889.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-14syhl.chapter06",
+      "order": 6,
+      "title": "God’s Established Institutions",
+      "startSeconds": 1146.733,
+      "endSeconds": 1321.733,
+      "startCueId": "377",
+      "endCueId": "432",
+      "scriptureScopes": [
+        "ROM.13.2"
+      ],
+      "nodeRefs": [
+        "media-14syhl.n022",
+        "media-14syhl.n005",
+        "media-14syhl.n006",
+        "media-14syhl.n031"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-14syhl",
+            "chapterId": "media-14syhl.chapter06",
+            "startSeconds": 1146.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-14syhl.chapter07",
+      "order": 7,
+      "title": "The Consequences of Resistance",
+      "startSeconds": 1324.733,
+      "endSeconds": 1503.733,
+      "startCueId": "433",
+      "endCueId": "492",
+      "scriptureScopes": [
+        "ROM.13.2"
+      ],
+      "nodeRefs": [
+        "media-14syhl.n023",
+        "media-14syhl.n004",
+        "media-14syhl.n006"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-14syhl",
+            "chapterId": "media-14syhl.chapter07",
+            "startSeconds": 1324.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-14syhl.chapter08",
+      "order": 8,
+      "title": "Do What Is Right and Fear Not",
+      "startSeconds": 1504.733,
+      "endSeconds": 1632.733,
+      "startCueId": "493",
+      "endCueId": "532",
+      "scriptureScopes": [
+        "ROM.13.3-4",
+        "1SA.8",
+        "ROM.12.18"
+      ],
+      "nodeRefs": [
+        "media-14syhl.n024",
+        "media-14syhl.n004",
+        "media-14syhl.n007",
+        "media-14syhl.n010",
+        "media-14syhl.n014"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-14syhl",
+            "chapterId": "media-14syhl.chapter08",
+            "startSeconds": 1504.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-14syhl.chapter09",
+      "order": 9,
+      "title": "Pray for Those in Authority",
+      "startSeconds": 1634.733,
+      "endSeconds": 1718.733,
+      "startCueId": "533",
+      "endCueId": "561",
+      "scriptureScopes": [
+        "1TI.2.1-4",
+        "ROM.12.1-2"
+      ],
+      "nodeRefs": [
+        "media-14syhl.n025",
+        "media-14syhl.n001",
+        "media-14syhl.n002",
+        "media-14syhl.n003",
+        "media-14syhl.n004",
+        "media-14syhl.n011",
+        "media-14syhl.n014"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-14syhl",
+            "chapterId": "media-14syhl.chapter09",
+            "startSeconds": 1634.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-14syhl.chapter10",
+      "order": 10,
+      "title": "Suffering for Doing Good",
+      "startSeconds": 1719.733,
+      "endSeconds": 1871.733,
+      "startCueId": "562",
+      "endCueId": "606",
+      "scriptureScopes": [
+        "1PE.3.17",
+        "ACT.5.29",
+        "LUK.19.10"
+      ],
+      "nodeRefs": [
+        "media-14syhl.n026",
+        "media-14syhl.n004",
+        "media-14syhl.n007",
+        "media-14syhl.n009",
+        "media-14syhl.n012",
+        "media-14syhl.n013"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-14syhl",
+            "chapterId": "media-14syhl.chapter10",
+            "startSeconds": 1719.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-14syhl.chapter11",
+      "order": 11,
+      "title": "Freedom, Integrity and Witness",
+      "startSeconds": 1874.733,
+      "endSeconds": 1966.733,
+      "startCueId": "607",
+      "endCueId": "638",
+      "scriptureScopes": [
+        "ROM.6.1-2",
+        "LUK.9.55-56"
+      ],
+      "nodeRefs": [
+        "media-14syhl.n027",
+        "media-14syhl.n009"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+      "links": {
+        "audio": {
+          "available": true,
+          "target": {
+            "stableId": "media-14syhl",
+            "chapterId": "media-14syhl.chapter11",
+            "startSeconds": 1874.733,
+            "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_VERIFIED",
+            "preferredMedium": "audio"
+          },
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    }
+  ]
+}
