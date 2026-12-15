@@ -1,7 +1,7 @@
 {
   "schemaVersion": "jacob-portable-study-assets-catalog-v1",
   "authorId": "jacob-lannom",
-  "canonicalSourceCommit": "cc51e868dac2afb830d7028bc2ff5ce4f7cccc0b",
+  "canonicalSourceCommit": "a2ce9bb0f4e9729075d42383c4006f9ff285db92",
   "records": [
     {
       "sermonId": "media-vo86yt",
@@ -179,13 +179,13 @@
       "date": "2026-12-13",
       "path": "api/jacob-lannom/v1/study-assets/media-14syhl.json",
       "canonicalPath": "knowledge/2026/2026-12-13_the-impact-of-the-gospel-in-relation-to-the-government-pt-2.json",
-      "canonicalCommit": null,
-      "canonicalPublicationStatus": "STAGED_NOT_INSTALLED",
+      "canonicalCommit": "a2ce9bb0f4e9729075d42383c4006f9ff285db92",
+      "canonicalPublicationStatus": "INSTALLED",
       "expectedBaseCommit": "56ee9439030ff8a6dad5ee5fcb08f7dd9444cd88",
       "canonicalGitBlobSha": "5abd8febd736c17f578011f6c02389c70d136e85",
       "canonicalSHA256": "f4e79ac1f53b3307b18bcae1a8ab1d26b62db4eefe68ce98e354bb3f8184ee3c",
-      "sha256": "75f61d958d431e13df908e9871954ea7af49911ae87248e76421a1d85bb4ad01",
-      "bytes": 241021,
+      "sha256": "06aa5d29137165b8c7f2a4beac3cdd045475f4548a60e3990d41078d46aabf6e",
+      "bytes": 241048,
       "counts": {
         "nodes": 31,
         "discover": 3,
@@ -220,6 +220,5 @@
     "Private source file paths and notes are omitted; stable source IDs and hashes remain.",
     "Quote candidates remain UNREVIEWED; owner quote curation alone governs status. No playback links in commentary.",
     "Direct display restrictions and provenance remain; storage does not authorize verbatim display or attribution to Jacob."
-  ],
-  "latestStagedCanonicalBaseCommit": "56ee9439030ff8a6dad5ee5fcb08f7dd9444cd88"
+  ]
 }

@@ -6,7 +6,7 @@
   "mirrorPrefix": "knowledge/author-archive-mirror/sotw-root",
   "sourceBaselineCommit": "7fbb8afca492e0c723e888e707c6612c4a6b4352",
   "scope": "PUBLIC_SAFE_JACOB_AUTHOR_ARCHIVE_ONLY",
-  "installStatus": "STAGED_NOT_DEPLOYED",
+  "installStatus": "DUAL_COPY_INSTALLED",
   "files": [
     {
       "sotwPath": "api/jacob-lannom/v1/concepts/v2/manifest.json",
@@ -587,14 +587,14 @@
     {
       "sotwPath": "api/jacob-lannom/v1/study-assets/catalog.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/catalog.json",
-      "sha256": "4948f8a991b5d8c933cc139df219734e9b9ddcb4b6ee7e1ca88012453de12348",
-      "bytes": 8975
+      "sha256": "0ac2f91d415daec33e4eb1ed6534463b9aa6897d4397db58dc48ae8182dd1747",
+      "bytes": 8921
     },
     {
       "sotwPath": "api/jacob-lannom/v1/study-assets/media-14syhl.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-14syhl.json",
-      "sha256": "75f61d958d431e13df908e9871954ea7af49911ae87248e76421a1d85bb4ad01",
-      "bytes": 241021
+      "sha256": "06aa5d29137165b8c7f2a4beac3cdd045475f4548a60e3990d41078d46aabf6e",
+      "bytes": 241048
     },
     {
       "sotwPath": "api/jacob-lannom/v1/study-assets/media-4vosdo.json",
@@ -728,5 +728,6 @@
       "sha256": "f57cb7ae2f07e738f6e57ea66b74c13a78981e2ec47cd665d3a6293c6e3a4e89",
       "bytes": 3584
     }
-  ]
+  ],
+  "sourceInstalledCommit": "b09796a79a9790c85884236530d7210b884817e0"
 }
