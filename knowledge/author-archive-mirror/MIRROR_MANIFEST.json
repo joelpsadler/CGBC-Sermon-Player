@@ -4,7 +4,7 @@
   "sourceRepository": "SOTW-Historical-Commentaries/historical-commentary-resources",
   "mirrorRepository": "joelpsadler/CGBC-Sermon-Player",
   "mirrorPrefix": "knowledge/author-archive-mirror/sotw-root",
-  "sourceBaselineCommit": "064038fd4aebb523bb6603d8ba99a5fbb8862fab",
+  "sourceBaselineCommit": "fd45d77915f3d73a1ee966530fc02b8b63e3ae41",
   "scope": "PUBLIC_SAFE_JACOB_AUTHOR_ARCHIVE_ONLY",
   "installStatus": "DUAL_COPY_INSTALLED",
   "files": [
@@ -29,14 +29,14 @@
     {
       "sotwPath": "api/jacob-lannom/v1/coverage.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/coverage.json",
-      "sha256": "66cf4af6a5dc11041b86c774ccd84d3a94b000012a4d2e1e51b34e5bc2170a16",
+      "sha256": "b40c2ae6753a68017732252b2a9dcfdad32a2e553960d2d558079b01761d8d7c",
       "bytes": 930203
     },
     {
       "sotwPath": "api/jacob-lannom/v1/current-commentary.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/current-commentary.json",
-      "sha256": "6605b8feb2ccb64f907c0758995f92f5196ba47e0534823764a5f2e222327b33",
-      "bytes": 251983
+      "sha256": "af5758828d9ae1a2f55c3800f032950cfdc734453556e455c9916da374038b64",
+      "bytes": 252019
     },
     {
       "sotwPath": "api/jacob-lannom/v1/navigation/1CO.13.4-7.json",
@@ -527,14 +527,14 @@
     {
       "sotwPath": "api/jacob-lannom/v1/source-records/media-14syhl.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/source-records/media-14syhl.json",
-      "sha256": "fa95887bbdf8608c87633757e18893cb83f0c88e7bac54b08dbb9612b54f96d4",
-      "bytes": 45186
+      "sha256": "346a0b87223caf6cb22c09051de601688d29c3fb511e3898e5c02e6f9f2bfe7e",
+      "bytes": 45176
     },
     {
       "sotwPath": "api/jacob-lannom/v1/source-records/media-4vosdo.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/source-records/media-4vosdo.json",
-      "sha256": "38c6dcd33c2f57c5865d114eebabb279ef1041cc14953aeb0c06e850ab8d1ebd",
-      "bytes": 12582
+      "sha256": "837d6be6b517e6b724d446da07799a411398b16e1fd674cfd5660ea67dbaa5e9",
+      "bytes": 12621
     },
     {
       "sotwPath": "api/jacob-lannom/v1/source-records/media-6xn8kf.json",
@@ -545,8 +545,8 @@
     {
       "sotwPath": "api/jacob-lannom/v1/source-records/media-bgo90k.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/source-records/media-bgo90k.json",
-      "sha256": "efa786326e6b17dde7a20be82e45eb55d18dfd2b7faba1477ffdec93abb0f726",
-      "bytes": 40165
+      "sha256": "202bb4e326cc4d80b600df5f8f67035a819a0216a9e73247c38d2a4700aa1178",
+      "bytes": 40203
     },
     {
       "sotwPath": "api/jacob-lannom/v1/source-records/media-daqi89.json",
@@ -563,8 +563,8 @@
     {
       "sotwPath": "api/jacob-lannom/v1/source-records/media-fie2dj.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/source-records/media-fie2dj.json",
-      "sha256": "809e123caf82adddc8ff29bc0b327e66b7fae11608252942774a44883adfebee",
-      "bytes": 12868
+      "sha256": "8e9d929f0f8830e386f65c3c9505b8370352f9c33968a2312ed7f7c59a20e278",
+      "bytes": 12856
     },
     {
       "sotwPath": "api/jacob-lannom/v1/source-records/media-lopbt8.json",
@@ -587,20 +587,20 @@
     {
       "sotwPath": "api/jacob-lannom/v1/study-assets/catalog.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/catalog.json",
-      "sha256": "0dd42c5f432fcb3b6952384b806b973e9efba3a37280e827cc4dd9ff9fb592bd",
+      "sha256": "9ad2beba1fa31e02937126d7b78b1ae0ba9338c6fcf969c712670be7950f69be",
       "bytes": 8921
     },
     {
       "sotwPath": "api/jacob-lannom/v1/study-assets/media-14syhl.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-14syhl.json",
-      "sha256": "2e8ef5d20cce03510d62909e7da8927c44b87667b4d4b57120b036daee4a9e03",
-      "bytes": 242127
+      "sha256": "9a1b0254cd4baff8044767a6306830413d7b36f89a324082e43f811fa3056e10",
+      "bytes": 242101
     },
     {
       "sotwPath": "api/jacob-lannom/v1/study-assets/media-4vosdo.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-4vosdo.json",
-      "sha256": "33b61f1916f33c054a5e71745eaf4a066913cb979ef2b2fa7dd4e45bf842ac4a",
-      "bytes": 41126
+      "sha256": "7186d59e7b8f37f6ccd411df7c6dfb961f4955064ec8fb56b970c79dddccf68b",
+      "bytes": 41204
     },
     {
       "sotwPath": "api/jacob-lannom/v1/study-assets/media-6xn8kf.json",
@@ -611,8 +611,8 @@
     {
       "sotwPath": "api/jacob-lannom/v1/study-assets/media-bgo90k.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-bgo90k.json",
-      "sha256": "3b6d4ba81b7bba5ea9c3efc16a88b46812eb6de7093ab77419a014b84a97d9fb",
-      "bytes": 305329
+      "sha256": "8b0ac597d32e3f1cfa0b31a8be12c0dc61f5d587b65d3b03eaf3a3a383f8b547",
+      "bytes": 305405
     },
     {
       "sotwPath": "api/jacob-lannom/v1/study-assets/media-daqi89.json",
@@ -629,8 +629,8 @@
     {
       "sotwPath": "api/jacob-lannom/v1/study-assets/media-fie2dj.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jacob-lannom/v1/study-assets/media-fie2dj.json",
-      "sha256": "589d1aac61cff0b3001c12650fa7738b8425562de4e737c658250af0079d990b",
-      "bytes": 43149
+      "sha256": "2d8ae099894cd316bff3041e806264e48169ccf2388e31c807719373a195a9b0",
+      "bytes": 43125
     },
     {
       "sotwPath": "api/jacob-lannom/v1/study-assets/media-lopbt8.json",
@@ -725,9 +725,9 @@
     {
       "sotwPath": "api/jake/v1/catalog.json",
       "cgbcMirrorPath": "knowledge/author-archive-mirror/sotw-root/api/jake/v1/catalog.json",
-      "sha256": "f57cb7ae2f07e738f6e57ea66b74c13a78981e2ec47cd665d3a6293c6e3a4e89",
+      "sha256": "9700620be5b4aebb20c455e3b3ffc61bf582485a7da41740a404b90d0cf7891d",
       "bytes": 3584
     }
   ],
-  "sourceInstalledCommit": "25e231e11998cdf2b4fdc6996307dd3e1a28c6de"
+  "sourceInstalledCommit": "a613819cec701ce94d03495e145bd6777f63661b"
 }
