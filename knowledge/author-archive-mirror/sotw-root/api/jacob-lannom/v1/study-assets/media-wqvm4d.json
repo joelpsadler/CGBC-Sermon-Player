@@ -5,9 +5,9 @@
   "source": {
     "repository": "joelpsadler/CGBC-Sermon-Player",
     "canonicalPath": "knowledge/2026/2026-11-15_the-impact-of-the-gospel-in-relationships-pt-12.json",
-    "canonicalCommit": "cc51e868dac2afb830d7028bc2ff5ce4f7cccc0b",
-    "canonicalGitBlobSha": "1d2281fab7977bffc85660a297c5f9e532e6cbbe",
-    "canonicalSHA256": "817a959bd5b212f25fd5c0055808d4ae5ecdf19cfe8f7d5bbee3cc43aa88e133",
+    "canonicalCommit": "498327532830609909f2748d13e164a41525bd74",
+    "canonicalGitBlobSha": "5ea6429695c2872268318c7d242898d5734666a8",
+    "canonicalSHA256": "81ab6abde4132f8e88020a9dc116f0f47b00e6151995abf9342f492cd11af9db",
     "schemaVersion": "3.0"
   },
   "sermon": {
@@ -111,7 +111,12 @@
       ],
       "connections": [],
       "illustrationOrigin": "biblical",
-      "illustrationForm": "example"
+      "illustrationForm": "example",
+      "doctrine": [
+        "Theology Proper",
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-wqvm4d.n003",
@@ -142,7 +147,12 @@
       ],
       "connections": [],
       "illustrationOrigin": "biblical",
-      "illustrationForm": "example"
+      "illustrationForm": "example",
+      "doctrine": [
+        "Hamartiology",
+        "Theology Proper"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-wqvm4d.n004",
@@ -173,7 +183,13 @@
       ],
       "connections": [],
       "illustrationOrigin": "biblical",
-      "illustrationForm": "example"
+      "illustrationForm": "example",
+      "doctrine": [
+        "Hamartiology",
+        "Christology",
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-wqvm4d.n005",
@@ -200,7 +216,11 @@
         "src-original-srt",
         "src-original-notes-1"
       ],
-      "connections": []
+      "connections": [],
+      "doctrine": [
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-wqvm4d.n006",

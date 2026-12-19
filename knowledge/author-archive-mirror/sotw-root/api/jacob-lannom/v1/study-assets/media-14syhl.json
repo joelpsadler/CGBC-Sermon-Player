@@ -5,12 +5,12 @@
   "source": {
     "repository": "joelpsadler/CGBC-Sermon-Player",
     "canonicalPath": "knowledge/2026/2026-12-13_the-impact-of-the-gospel-in-relation-to-the-government-pt-2.json",
-    "canonicalCommit": "a2ce9bb0f4e9729075d42383c4006f9ff285db92",
-    "canonicalGitBlobSha": "5abd8febd736c17f578011f6c02389c70d136e85",
-    "canonicalSHA256": "f4e79ac1f53b3307b18bcae1a8ab1d26b62db4eefe68ce98e354bb3f8184ee3c",
+    "canonicalCommit": "498327532830609909f2748d13e164a41525bd74",
+    "canonicalGitBlobSha": "332146875c7dd9c1743b70c36ff5126153e532b5",
+    "canonicalSHA256": "d1fe70a07c53a4266428797329288056d1e7d482d02265392c38c44ccfdbe86c",
     "schemaVersion": "3.0",
     "canonicalPublicationStatus": "INSTALLED",
-    "expectedBaseCommit": "56ee9439030ff8a6dad5ee5fcb08f7dd9444cd88"
+    "expectedBaseCommit": "9cb55bc4d1fa44e2f453f5f9d7c948ae093c0ba9"
   },
   "sermon": {
     "stableId": "media-14syhl",
@@ -426,7 +426,11 @@
           "rationale": "Heavenly citizenship does not erase responsibilities in the present world.",
           "linkId": "media-14syhl.rel18"
         }
-      ]
+      ],
+      "doctrine": [
+        "Theology Proper"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-14syhl.n006",
@@ -545,7 +549,12 @@
           "reason": "Respect for lawful authority under God without treating every command as righteous.",
           "candidateKey": "candidate.submission-to-governing-authorities"
         }
-      ]
+      ],
+      "doctrine": [
+        "Theology Proper",
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-14syhl.n007",
@@ -626,7 +635,12 @@
           "reason": "Public justice is distinct from personal retaliation.",
           "candidateKey": "candidate.civil-authority-and-private-vengeance"
         }
-      ]
+      ],
+      "doctrine": [
+        "Theology Proper",
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-14syhl.n008",
@@ -686,7 +700,12 @@
           "reason": "Seeking the good of opponents instead of nursing hatred.",
           "candidateKey": "candidate.enemy-love"
         }
-      ]
+      ],
+      "doctrine": [
+        "Theology Proper",
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-14syhl.n009",
@@ -769,7 +788,11 @@
           "conceptId": "cgbc-responsive-hearts",
           "significance": "supporting"
         }
-      ]
+      ],
+      "doctrine": [
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-14syhl.n010",
@@ -820,7 +843,12 @@
           ],
           "significance": "supporting"
         }
-      ]
+      ],
+      "doctrine": [
+        "Theology Proper",
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-14syhl.n011",
@@ -893,7 +921,11 @@
           "reason": "Interceding for leaders as part of faithful godly life and witness.",
           "candidateKey": "candidate.prayer-for-authorities"
         }
-      ]
+      ],
+      "doctrine": [
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-14syhl.n012",
@@ -955,7 +987,11 @@
           "reason": "Faithfulness to God even when doing right incurs suffering.",
           "candidateKey": "candidate.suffering-for-righteousness"
         }
-      ]
+      ],
+      "doctrine": [
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-14syhl.n013",
@@ -1011,7 +1047,11 @@
           ],
           "significance": "supporting"
         }
-      ]
+      ],
+      "doctrine": [
+        "Theology Proper"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-14syhl.n014",
@@ -1063,7 +1103,11 @@
           ],
           "significance": "supporting"
         }
-      ]
+      ],
+      "doctrine": [
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-14syhl.n015",
@@ -1111,7 +1155,11 @@
           ],
           "significance": "supporting"
         }
-      ]
+      ],
+      "doctrine": [
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed"
     },
     {
       "id": "media-14syhl.n016",

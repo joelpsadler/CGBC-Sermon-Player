@@ -5,9 +5,9 @@
   "source": {
     "repository": "joelpsadler/CGBC-Sermon-Player",
     "canonicalPath": "knowledge/2026/2026-11-01_why-membership-matters.json",
-    "canonicalCommit": "cc51e868dac2afb830d7028bc2ff5ce4f7cccc0b",
-    "canonicalGitBlobSha": "90493f9c26e14dada3726b6cbc5b5526ea41596f",
-    "canonicalSHA256": "fde8074726243586ab5ce2417f8f5ea4e01d879375336a50eff25a516faa80ce",
+    "canonicalCommit": "498327532830609909f2748d13e164a41525bd74",
+    "canonicalGitBlobSha": "1b6f81275ef072767d62db3100f31da1b126ecff",
+    "canonicalSHA256": "433b14460d3b736572cb75ee654573cc748b4536be6b2581594cd062018a49c6",
     "schemaVersion": "3.0"
   },
   "sermon": {
@@ -388,7 +388,10 @@
         "C04",
         "C05"
       ],
-      "teachingStance": "affirmed"
+      "teachingStance": "affirmed",
+      "doctrine": [
+        "Soteriology"
+      ]
     },
     {
       "id": "media-daqi89.n012",
@@ -479,7 +482,10 @@
       "evidenceRefs": [
         "C09"
       ],
-      "teachingStance": "affirmed"
+      "teachingStance": "affirmed",
+      "doctrine": [
+        "Christology"
+      ]
     },
     {
       "id": "media-daqi89.n015",
@@ -509,7 +515,10 @@
       "evidenceRefs": [
         "C10"
       ],
-      "teachingStance": "affirmed"
+      "teachingStance": "affirmed",
+      "doctrine": [
+        "Hamartiology"
+      ]
     },
     {
       "id": "media-daqi89.n016",
@@ -539,7 +548,10 @@
       "evidenceRefs": [
         "C11"
       ],
-      "teachingStance": "affirmed"
+      "teachingStance": "affirmed",
+      "doctrine": [
+        "Hamartiology"
+      ]
     }
   ],
   "discover": [
