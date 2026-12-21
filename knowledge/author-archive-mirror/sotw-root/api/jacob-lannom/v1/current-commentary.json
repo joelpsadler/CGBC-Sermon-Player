@@ -4,8 +4,8 @@
   "displayName": "Jacob Lannom",
   "translationIndependent": true,
   "scriptureIdScheme": "SOTW_CANONICAL_OSIS_SCOPE",
-  "currentRevision": 10,
-  "reconciledAt": "2026-12-14",
+  "currentRevision": 11,
+  "reconciledAt": "2026-12-21",
   "sourceRecords": [
     {
       "sermonId": "media-daqi89",
@@ -76,6 +76,13 @@
       "sermonTitle": "The Impact of the Gospel in Relation to the Government Pt. 2",
       "sourcePath": "api/jacob-lannom/v1/source-records/media-14syhl.json",
       "sourceSHA256": "346a0b87223caf6cb22c09051de601688d29c3fb511e3898e5c02e6f9f2bfe7e"
+    },
+    {
+      "sermonId": "media-5ixxs5",
+      "sermonDate": "2026-12-20",
+      "sermonTitle": "The Impact of the Gospel in Relation to the Government Pt. 3 (Why Is a Clean Conscience Important?)",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+      "sourceSHA256": "191cc720d15985df7d6d008de624b0472b91f25d579be078db7782067515e87c"
     }
   ],
   "entries": [
@@ -4623,8 +4630,8 @@
       "scopeKey": "ROM.13",
       "scopeType": "CHAPTER_INTRODUCTION",
       "title": "Romans 13: Living Under Earthly Authority as Citizens of Heaven",
-      "commentary": "The gospel has an impact on every area of our lives, and our relationship to government is no exception. We belong to Christ, and our citizenship is in heaven, yet we live under earthly governing authorities. How are we to handle the tension between those two realities? We cannot allow our political preferences to determine what Scripture means or how we respond to those in authority.\n\nAs we begin chapter 13, Paul directs every believer to be subject to the governing authorities. The reason is that authority ultimately comes from God. Our responsibility is not dependent on whether the people in power share our faith or our opinions. That does not mean we obey man instead of God when a command would require us to sin. As we study this passage, we must examine our motives and remember that our hope and joy belong to Christ.\n\nPaul goes on to explain why resisting authority is a serious matter and what government is meant to accomplish. God has established authority to serve the good and restrain evil. The people who exercise it are fallen human beings and can misuse it. We must be careful not to confuse disagreement with permission to harbor hatred or to disregard lawful authority. We can participate in civic life, disagree with policies, and still seek to honor God.\n\nWhat does that look like in practice? We pursue peace as far as it depends on us, do what is right, and pray for those in power. If we suffer, may it be for doing what is right rather than for doing wrong. Our mission is not to retaliate against people who reject us but to point them to Jesus Christ. This is the renewed mind of Romans 12 at work in our relationship with government.",
-      "currentVersion": 2,
+      "commentary": "The gospel has an impact on every area of our lives, and our relationship to government is no exception. We belong to Christ, and our citizenship is in heaven, yet we live under earthly governing authorities. How are we to handle the tension between those two realities? We cannot allow our political preferences to determine what Scripture means or how we respond to those in authority.\n\nAs we begin chapter 13, Paul directs every believer to be subject to the governing authorities. The reason is that authority ultimately comes from God. Our responsibility is not dependent on whether the people in power share our faith or our opinions. That does not mean we obey man instead of God when a command would require us to sin. As we study this passage, we must examine our motives and remember that our hope and joy belong to Christ.\n\nPaul goes on to explain why resisting authority is a serious matter and what government is meant to accomplish. God has established authority to serve the good and restrain evil. The people who exercise it are fallen human beings and can misuse it. We must be careful not to confuse disagreement with permission to harbor hatred or to disregard lawful authority. We can participate in civic life, disagree with policies, and still seek to honor God.\n\nWhat does that look like in practice? We pursue peace as far as it depends on us, do what is right, and pray for those in power. If we suffer, may it be for doing what is right rather than for doing wrong. Our mission is not to retaliate against people who reject us but to point them to Jesus Christ. This is the renewed mind of Romans 12 at work in our relationship with government.\n\nThere is also a deeper reason for submitting to governing authority than simply staying out of trouble: conscience before God. In verses 5–7 Paul applies that duty to financial obligations and to the fear and honor we owe. We do not turn God's instruction into a search for loopholes merely because we find it uncomfortable. We must recognize the proper service of an office without pretending every officeholder is righteous. And we must keep the boundary clear: when human authority demands what God forbids, or forbids what God commands, our higher allegiance remains with Him.",
+      "currentVersion": 3,
       "supportingOccasions": [
         {
           "teachingOccasionId": "media-6xn8kf.2026-12-06.02",
@@ -4741,13 +4748,61 @@
               "endSeconds": 1871.733
             }
           ]
+        },
+        {
+          "teachingOccasionId": "media-5ixxs5.2026-12-20.02",
+          "sermonId": "media-5ixxs5",
+          "sermonDate": "2026-12-20",
+          "nodeRef": "media-5ixxs5.n001",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+          "cueIds": [
+            19,
+            92,
+            246,
+            401,
+            551
+          ],
+          "startSeconds": 15.733,
+          "endSeconds": 1789.733,
+          "sourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "chapterIds": [
+            "media-5ixxs5.ch01",
+            "media-5ixxs5.ch05",
+            "media-5ixxs5.ch08",
+            "media-5ixxs5.ch10"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "2",
+              "endCueId": "64",
+              "startSeconds": 15.733,
+              "endSeconds": 218.733
+            },
+            {
+              "startCueId": "510",
+              "endCueId": "560",
+              "startSeconds": 1606.733,
+              "endSeconds": 1789.733
+            }
+          ]
         }
       ],
       "scriptureLinks": [
         "Romans 13"
       ],
-      "referenceTargets": [],
-      "commentarySHA256": "183b18a44c13e98692ffe650fc2d4f87c8b3047ff5e40107f9cbf617753bc109"
+      "referenceTargets": [
+        {
+          "reference": "ACT.5.29",
+          "type": "QUALIFIES",
+          "rationale": "Our submission to human authority must never require disobeying God, as the apostles’ answer makes plain."
+        },
+        {
+          "reference": "DAN.6.10",
+          "type": "QUALIFIES",
+          "rationale": "Daniel continued to pray to God despite a decree forbidding that devotion; submission is not idolatrous compliance."
+        }
+      ],
+      "commentarySHA256": "750ea25fff2bd10a4ba4683adcd82bf2a091ae4383e49f8f6d707bbc985c2f37"
     },
     {
       "scopeKey": "ROM.13.1",
@@ -5246,6 +5301,284 @@
           "type": "SUPPORTS"
         }
       ]
+    },
+    {
+      "scopeKey": "ROM.13.5-7",
+      "scopeType": "PASSAGE",
+      "title": "Conscience, Service, and What We Owe",
+      "commentary": "Paul moves us beyond the question of what government can punish to the question of what God requires of our conscience. Romans 13:5 says our submission is not merely to escape wrath. We answer to God, and obedience must come from that deeper responsibility. We should never make the fear of consequences our only reason for doing what is right. But our conscience is not an infallible authority of its own. We bring it under God's Word and the work of the Holy Spirit, rather than using what feels right to set aside what God has said.\n\nPaul then addresses taxes. Governing authorities have a task to perform, and public responsibilities require support. He calls them God's servants in the work entrusted to their office. That does not mean every person in government has godly character, or that everything an official does is approved by God. The office has a purpose even when the person holding it acts wickedly. In verse 4 Paul calls the official a servant, *diakonos* (διάκονος: a servant or agent), and in verse 6 he uses *leitourgos* (λειτουργός: a public servant entrusted with an official duty). These are distinct words, and the point we must hold on to is the work God permits that office to carry out.\n\nVerse 7 names both financial and personal obligations: tribute and custom, fear and honor. We owe more than a reluctant payment. We must treat people in authority with the respect their position is due even when we disagree with them. Jesus teaches the same distinction when He tells His opponents to give Caesar what belongs to Caesar and God what belongs to God. Our allegiance to the Lord does not excuse us from legitimate civil responsibilities.\n\nAt the same time, Romans 13 cannot mean that we must do anything a ruler commands. When obedience to a human command requires disobedience to God, our answer must be the apostles' answer: we must obey God rather than men. Daniel's faithfulness and his respectful request show us that obedience to God is not an excuse to be needlessly hostile. We are not looking for loopholes in Scripture. We are seeking a clear conscience, honoring what is right, and refusing to compromise when the two kingdoms come into direct conflict. The living sacrifice of Romans 12:1 reaches even into our civic conduct.",
+      "commentarySHA256": "2a0cba6faa972e44bffc8342add835a0758c8d5cc13f7c5ba6b6d86f40e61fb0",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-5ixxs5.2026-12-20.01",
+          "sermonId": "media-5ixxs5",
+          "sermonDate": "2026-12-20",
+          "nodeRef": "media-5ixxs5.n002",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+          "cueIds": [
+            90,
+            121,
+            152,
+            217,
+            245,
+            287,
+            356,
+            401,
+            512
+          ],
+          "startSeconds": 262.733,
+          "endSeconds": 1132.733,
+          "sourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "chapterIds": [
+            "media-5ixxs5.ch02",
+            "media-5ixxs5.ch03",
+            "media-5ixxs5.ch04",
+            "media-5ixxs5.ch05",
+            "media-5ixxs5.ch06",
+            "media-5ixxs5.ch08",
+            "media-5ixxs5.ch10"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "81",
+              "endCueId": "164",
+              "startSeconds": 262.733,
+              "endSeconds": 521.733
+            },
+            {
+              "startCueId": "199",
+              "endCueId": "216",
+              "startSeconds": 617.733,
+              "endSeconds": 666.733
+            },
+            {
+              "startCueId": "237",
+              "endCueId": "289",
+              "startSeconds": 726.733,
+              "endSeconds": 900.733
+            },
+            {
+              "startCueId": "340",
+              "endCueId": "365",
+              "startSeconds": 1047.733,
+              "endSeconds": 1132.733
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Romans 13:5-7"
+      ],
+      "referenceTargets": [
+        {
+          "reference": "ACT.24.16",
+          "type": "EXPLAINS",
+          "rationale": "Our conscience matters before God, and Paul’s testimony before Felix helps us see why obedience goes beyond avoiding punishment."
+        },
+        {
+          "reference": "1PE.2.13-17",
+          "type": "SUPPORTS",
+          "rationale": "We submit for the Lord’s sake, while fearing God and showing proper respect to earthly authority."
+        },
+        {
+          "reference": "NUM.18.21",
+          "type": "QUALIFIES",
+          "rationale": "Israel’s provision for Levitical service is an analogy for supporting assigned service, not an identification of civil rulers with priests."
+        },
+        {
+          "reference": "MAT.22.17-21",
+          "type": "PARALLEL",
+          "rationale": "Jesus teaches us to render what is due to Caesar while rendering to God what belongs to God."
+        },
+        {
+          "reference": "1PE.2.13-17",
+          "type": "SUPPORTS",
+          "rationale": "Peter likewise calls us to honor rulers and do good, with our reverence belonging ultimately to God."
+        },
+        {
+          "reference": "DAN.1.8-16",
+          "type": "SUPPORTS",
+          "rationale": "Daniel’s respectful request illustrates a way to honor God without adopting an unnecessary posture of rebellion."
+        },
+        {
+          "reference": "JER.29.4-7",
+          "type": "SUPPORTS",
+          "rationale": "God called the exiles to seek the welfare of the city of their captivity rather than despise every civic obligation."
+        },
+        {
+          "reference": "1SA.24.6",
+          "type": "SUPPORTS",
+          "rationale": "David refused vengeance on Saul, illustrating restraint toward an unworthy ruler without making Saul morally right."
+        },
+        {
+          "reference": "ROM.12.1",
+          "type": "SUPPORTS",
+          "rationale": "Surrender to God is larger than what feels comfortable, so we offer our whole lives in obedience."
+        }
+      ]
+    },
+    {
+      "scopeKey": "ACT.24.16",
+      "scopeType": "PASSAGE",
+      "title": "A Conscience Clear Before God and People",
+      "commentary": "When Paul defended his faith before Felix, he spoke of his hope in God and the resurrection of both the righteous and the wicked. In view of that hope, he sought to maintain a blameless conscience before God and before people. He did not treat conscience as a private permission slip to do whatever felt right. He lived with the knowledge that he would answer to God, and he wanted his conduct among people to match his confession.\n\nWe need that same concern. A clean conscience is not merely the comfortable feeling that we have avoided getting caught. It is an inner witness shaped by God's truth and reflected in what we do. Our conscience itself can be dulled when we continue to resist what God has made plain. We must listen to the Holy Spirit and bring our conduct under Scripture. That is why Romans 13:5 calls us to submit for conscience' sake and not simply because we fear punishment.",
+      "commentarySHA256": "b668db4deb458126222d931f764c4cdc02f231020c6b4da92b9adcb5dcecc575",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-5ixxs5.2026-12-20.03",
+          "sermonId": "media-5ixxs5",
+          "sermonDate": "2026-12-20",
+          "nodeRef": "media-5ixxs5.n003",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+          "cueIds": [
+            126,
+            131,
+            140,
+            155
+          ],
+          "startSeconds": 389.733,
+          "endSeconds": 451.733,
+          "sourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "chapterIds": [
+            "media-5ixxs5.ch03"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "125",
+              "endCueId": "142",
+              "startSeconds": 389.733,
+              "endSeconds": 451.733
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Acts 24:14-16"
+      ],
+      "referenceTargets": []
+    },
+    {
+      "scopeKey": "MAT.22.17-21",
+      "scopeType": "PASSAGE",
+      "title": "Give Caesar What Is Caesar’s and God What Is God’s",
+      "commentary": "The people questioning Jesus were not simply asking for a sincere lesson on taxes. They were trying to trap Him with a question about paying tribute to Caesar. Jesus exposed their intent, asked for the coin used for the tax, and pointed to Caesar's image and inscription. His answer did not let them use devotion to God as an excuse to withhold what properly belonged to civil authority. Neither did He give Caesar what belongs to God.\n\nWe must hear both sides of that answer. There are legitimate responsibilities connected to living under a government, and we do not get to evade them because we dislike a ruler. Yet our final allegiance and worship belong to the Lord. If we approach Scripture hoping to find a loophole rather than wanting to obey, we will miss the point. A difficult command is still a command, and Jesus calls us to render what is due in its proper place.",
+      "commentarySHA256": "dee4ef50cbac03fedb816760cfbe3c74dabbdb66b116f8b64c17e100687e3ded",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-5ixxs5.2026-12-20.04",
+          "sermonId": "media-5ixxs5",
+          "sermonDate": "2026-12-20",
+          "nodeRef": "media-5ixxs5.n008",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+          "cueIds": [
+            294,
+            300,
+            303,
+            310
+          ],
+          "startSeconds": 888.733,
+          "endSeconds": 961.733,
+          "sourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "chapterIds": [
+            "media-5ixxs5.ch06"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "286",
+              "endCueId": "310",
+              "startSeconds": 888.733,
+              "endSeconds": 961.733
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Matthew 22:17-21"
+      ],
+      "referenceTargets": []
+    },
+    {
+      "scopeKey": "1PE.2.13-17",
+      "scopeType": "PASSAGE",
+      "title": "Honor the Ruler, Fear God",
+      "commentary": "Peter calls us to submit to human institutions for the Lord's sake, to do good, and to live as people who are truly free in God's service. Christian freedom is not permission to hide wrongdoing or to treat every civil demand as an attack on faith. Our conduct ought to silence foolish accusations, not provide fresh reason for them.\n\nPeter's closing instructions keep our obligations in their right order: honor people, love the family of believers, fear God, and honor the king. We must not confuse honoring a ruler with worshiping that ruler. We can show respect to those in authority without endorsing their every decision. Our fear belongs to God. When an earthly command directly opposes His command, we obey Him; otherwise our attitude should display integrity rather than needless defiance. Our witness is damaged when political anger shapes our conduct more than Scripture does.",
+      "commentarySHA256": "1b407f87ae61824216d1ff940db03aa79d186a327a5cbb66521e45c89b8ccfca",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-5ixxs5.2026-12-20.05",
+          "sermonId": "media-5ixxs5",
+          "sermonDate": "2026-12-20",
+          "nodeRef": "media-5ixxs5.n009",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+          "cueIds": [
+            365,
+            371,
+            376
+          ],
+          "startSeconds": 1119.733,
+          "endSeconds": 1172.733,
+          "sourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "chapterIds": [
+            "media-5ixxs5.ch07"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "363",
+              "endCueId": "375",
+              "startSeconds": 1119.733,
+              "endSeconds": 1172.733
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "1 Peter 2:13-17"
+      ],
+      "referenceTargets": []
+    },
+    {
+      "scopeKey": "NUM.18.21",
+      "scopeType": "PASSAGE",
+      "title": "Provision for the Service of the Levites",
+      "commentary": "God gave the sons of Levi the tithes of Israel as their inheritance in return for the service they performed at the tent of meeting. The Levites had been set apart for a specific religious responsibility, and the Lord established material provision for that responsibility. Their support was tied to their appointed work.\n\nThat gives us an illustration when we think about the obligations named in Romans 13:6. Public service has real costs, and people who bear responsibilities for the community require support. But we must keep the two settings distinct. The Levites served in Israel's worship, while Paul is speaking about civil authorities. Numbers 18 does not turn government officials into Levites or make every modern tax a religious tithe. It helps us see the larger principle that assigned service can carry a real obligation of support.",
+      "commentarySHA256": "bae0b8893d54b72cc21b22554360b9a7fb64d3046feb7d962ba3899d5affc880",
+      "currentVersion": 1,
+      "supportingOccasions": [
+        {
+          "teachingOccasionId": "media-5ixxs5.2026-12-20.06",
+          "sermonId": "media-5ixxs5",
+          "sermonDate": "2026-12-20",
+          "nodeRef": "media-5ixxs5.n006",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+          "cueIds": [
+            219,
+            225,
+            230
+          ],
+          "startSeconds": 663.733,
+          "endSeconds": 721.733,
+          "sourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "chapterIds": [
+            "media-5ixxs5.ch04"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "216",
+              "endCueId": "235",
+              "startSeconds": 663.733,
+              "endSeconds": 721.733
+            }
+          ]
+        }
+      ],
+      "scriptureLinks": [
+        "Numbers 18:21"
+      ],
+      "referenceTargets": []
     }
   ],
   "history": [
@@ -5556,6 +5889,15 @@
         }
       ],
       "note": "Seven new scopes and four additive prose revisions; five unchanged scopes retain accepted prose with a dated teaching occasion. Owner accepted all 16."
+    },
+    {
+      "revision": 11,
+      "date": "2026-12-21",
+      "sermonId": "media-5ixxs5",
+      "kind": "PROPOSED_UNRELEASED_AWAITING_OWNER_CONTENT_HASH_ACCEPTANCE",
+      "newScopeCount": 5,
+      "revisedScopeCount": 1,
+      "note": "Locked Phase A actual SRT; no approval asserted and no GitHub installation."
     }
   ],
   "policy": {

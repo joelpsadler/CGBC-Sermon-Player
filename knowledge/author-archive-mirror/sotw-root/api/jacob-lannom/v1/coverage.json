@@ -4,8 +4,8 @@
   "displayName": "Jacob Lannom",
   "translationIndependent": true,
   "scriptureIdScheme": "SOTW_CANONICAL_OSIS_SCOPE",
-  "lastReconciledOn": "2026-12-14",
-  "status": "OWNER_CONTENT_APPROVED_STAGED_NOT_INSTALLED",
+  "lastReconciledOn": "2026-12-21",
+  "status": "PROPOSED_AWAITING_OWNER_REVIEW_NOT_INSTALLED",
   "sourceRecords": [
     {
       "sermonId": "media-daqi89",
@@ -76,6 +76,13 @@
       "sermonTitle": "The Impact of the Gospel in Relation to the Government Pt. 2",
       "sourcePath": "api/jacob-lannom/v1/source-records/media-14syhl.json",
       "sourceSHA256": "346a0b87223caf6cb22c09051de601688d29c3fb511e3898e5c02e6f9f2bfe7e"
+    },
+    {
+      "sermonId": "media-5ixxs5",
+      "sermonDate": "2026-12-20",
+      "sermonTitle": "The Impact of the Gospel in Relation to the Government Pt. 3 (Why Is a Clean Conscience Important?)",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+      "sourceSHA256": "191cc720d15985df7d6d008de624b0472b91f25d579be078db7782067515e87c"
     }
   ],
   "summary": {
@@ -16430,6 +16437,718 @@
           "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-14syhl&start=767&autoplay=0",
           "clockSync": "SRT_CLOCK_MEDIA_OFFSET_UNVERIFIED",
           "verifiedPlayerSourceBlob": "2b2742c7fcdd2334a90663467e5f412beb7d7b2a"
+        }
+      ]
+    },
+    {
+      "scopeKey": "ROM.13.5-7",
+      "scopeType": "PASSAGE",
+      "title": "Conscience, Service, and What We Owe",
+      "sermonDate": "2026-12-20",
+      "sermonId": "media-5ixxs5",
+      "teachingOccasionId": "media-5ixxs5.2026-12-20.01",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+      "sourceNodeRef": "media-5ixxs5.n002",
+      "sourceCueIds": [
+        90,
+        121,
+        152,
+        217,
+        245,
+        287,
+        356,
+        401,
+        512
+      ],
+      "availability": "CANDIDATE_NOT_INSTALLED",
+      "readerUrl": null,
+      "evidenceMoments": [
+        {
+          "sourceCueId": "90",
+          "cueId": "90",
+          "startSeconds": 286.733,
+          "endSeconds": 290.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 286,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 286.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=286&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=286&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "121",
+          "cueId": "121",
+          "startSeconds": 374.733,
+          "endSeconds": 377.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 374,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 374.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=374&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=374&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "152",
+          "cueId": "152",
+          "startSeconds": 478.733,
+          "endSeconds": 482.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 478,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 478.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=478&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=478&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "217",
+          "cueId": "217",
+          "startSeconds": 667.733,
+          "endSeconds": 670.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 667,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 667.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=667&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=667&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "245",
+          "cueId": "245",
+          "startSeconds": 752.733,
+          "endSeconds": 755.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 752,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 752.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=752&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=752&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "287",
+          "cueId": "287",
+          "startSeconds": 891.733,
+          "endSeconds": 895.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 891,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 891.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=891&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=891&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "356",
+          "cueId": "356",
+          "startSeconds": 1096.733,
+          "endSeconds": 1099.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 1096,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 1096.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1096&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1096&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "401",
+          "cueId": "401",
+          "startSeconds": 1257.733,
+          "endSeconds": 1259.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 1257,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 1257.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1257&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1257&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "512",
+          "cueId": "512",
+          "startSeconds": 1614.733,
+          "endSeconds": 1617.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 1614,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 1614.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1614&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1614&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        }
+      ]
+    },
+    {
+      "scopeKey": "ROM.13",
+      "scopeType": "CHAPTER_INTRODUCTION",
+      "title": "Romans 13: Living Under Earthly Authority as Citizens of Heaven",
+      "sermonDate": "2026-12-20",
+      "sermonId": "media-5ixxs5",
+      "teachingOccasionId": "media-5ixxs5.2026-12-20.02",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+      "sourceNodeRef": "media-5ixxs5.n001",
+      "sourceCueIds": [
+        19,
+        92,
+        246,
+        401,
+        551
+      ],
+      "availability": "CANDIDATE_NOT_INSTALLED",
+      "readerUrl": null,
+      "evidenceMoments": [
+        {
+          "sourceCueId": "19",
+          "cueId": "19",
+          "startSeconds": 76.733,
+          "endSeconds": 78.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 76,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 76.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=76&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=76&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "92",
+          "cueId": "92",
+          "startSeconds": 293.733,
+          "endSeconds": 297.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 293,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 293.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=293&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=293&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "246",
+          "cueId": "246",
+          "startSeconds": 755.733,
+          "endSeconds": 756.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 755,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 755.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=755&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=755&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "401",
+          "cueId": "401",
+          "startSeconds": 1257.733,
+          "endSeconds": 1259.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 1257,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 1257.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1257&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1257&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "551",
+          "cueId": "551",
+          "startSeconds": 1747.733,
+          "endSeconds": 1750.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 1747,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 1747.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1747&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1747&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        }
+      ]
+    },
+    {
+      "scopeKey": "ACT.24.16",
+      "scopeType": "PASSAGE",
+      "title": "A Conscience Clear Before God and People",
+      "sermonDate": "2026-12-20",
+      "sermonId": "media-5ixxs5",
+      "teachingOccasionId": "media-5ixxs5.2026-12-20.03",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+      "sourceNodeRef": "media-5ixxs5.n003",
+      "sourceCueIds": [
+        126,
+        131,
+        140,
+        155
+      ],
+      "availability": "CANDIDATE_NOT_INSTALLED",
+      "readerUrl": null,
+      "evidenceMoments": [
+        {
+          "sourceCueId": "126",
+          "cueId": "126",
+          "startSeconds": 391.733,
+          "endSeconds": 395.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 391,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 391.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=391&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=391&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "131",
+          "cueId": "131",
+          "startSeconds": 411.733,
+          "endSeconds": 414.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 411,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 411.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=411&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=411&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "140",
+          "cueId": "140",
+          "startSeconds": 441.733,
+          "endSeconds": 444.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 441,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 441.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=441&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=441&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "155",
+          "cueId": "155",
+          "startSeconds": 487.733,
+          "endSeconds": 490.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 487,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 487.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=487&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=487&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        }
+      ]
+    },
+    {
+      "scopeKey": "MAT.22.17-21",
+      "scopeType": "PASSAGE",
+      "title": "Give Caesar What Is Caesar’s and God What Is God’s",
+      "sermonDate": "2026-12-20",
+      "sermonId": "media-5ixxs5",
+      "teachingOccasionId": "media-5ixxs5.2026-12-20.04",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+      "sourceNodeRef": "media-5ixxs5.n008",
+      "sourceCueIds": [
+        294,
+        300,
+        303,
+        310
+      ],
+      "availability": "CANDIDATE_NOT_INSTALLED",
+      "readerUrl": null,
+      "evidenceMoments": [
+        {
+          "sourceCueId": "294",
+          "cueId": "294",
+          "startSeconds": 911.733,
+          "endSeconds": 912.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 911,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 911.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=911&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=911&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "300",
+          "cueId": "300",
+          "startSeconds": 926.733,
+          "endSeconds": 927.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 926,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 926.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=926&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=926&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "303",
+          "cueId": "303",
+          "startSeconds": 935.733,
+          "endSeconds": 938.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 935,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 935.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=935&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=935&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "310",
+          "cueId": "310",
+          "startSeconds": 959.733,
+          "endSeconds": 961.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 959,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 959.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=959&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=959&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        }
+      ]
+    },
+    {
+      "scopeKey": "1PE.2.13-17",
+      "scopeType": "PASSAGE",
+      "title": "Honor the Ruler, Fear God",
+      "sermonDate": "2026-12-20",
+      "sermonId": "media-5ixxs5",
+      "teachingOccasionId": "media-5ixxs5.2026-12-20.05",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+      "sourceNodeRef": "media-5ixxs5.n009",
+      "sourceCueIds": [
+        365,
+        371,
+        376
+      ],
+      "availability": "CANDIDATE_NOT_INSTALLED",
+      "readerUrl": null,
+      "evidenceMoments": [
+        {
+          "sourceCueId": "365",
+          "cueId": "365",
+          "startSeconds": 1129.733,
+          "endSeconds": 1132.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 1129,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 1129.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1129&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1129&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "371",
+          "cueId": "371",
+          "startSeconds": 1150.733,
+          "endSeconds": 1153.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 1150,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 1150.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1150&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1150&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "376",
+          "cueId": "376",
+          "startSeconds": 1176.733,
+          "endSeconds": 1177.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 1176,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 1176.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1176&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=1176&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        }
+      ]
+    },
+    {
+      "scopeKey": "NUM.18.21",
+      "scopeType": "PASSAGE",
+      "title": "Provision for the Service of the Levites",
+      "sermonDate": "2026-12-20",
+      "sermonId": "media-5ixxs5",
+      "teachingOccasionId": "media-5ixxs5.2026-12-20.06",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-5ixxs5.json",
+      "sourceNodeRef": "media-5ixxs5.n006",
+      "sourceCueIds": [
+        219,
+        225,
+        230
+      ],
+      "availability": "CANDIDATE_NOT_INSTALLED",
+      "readerUrl": null,
+      "evidenceMoments": [
+        {
+          "sourceCueId": "219",
+          "cueId": "219",
+          "startSeconds": 674.733,
+          "endSeconds": 676.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 674,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 674.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=674&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=674&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "225",
+          "cueId": "225",
+          "startSeconds": 689.733,
+          "endSeconds": 692.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 689,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 689.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=689&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=689&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
+        },
+        {
+          "sourceCueId": "230",
+          "cueId": "230",
+          "startSeconds": 704.733,
+          "endSeconds": 708.733,
+          "originalSourceSHA256": "477df1d4c0aea52ebda5653a3e4a811c914c65fae21e8ca5d93793cb25dcdb7b",
+          "evidenceType": "ORIGINAL_SRT_SPOKEN_WORDS_NOT_SYNTHESIS_QUOTE",
+          "clockStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+          "seekSeconds": 704,
+          "seekTargets": {
+            "audio": {
+              "stableId": "media-5ixxs5",
+              "startSeconds": 704.733,
+              "preferredMedium": "audio"
+            }
+          },
+          "seekURLStatus": "FORMAT_VERIFIED_NOT_MEDIA_SYNC",
+          "audioSeekUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=704&autoplay=0",
+          "listenUrl": "https://joelpsadler.github.io/CGBC-Sermon-Player/index.html?mode=audio&item=media-5ixxs5&start=704&autoplay=0",
+          "videoAvailability": "UNVERIFIED_NOT_LINKED"
         }
       ]
     }

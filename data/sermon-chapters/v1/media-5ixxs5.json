@@ -1,0 +1,329 @@
+{
+  "schemaVersion": "cgbc-sermon-chapter-markers-v1",
+  "kind": "DERIVED_SERMON_CHAPTER_NAVIGATION_NOT_CANONICAL_MEANING",
+  "status": "EXPORT_READY_PLAYER_INTEGRATION_NOT_VERIFIED",
+  "source": {
+    "sermonStableId": "media-5ixxs5",
+    "sermonDate": "2026-12-20",
+    "canonicalSourceRepository": "joelpsadler/CGBC-Sermon-Player",
+    "canonicalInfoMapPath": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
+    "canonicalInfoMapSha256": "68c1fef46fc39f4e68bf4b50afae561351cb269084ba3bb9ab4138624c4eee55",
+    "sourceTimeClock": "ORIGINAL_SRT"
+  },
+  "media": {
+    "audioAvailable": false,
+    "videoAvailable": false,
+    "audioSourceUrl": null,
+    "videoSourceUrl": null,
+    "youtubeId": null,
+    "durationSeconds": 1874.733
+  },
+  "adapter": {
+    "resolutionStatus": "ADAPTER_NOT_VERIFIED",
+    "playerBaseUrl": null,
+    "verifiedPlayerSourceBlob": null
+  },
+  "chapters": [
+    {
+      "id": "media-5ixxs5.ch01",
+      "order": 1,
+      "title": "The Unchanging Word and Romans 13",
+      "startSeconds": 1.266,
+      "endSeconds": 261.733,
+      "startCueId": "1",
+      "endCueId": "80",
+      "scriptureScopes": [
+        "ROM.13.1-7"
+      ],
+      "nodeRefs": [
+        "media-5ixxs5.n001"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+      "links": {
+        "audio": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-5ixxs5.ch02",
+      "order": 2,
+      "title": "Why Conscience Matters",
+      "startSeconds": 262.733,
+      "endSeconds": 377.733,
+      "startCueId": "81",
+      "endCueId": "121",
+      "scriptureScopes": [
+        "ROM.13.5"
+      ],
+      "nodeRefs": [
+        "media-5ixxs5.n002"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+      "links": {
+        "audio": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-5ixxs5.ch03",
+      "order": 3,
+      "title": "Paul Before Felix and a Clean Conscience",
+      "startSeconds": 377.733,
+      "endSeconds": 617.733,
+      "startCueId": "122",
+      "endCueId": "198",
+      "scriptureScopes": [
+        "ACT.24.14-16"
+      ],
+      "nodeRefs": [
+        "media-5ixxs5.n002",
+        "media-5ixxs5.n003",
+        "media-5ixxs5.n004"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+      "links": {
+        "audio": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-5ixxs5.ch04",
+      "order": 4,
+      "title": "Taxes, Service, and the Levites",
+      "startSeconds": 617.733,
+      "endSeconds": 731.733,
+      "startCueId": "199",
+      "endCueId": "238",
+      "scriptureScopes": [
+        "ROM.13.6"
+      ],
+      "nodeRefs": [
+        "media-5ixxs5.n005",
+        "media-5ixxs5.n006"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+      "links": {
+        "audio": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-5ixxs5.ch05",
+      "order": 5,
+      "title": "God’s Servants and the Character of Leaders",
+      "startSeconds": 731.733,
+      "endSeconds": 888.733,
+      "startCueId": "239",
+      "endCueId": "285",
+      "scriptureScopes": [
+        "ROM.13.4-6"
+      ],
+      "nodeRefs": [
+        "media-5ixxs5.n005",
+        "media-5ixxs5.n007",
+        "media-5ixxs5.n015"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+      "links": {
+        "audio": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-5ixxs5.ch06",
+      "order": 6,
+      "title": "Render to Caesar: Tax, Custom, Fear, Honor",
+      "startSeconds": 888.733,
+      "endSeconds": 1128.733,
+      "startCueId": "286",
+      "endCueId": "364",
+      "scriptureScopes": [
+        "ROM.13.7"
+      ],
+      "nodeRefs": [
+        "media-5ixxs5.n007",
+        "media-5ixxs5.n008",
+        "media-5ixxs5.n009"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+      "links": {
+        "audio": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-5ixxs5.ch07",
+      "order": 7,
+      "title": "Honor and Moral Responsibility",
+      "startSeconds": 1129.733,
+      "endSeconds": 1256.733,
+      "startCueId": "365",
+      "endCueId": "400",
+      "scriptureScopes": [
+        "1PE.2.13-17"
+      ],
+      "nodeRefs": [
+        "media-5ixxs5.n009",
+        "media-5ixxs5.n014"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+      "links": {
+        "audio": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-5ixxs5.ch08",
+      "order": 8,
+      "title": "The Line: Obey God Rather Than Men",
+      "startSeconds": 1257.733,
+      "endSeconds": 1349.733,
+      "startCueId": "401",
+      "endCueId": "432",
+      "scriptureScopes": [
+        "ACT.5.29"
+      ],
+      "nodeRefs": [
+        "media-5ixxs5.n010"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+      "links": {
+        "audio": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-5ixxs5.ch09",
+      "order": 9,
+      "title": "Faithful Service Under Earthly Rulers",
+      "startSeconds": 1350.733,
+      "endSeconds": 1606.733,
+      "startCueId": "433",
+      "endCueId": "509",
+      "scriptureScopes": [
+        "DAN.1.8-16"
+      ],
+      "nodeRefs": [
+        "media-5ixxs5.n010",
+        "media-5ixxs5.n011",
+        "media-5ixxs5.n012",
+        "media-5ixxs5.n013"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+      "links": {
+        "audio": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    },
+    {
+      "id": "media-5ixxs5.ch10",
+      "order": 10,
+      "title": "Surrender Without the “Yeah, But”",
+      "startSeconds": 1606.733,
+      "endSeconds": 1874.733,
+      "startCueId": "510",
+      "endCueId": "581",
+      "scriptureScopes": [
+        "ROM.12.1"
+      ],
+      "nodeRefs": [
+        "media-5ixxs5.n013"
+      ],
+      "timeBasis": "SRT_CUE_ALIGNED",
+      "syncStatus": "ORIGINAL_SRT_CUE_ALIGNED_NOT_MEDIA_SYNC_VERIFIED",
+      "links": {
+        "audio": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        },
+        "video": {
+          "available": false,
+          "target": null,
+          "resolvedUrl": null
+        }
+      }
+    }
+  ]
+}
