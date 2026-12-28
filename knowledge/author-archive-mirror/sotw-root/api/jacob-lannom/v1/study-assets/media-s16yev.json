@@ -1,0 +1,613 @@
+{
+  "schemaVersion": "jacob-portable-study-assets-v1",
+  "authorId": "jacob-lannom",
+  "sermon": {
+    "stableId": "media-s16yev",
+    "title": "The Impact of the Gospel in Our Awareness (Do This... Wake Up!)",
+    "date": "2026-12-27"
+  },
+  "sermonStableId": "media-s16yev",
+  "sermonDate": "2026-12-27",
+  "source": {
+    "canonicalSHA256": "c821335d6b1c000b95524775f21c4e14b1450dd9e501cc78fdcfc620f842b800",
+    "canonicalPath": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
+    "sourceCommit": "a96b50fa469358f20bce283a123cee09c061db10"
+  },
+  "canonicalOrigin": {
+    "path": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
+    "sha256": "c821335d6b1c000b95524775f21c4e14b1450dd9e501cc78fdcfc620f842b800",
+    "expectedBaseCommit": "a96b50fa469358f20bce283a123cee09c061db10",
+    "publicationStatus": "CANDIDATE_NOT_INSTALLED"
+  },
+  "publicSafe": true,
+  "rights": {
+    "noLicensedBibleVerseText": true,
+    "noLogosMaterials": true,
+    "noRawTranscript": true,
+    "quoteCandidatesRemainUnreviewed": true
+  },
+  "structure": {
+    "commentaryIndex": [
+      {
+        "scopeKey": "ROM.13.8-10",
+        "scopeType": "PASSAGE",
+        "title": "Love Is the Debt We Keep Paying",
+        "passage": "Romans 13:8–10",
+        "nodeRefs": [
+          "media-s16yev.n002",
+          "media-s16yev.n003",
+          "media-s16yev.n004",
+          "media-s16yev.n005",
+          "media-s16yev.n006",
+          "media-s16yev.n007"
+        ],
+        "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+        "status": "OWNER_REVIEW_PENDING"
+      },
+      {
+        "scopeKey": "ROM.13.11",
+        "scopeType": "PASSAGE",
+        "title": "Wake Up: The Time Calls for Faithful Love",
+        "passage": "Romans 13:11",
+        "nodeRefs": [
+          "media-s16yev.n001",
+          "media-s16yev.n008",
+          "media-s16yev.n009",
+          "media-s16yev.n010"
+        ],
+        "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+        "status": "OWNER_REVIEW_PENDING"
+      },
+      {
+        "scopeKey": "JHN.13.34-35",
+        "scopeType": "PASSAGE",
+        "title": "The Love by Which Disciples Are Known",
+        "passage": "John 13:34–35",
+        "nodeRefs": [
+          "media-s16yev.n003"
+        ],
+        "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+        "status": "OWNER_REVIEW_PENDING"
+      },
+      {
+        "scopeKey": "LUK.10.25-37",
+        "scopeType": "PASSAGE",
+        "title": "Who Will We Choose to Treat as a Neighbor?",
+        "passage": "Luke 10:25–37",
+        "nodeRefs": [
+          "media-s16yev.n006"
+        ],
+        "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+        "status": "OWNER_REVIEW_PENDING"
+      }
+    ],
+    "scriptureConnections": [
+      {
+        "from": "ROM.13.8",
+        "rationale": "The neighbor-love obligation follows the earlier instruction to pursue peace wherever it depends on us.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "ROM.12.18",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.8",
+        "rationale": "Jesus’ rule to treat others as we would want to be treated makes practical the ongoing obligation of love.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "MAT.7.12",
+        "type": "PARALLEL"
+      },
+      {
+        "from": "ROM.13.8",
+        "rationale": "Jesus commands mutual love and identifies it as public evidence of discipleship; Jake explicitly applies both verses.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "JHN.13.34-35",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.9",
+        "rationale": "Paul names neighbor-facing commandments from the Decalogue to show concrete wrongs that love refuses.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "EXO.20.13-17",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.9",
+        "rationale": "Jesus’ Samaritan parable answers the question of who must be treated as a neighbor through mercy.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "LUK.10.25-37",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.10",
+        "rationale": "The cited Holman analogy illustrates caring for others with the ordinary concern one gives oneself; retain copyrighted-source attribution.",
+        "status": "PASTOR_CITED_COMMENTARY_REFERENCE_ONLY",
+        "to": "EPH.5.28-29",
+        "type": "PARALLEL"
+      },
+      {
+        "from": "ROM.13.10",
+        "rationale": "Jake connects genuine love to living in close fellowship with the God whom 1 John describes as love.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "1JN.4.8",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.11",
+        "rationale": "Paul’s do-this command points back to continuing neighbor-love, now intensified by awareness of the time.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "ROM.13.8-10",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.11",
+        "rationale": "The following lines describe casting off darkness, walking properly and putting on Christ, clarifying the awakening metaphor.",
+        "status": "INDEPENDENT_SCRIPTURE_CONTEXT_NOT_PREACHED",
+        "to": "ROM.13.12-14",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "1KI.11.7",
+        "rationale": "These references witness to idolatry and sacrificed children; they do not by themselves establish the specific Tophet mechanics or a uniform motive.",
+        "status": "PASTOR_SPOKEN_WITH_EXEGETICAL_QUALIFICATION",
+        "to": "EZK.16.20",
+        "type": "SUPPORTS"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "media-s16yev.n001",
+      "type": "application",
+      "title": "Year-end awareness and gratitude",
+      "summary": "Passing time and local ministry growth are reasons to acknowledge God and guard against spiritual routine. These are church-occasion observations, not assertions stated by Romans 13 itself.",
+      "scripture": [
+        "ROM.13.11"
+      ],
+      "doctrine": [
+        "Ecclesiology",
+        "Theology Proper"
+      ],
+      "teachingStance": "affirmed",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ]
+    },
+    {
+      "id": "media-s16yev.n002",
+      "type": "argument",
+      "title": "The continuing debt of love",
+      "summary": "Romans 13:8 continues the discussion of obligations in Romans 13:1-7. The ongoing debt of love is never fully discharged; this does not cancel paying taxes or ordinary obligations.",
+      "scripture": [
+        "ROM.13.8"
+      ],
+      "doctrine": [
+        "Ecclesiology"
+      ],
+      "teachingStance": "affirmed",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ]
+    },
+    {
+      "id": "media-s16yev.n003",
+      "type": "argument",
+      "title": "Love as the visible characteristic of a disciple",
+      "summary": "Jesus commands disciples to love one another; this love is recognizable evidence of discipleship and is not limited to easy or congenial relationships. This is a meaningful application of John 13:34-35, not a claim that loving works independently earn salvation.",
+      "scripture": [
+        "ROM.13.8",
+        "MAT.7.12",
+        "JHN.13.34-35"
+      ],
+      "doctrine": [
+        "Ecclesiology",
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ]
+    },
+    {
+      "id": "media-s16yev.n004",
+      "type": "argument",
+      "title": "Four neighbor-oriented commandments",
+      "summary": "The commands against adultery, murder, theft and coveting display ways that genuine love refuses wrong to a neighbor. Paul summarizes the neighbor-facing commands in love, not abolition of obedience.",
+      "scripture": [
+        "ROM.13.9-10",
+        "EXO.20.13-17"
+      ],
+      "doctrine": [
+        "Hamartiology",
+        "Ecclesiology"
+      ],
+      "teachingStance": "affirmed",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ]
+    },
+    {
+      "id": "media-s16yev.n005",
+      "type": "application",
+      "title": "Child sacrifice passages and contemporary abortion analogy",
+      "summary": "The sermon condemns abortion and compares modern decisions to ancient idolatrous child sacrifice, then explicitly promises grace and forgiveness through Jesus to people who have had abortions. The analogy and attributed motive are his pastoral argument, not an independently proven identity of historical practices.",
+      "scripture": [
+        "1KI.11.7",
+        "EZK.16.20",
+        "ROM.13.9"
+      ],
+      "doctrine": [
+        "Anthropology",
+        "Hamartiology",
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ]
+    },
+    {
+      "id": "media-s16yev.n006",
+      "type": "argument",
+      "title": "Who is my neighbor: mercy beyond proximity",
+      "summary": "Love for the neighbor reaches beyond one’s geographical household. Jesus’ Good Samaritan episode makes merciful action toward the needy the answer; the sermon rebukes narrowing obedience through loopholes. Ephesians comparison comes through a named modern commentary quote, not new independent exposition.",
+      "scripture": [
+        "ROM.13.9-10",
+        "LUK.10.25-37",
+        "EPH.5.28-29"
+      ],
+      "doctrine": [
+        "Ecclesiology",
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ]
+    },
+    {
+      "id": "media-s16yev.n007",
+      "type": "application",
+      "title": "Spiritual life beyond self-generated effort",
+      "summary": "Spiritual practices are genuinely good but cannot replace abiding closeness with God. Love follows fellowship with the God who is love, and outward religious effort without inward communion breeds burnout and hollowness. He does not denigrate prayer, reading Scripture or ministry.",
+      "scripture": [
+        "ROM.13.8-10",
+        "1JN.4.8"
+      ],
+      "doctrine": [
+        "Soteriology",
+        "Ecclesiology"
+      ],
+      "teachingStance": "affirmed",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ]
+    },
+    {
+      "id": "media-s16yev.n008",
+      "type": "argument",
+      "title": "Do this: time to wake up",
+      "summary": "Romans 13:11 grounds practicing neighbor-love in alert awareness of the present time and the nearer day of salvation. Spiritual sleep is heedless drift; the sermon applies urgent wakefulness in expectation of Christ. Immediacy language is pastoral urgency, not an independently dated chronology.",
+      "scripture": [
+        "ROM.13.11",
+        "ROM.13.8-10"
+      ],
+      "doctrine": [
+        "Eschatology",
+        "Soteriology",
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ]
+    },
+    {
+      "id": "media-s16yev.n009",
+      "type": "application",
+      "title": "The drifting spouses illustration and spiritual complacency",
+      "summary": "Falling asleep and moving apart from one’s spouse pictures a believer drifting from intimacy with God through comfort, insistence on personal freedom, and the illusion of fleshly satisfaction. The illustrative sleep explanations are not necessary external scientific proof.",
+      "scripture": [
+        "ROM.13.11"
+      ],
+      "doctrine": [
+        "Hamartiology",
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ]
+    },
+    {
+      "id": "media-s16yev.n010",
+      "type": "application",
+      "title": "The final appeal and coming Savior",
+      "summary": "The closing call is to stop going through motions and draw near to God because Christ may return. Jake explicitly expresses the expectation that Christ could call up his bride; that specific rapture framing is his stated eschatological conviction, not a complete chronology deduced from Romans 13:11.",
+      "scripture": [
+        "ROM.13.11"
+      ],
+      "doctrine": [
+        "Eschatology",
+        "Ecclesiology"
+      ],
+      "teachingStance": "affirmed",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ]
+    }
+  ],
+  "discover": [
+    {
+      "id": "media-s16yev.d01",
+      "question": "What does it mean that love is a continuing debt?",
+      "answer": "Ordinary debts can be settled, but obedience to love remains due. The instruction follows Paul’s command to pay what is owed, not to evade those duties.",
+      "nodeRefs": [
+        "media-s16yev.n002"
+      ],
+      "scripture": [
+        "Romans 13:7-8"
+      ]
+    },
+    {
+      "id": "media-s16yev.d02",
+      "question": "Does love replace the commandments?",
+      "answer": "The commands Paul lists expose specific harms that neighbor-love refuses. Love expresses the moral aim of those obligations rather than giving us permission to ignore them.",
+      "nodeRefs": [
+        "media-s16yev.n004"
+      ],
+      "scripture": [
+        "Romans 13:9-10",
+        "Exodus 20:13-17"
+      ]
+    },
+    {
+      "id": "media-s16yev.d03",
+      "question": "Who counts as our neighbor?",
+      "answer": "Jesus’ Samaritan illustration presses us to show mercy beyond geographical or social familiarity, not to look for a loophole in our obligation to love.",
+      "nodeRefs": [
+        "media-s16yev.n006"
+      ],
+      "scripture": [
+        "Luke 10:25-37",
+        "Romans 13:9-10"
+      ]
+    },
+    {
+      "id": "media-s16yev.d04",
+      "question": "Why does Paul call us to wake from sleep?",
+      "answer": "The nearer completion of salvation calls us to spiritual alertness, repentance, faithful love and readiness, rather than dated speculation.",
+      "nodeRefs": [
+        "media-s16yev.n008",
+        "media-s16yev.n009"
+      ],
+      "scripture": [
+        "Romans 13:11-14"
+      ]
+    }
+  ],
+  "passageResearch": [
+    {
+      "id": "media-s16yev.p01",
+      "reference": "Romans 13:8-10",
+      "literaryContext": "Paul moves from rendering debts due to love as a continuing obligation, showing concrete neighbor-directed prohibitions.",
+      "interpretation": "The neighbors love protects are not restricted by convenience; law and love are mutually illuminating.",
+      "evidenceSupport": "SUPPORTED",
+      "reviewGates": [],
+      "nodeRefs": [
+        "media-s16yev.n002",
+        "media-s16yev.n004",
+        "media-s16yev.n006",
+        "media-s16yev.n007"
+      ]
+    },
+    {
+      "id": "media-s16yev.p02",
+      "reference": "Romans 13:11",
+      "literaryContext": "An ethical summons to awaken because final salvation is nearer; Romans 13:12–14 illustrates the day-night imagery.",
+      "interpretation": "Spiritual drift must be confronted with watchfulness and renewed nearness to God, not numerical end-times speculation.",
+      "evidenceSupport": "SUPPORTED",
+      "reviewGates": [],
+      "nodeRefs": [
+        "media-s16yev.n008",
+        "media-s16yev.n009",
+        "media-s16yev.n010"
+      ]
+    },
+    {
+      "id": "media-s16yev.p03",
+      "reference": "John 13:34-35",
+      "literaryContext": "Jesus commands mutual love patterned on His own love as visible evidence of discipleship.",
+      "interpretation": "Christian love is shown in conduct when care is costly, not a payment that earns justification.",
+      "evidenceSupport": "SUPPORTED",
+      "reviewGates": [],
+      "nodeRefs": [
+        "media-s16yev.n003"
+      ]
+    },
+    {
+      "id": "media-s16yev.p04",
+      "reference": "Luke 10:25-37",
+      "literaryContext": "The Good Samaritan episode answers who is neighbor through compassionate action across social boundaries.",
+      "interpretation": "Love refuses to restrict mercy to the easily loved or geographically adjacent.",
+      "evidenceSupport": "SUPPORTED",
+      "reviewGates": [],
+      "nodeRefs": [
+        "media-s16yev.n006"
+      ]
+    },
+    {
+      "id": "media-s16yev.p05",
+      "reference": "1 Kings 11:7",
+      "literaryContext": "The passage mentions Solomon’s high places to Chemosh and Molech; it alone does not establish claimed historical ritual mechanics.",
+      "interpretation": "The original sermon compares ancient child sacrifice to present moral choices, but specific historical motives remain unverified.",
+      "evidenceSupport": "QUALIFIED",
+      "reviewGates": [
+        {
+          "issue": "Historical sacrificial practice, specific motive and modern equivalence remain uncertain",
+          "status": "QUALIFIED",
+          "action": "Do not promote unverified details or numerical statistics into authoritative verse commentary",
+          "blocks": [
+            "direct-display"
+          ]
+        }
+      ],
+      "nodeRefs": [
+        "media-s16yev.n005"
+      ]
+    },
+    {
+      "id": "media-s16yev.p06",
+      "reference": "Ezekiel 16:20",
+      "literaryContext": "Ezekiel condemns sacrificing sons and daughters to idols; the verse does not detail an exclusive Molech ritual.",
+      "interpretation": "The child-sacrifice text supports the moral seriousness without establishing all the extra-biblical details claimed.",
+      "evidenceSupport": "QUALIFIED",
+      "reviewGates": [
+        {
+          "issue": "Historical sacrificial practice, specific motive and modern equivalence remain uncertain",
+          "status": "QUALIFIED",
+          "action": "Do not promote unverified details or numerical statistics into authoritative verse commentary",
+          "blocks": [
+            "direct-display"
+          ]
+        }
+      ],
+      "nodeRefs": [
+        "media-s16yev.n005"
+      ]
+    },
+    {
+      "id": "media-s16yev.p07",
+      "reference": "1 John 4:8",
+      "literaryContext": "The Johannine claim that God is love sits within the letter’s demand for genuine love in human relationships.",
+      "interpretation": "Fellowship with God is not a substitute for active love, and religious activity should not displace the relationship.",
+      "evidenceSupport": "SUPPORTED",
+      "reviewGates": [],
+      "nodeRefs": [
+        "media-s16yev.n007"
+      ]
+    }
+  ],
+  "scriptureMap": {
+    "typedConnections": [
+      {
+        "from": "ROM.13.8",
+        "rationale": "The neighbor-love obligation follows the earlier instruction to pursue peace wherever it depends on us.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "ROM.12.18",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.8",
+        "rationale": "Jesus’ rule to treat others as we would want to be treated makes practical the ongoing obligation of love.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "MAT.7.12",
+        "type": "PARALLEL"
+      },
+      {
+        "from": "ROM.13.8",
+        "rationale": "Jesus commands mutual love and identifies it as public evidence of discipleship; Jake explicitly applies both verses.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "JHN.13.34-35",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.9",
+        "rationale": "Paul names neighbor-facing commandments from the Decalogue to show concrete wrongs that love refuses.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "EXO.20.13-17",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.9",
+        "rationale": "Jesus’ Samaritan parable answers the question of who must be treated as a neighbor through mercy.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "LUK.10.25-37",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.10",
+        "rationale": "The cited Holman analogy illustrates caring for others with the ordinary concern one gives oneself; retain copyrighted-source attribution.",
+        "status": "PASTOR_CITED_COMMENTARY_REFERENCE_ONLY",
+        "to": "EPH.5.28-29",
+        "type": "PARALLEL"
+      },
+      {
+        "from": "ROM.13.10",
+        "rationale": "Jake connects genuine love to living in close fellowship with the God whom 1 John describes as love.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "1JN.4.8",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.11",
+        "rationale": "Paul’s do-this command points back to continuing neighbor-love, now intensified by awareness of the time.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "ROM.13.8-10",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.11",
+        "rationale": "The following lines describe casting off darkness, walking properly and putting on Christ, clarifying the awakening metaphor.",
+        "status": "INDEPENDENT_SCRIPTURE_CONTEXT_NOT_PREACHED",
+        "to": "ROM.13.12-14",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "1KI.11.7",
+        "rationale": "These references witness to idolatry and sacrificed children; they do not by themselves establish the specific Tophet mechanics or a uniform motive.",
+        "status": "PASTOR_SPOKEN_WITH_EXEGETICAL_QUALIFICATION",
+        "to": "EZK.16.20",
+        "type": "SUPPORTS"
+      }
+    ],
+    "primary": "ROM.13.8-11",
+    "directlyExpounded": [
+      "ROM.13.8-10",
+      "ROM.13.11",
+      "JHN.13.34-35",
+      "LUK.10.25-37"
+    ],
+    "qualifiedContext": [
+      "1KI.11.7",
+      "EZK.16.20"
+    ],
+    "labelPolicy": "SCRIPTURE_SCOPE_IS_NOT_DOCTRINAL_PROOF"
+  },
+  "namedResources": [],
+  "sourceRecordPath": "api/jacob-lannom/v1/source-records/media-s16yev.json",
+  "sourceRecordSHA256": "46f3adf2b881fa040a5b85765402aa2af570d7515f8e89be5fd2ae1bc7b08924",
+  "provenance": {
+    "pastoral": "FIRST_PERSON_AUTHORIZED",
+    "independentStudy": "SEPARATE_RESEARCH",
+    "licensedData": "REFERENCES_ONLY"
+  },
+  "counts": {
+    "nodes": 10,
+    "discover": 4,
+    "deepDive": 0,
+    "research": 7,
+    "localFacts": 2,
+    "quotes": 0,
+    "sourceRecords": 1
+  }
+}

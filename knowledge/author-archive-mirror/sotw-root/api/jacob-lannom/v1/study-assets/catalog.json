@@ -215,16 +215,36 @@
         "quotes": 0,
         "sourceRecords": 1
       }
+    },
+    {
+      "sermonId": "media-s16yev",
+      "date": "2026-12-27",
+      "path": "api/jacob-lannom/v1/study-assets/media-s16yev.json",
+      "canonicalPath": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
+      "canonicalSHA256": "c821335d6b1c000b95524775f21c4e14b1450dd9e501cc78fdcfc620f842b800",
+      "expectedBaseCommit": "a96b50fa469358f20bce283a123cee09c061db10",
+      "canonicalPublicationStatus": "CANDIDATE_NOT_INSTALLED",
+      "sha256": "bc0895dbf63de435030c0938d374c4a196801e70b5c9c0655d5e9641884b5392",
+      "bytes": 22809,
+      "counts": {
+        "nodes": 10,
+        "discover": 4,
+        "deepDive": 0,
+        "research": 7,
+        "localFacts": 2,
+        "quotes": 0,
+        "sourceRecords": 1
+      }
     }
   ],
   "counts": {
-    "nodes": 207,
-    "discover": 26,
+    "nodes": 217,
+    "discover": 30,
     "deepDive": 196,
-    "research": 144,
-    "localFacts": 16,
+    "research": 151,
+    "localFacts": 18,
     "quotes": 4,
-    "sourceRecords": 10
+    "sourceRecords": 11
   },
   "rights": {
     "ledgerPath": "api/jacob-lannom/v1/study-assets/rights/CGBC_NASB95_VERSE_USAGE_LEDGER.json",

@@ -1,0 +1,2140 @@
+{
+  "buildProvenance": {
+    "buildMode": "WEEKLY_NEW_SERMON",
+    "builtAt": "2026-12-28T21:02:07.996377+00:00",
+    "freshEvidenceAttestation": {
+      "independentInterpretationRecordedBeforeCommentary": true,
+      "priorGeneratedResearchExcluded": true,
+      "qaComparedOnlyAfterFreeze": true
+    },
+    "githubMain": "a96b50fa469358f20bce283a123cee09c061db10",
+    "governingReferences": [
+      "00_START_HERE.md",
+      "SPP_WEEKLY_EXECUTION_GATES.md",
+      "SPP_OPERATING_STANDARD.md"
+    ],
+    "researchStandard": "SPP_SINGLE_PASS",
+    "validationStatus": "PENDING",
+    "sourcePackageSha256": "db043e139430991be0459ed09b7da3f57a1ba56d414d807cde78d6657b67494d",
+    "sourceLocks": [
+      "ORIGINAL_SRT_SHA256:7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+      "SEALED_PHASE_A_SHA256:db043e139430991be0459ed09b7da3f57a1ba56d414d807cde78d6657b67494d"
+    ]
+  },
+  "conceptRegistryRef": {
+    "path": "knowledge/CGBC_CONCEPT_REGISTRY_v2.json",
+    "registryStateAtBuild": "ACTIVE",
+    "registryVersion": "2.0",
+    "schemaPath": "knowledge/CGBC_CONCEPT_REGISTRY_SCHEMA_v2.json"
+  },
+  "discover": [
+    {
+      "id": "media-s16yev.d01",
+      "question": "What does it mean that love is a continuing debt?",
+      "answer": "Ordinary debts can be settled, but obedience to love remains due. The instruction follows Paul’s command to pay what is owed, not to evade those duties.",
+      "nodeRefs": [
+        "media-s16yev.n002"
+      ],
+      "scripture": [
+        "Romans 13:7-8"
+      ]
+    },
+    {
+      "id": "media-s16yev.d02",
+      "question": "Does love replace the commandments?",
+      "answer": "The commands Paul lists expose specific harms that neighbor-love refuses. Love expresses the moral aim of those obligations rather than giving us permission to ignore them.",
+      "nodeRefs": [
+        "media-s16yev.n004"
+      ],
+      "scripture": [
+        "Romans 13:9-10",
+        "Exodus 20:13-17"
+      ]
+    },
+    {
+      "id": "media-s16yev.d03",
+      "question": "Who counts as our neighbor?",
+      "answer": "Jesus’ Samaritan illustration presses us to show mercy beyond geographical or social familiarity, not to look for a loophole in our obligation to love.",
+      "nodeRefs": [
+        "media-s16yev.n006"
+      ],
+      "scripture": [
+        "Luke 10:25-37",
+        "Romans 13:9-10"
+      ]
+    },
+    {
+      "id": "media-s16yev.d04",
+      "question": "Why does Paul call us to wake from sleep?",
+      "answer": "The nearer completion of salvation calls us to spiritual alertness, repentance, faithful love and readiness, rather than dated speculation.",
+      "nodeRefs": [
+        "media-s16yev.n008",
+        "media-s16yev.n009"
+      ],
+      "scripture": [
+        "Romans 13:11-14"
+      ]
+    }
+  ],
+  "editorialFlags": [
+    "AWAITING_OWNER_COMMENTARY_REVIEW",
+    "CITED_ABORTION_DATA_UNVERIFIED_NOT_PUBLIC_FACT",
+    "MOLECH_HISTORICAL_DETAIL_UNVERIFIED",
+    "SPIRITUAL_URGENCY_NOT_DATE_SPECULATION",
+    "NO_PPTX_SUPPLIED",
+    "MEDIA_CLOCK_SYNC_UNVERIFIED",
+    "NO_PUBLIC_SOURCE_CUE_LINKS_IN_COMMENTARY"
+  ],
+  "generatedAt": "2026-12-28T21:02:07.996377+00:00",
+  "implementation": {
+    "canonicalPath": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
+    "schemaPath": "knowledge/CGBC_INFO_MAP_SCHEMA_v3_0.json",
+    "sourceArchivePath": "Sermon Source Archive/2026/12_27_26/",
+    "validationRulesPath": "knowledge/CGBC_INFO_MAP_VALIDATION_RULES_v3_0.md",
+    "futurePlayerIngestion": "CHAPTER_DERIVATIVE_PENDING_EXPORT; NOT_INTEGRATED_IN_LIVE_PLAYER",
+    "phaseBDisposition": "CANDIDATE_NOT_INSTALLED_AWAITING_OWNER_COMMENTARY_REVIEW"
+  },
+  "nodes": [
+    {
+      "id": "media-s16yev.n001",
+      "type": "application",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Year-end awareness and gratitude",
+      "summary": "Passing time and local ministry growth are reasons to acknowledge God and guard against spiritual routine. These are church-occasion observations, not assertions stated by Romans 13 itself.",
+      "start": 15.733,
+      "end": 146.733,
+      "segmentIndexes": [
+        2,
+        43
+      ],
+      "scripture": [
+        "ROM.13.11"
+      ],
+      "topics": [],
+      "doctrine": [
+        "Ecclesiology",
+        "Theology Proper"
+      ],
+      "teachingStance": "affirmed",
+      "audiences": [
+        "search",
+        "discover",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ],
+      "evidenceSpans": [
+        {
+          "endCueId": 43,
+          "endSeconds": 146.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 2,
+          "startSeconds": 15.733
+        },
+        {
+          "endCueId": 108,
+          "endSeconds": 350.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 59,
+          "startSeconds": 195.733
+        }
+      ],
+      "stanceSource": "Phase A Pass 2 c01",
+      "scopeDecision": "SERMON_OCCASION_ONLY_NOT_NEW_ROMANS_CHAPTER_INTRO",
+      "spokeNotVerbatim": true,
+      "applicationAudience": [
+        "believers"
+      ],
+      "applicationFunction": [
+        "exhortation"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "ROM.13.11",
+          "role": "primary-text",
+          "functions": [
+            "application"
+          ],
+          "significance": "primary"
+        }
+      ]
+    },
+    {
+      "id": "media-s16yev.n002",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "The continuing debt of love",
+      "summary": "Romans 13:8 continues the discussion of obligations in Romans 13:1-7. The ongoing debt of love is never fully discharged; this does not cancel paying taxes or ordinary obligations.",
+      "start": 426.733,
+      "end": 517.733,
+      "segmentIndexes": [
+        134,
+        163
+      ],
+      "scripture": [
+        "ROM.13.8"
+      ],
+      "topics": [],
+      "doctrine": [
+        "Ecclesiology"
+      ],
+      "teachingStance": "affirmed",
+      "audiences": [
+        "search",
+        "discover",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ],
+      "evidenceSpans": [
+        {
+          "endCueId": 163,
+          "endSeconds": 517.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 134,
+          "startSeconds": 426.733
+        }
+      ],
+      "stanceSource": "Phase A Pass 2 c02",
+      "scopeDecision": "ROM.13.8-10_MAIN_COMMENTARY_SCOPE; doctrine category only where harm/disobedience is substantively developed",
+      "spokeNotVerbatim": true,
+      "applicationAudience": [
+        "believers"
+      ],
+      "applicationFunction": [
+        "exhortation"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "ROM.13.8",
+          "role": "primary-text",
+          "functions": [
+            "explanation"
+          ],
+          "significance": "primary"
+        }
+      ]
+    },
+    {
+      "id": "media-s16yev.n003",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Love as the visible characteristic of a disciple",
+      "summary": "Jesus commands disciples to love one another; this love is recognizable evidence of discipleship and is not limited to easy or congenial relationships. This is a meaningful application of John 13:34-35, not a claim that loving works independently earn salvation.",
+      "start": 514.733,
+      "end": 614.733,
+      "segmentIndexes": [
+        163,
+        193
+      ],
+      "scripture": [
+        "ROM.13.8",
+        "MAT.7.12",
+        "JHN.13.34-35"
+      ],
+      "topics": [],
+      "doctrine": [
+        "Ecclesiology",
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed",
+      "audiences": [
+        "search",
+        "discover",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ],
+      "evidenceSpans": [
+        {
+          "endCueId": 193,
+          "endSeconds": 614.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 163,
+          "startSeconds": 514.733
+        }
+      ],
+      "stanceSource": "Phase A Pass 2 c03",
+      "scopeDecision": "ROM.13.8-10_MAIN; JHN.13.34-35_POTENTIAL_DISTINCT_SCOPE",
+      "spokeNotVerbatim": true,
+      "applicationAudience": [
+        "believers"
+      ],
+      "applicationFunction": [
+        "exhortation"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "ROM.13.8",
+          "role": "primary-text",
+          "functions": [
+            "explanation"
+          ],
+          "significance": "primary"
+        },
+        {
+          "reference": "MAT.7.12",
+          "role": "cross-reference",
+          "functions": [
+            "explanation"
+          ],
+          "significance": "supporting"
+        },
+        {
+          "reference": "JHN.13.34-35",
+          "role": "cross-reference",
+          "functions": [
+            "explanation"
+          ],
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-s16yev.n004",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Four neighbor-oriented commandments",
+      "summary": "The commands against adultery, murder, theft and coveting display ways that genuine love refuses wrong to a neighbor. Paul summarizes the neighbor-facing commands in love, not abolition of obedience.",
+      "start": 615.733,
+      "end": 732.733,
+      "segmentIndexes": [
+        194,
+        232
+      ],
+      "scripture": [
+        "ROM.13.9-10",
+        "EXO.20.13-17"
+      ],
+      "topics": [],
+      "doctrine": [
+        "Hamartiology",
+        "Ecclesiology"
+      ],
+      "teachingStance": "affirmed",
+      "audiences": [
+        "search",
+        "discover",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ],
+      "evidenceSpans": [
+        {
+          "endCueId": 232,
+          "endSeconds": 732.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 194,
+          "startSeconds": 615.733
+        },
+        {
+          "endCueId": 344,
+          "endSeconds": 1083.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 321,
+          "startSeconds": 1014.733
+        }
+      ],
+      "stanceSource": "Phase A Pass 2 c04",
+      "scopeDecision": "ROM.13.8-10_MAIN; EXO.20_REFERENCE_CONTEXT_NOT_INDEPENDENT_VERSE_COMMENTARY",
+      "spokeNotVerbatim": true,
+      "applicationAudience": [
+        "believers"
+      ],
+      "applicationFunction": [
+        "exhortation"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "ROM.13.9-10",
+          "role": "primary-text",
+          "functions": [
+            "explanation"
+          ],
+          "significance": "primary"
+        },
+        {
+          "reference": "EXO.20.13-17",
+          "role": "cross-reference",
+          "functions": [
+            "explanation"
+          ],
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-s16yev.n005",
+      "type": "application",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Child sacrifice passages and contemporary abortion analogy",
+      "summary": "The sermon condemns abortion and compares modern decisions to ancient idolatrous child sacrifice, then explicitly promises grace and forgiveness through Jesus to people who have had abortions. The analogy and attributed motive are his pastoral argument, not an independently proven identity of historical practices.",
+      "start": 731.733,
+      "end": 1011.733,
+      "segmentIndexes": [
+        232,
+        320
+      ],
+      "scripture": [
+        "1KI.11.7",
+        "EZK.16.20",
+        "ROM.13.9"
+      ],
+      "topics": [],
+      "doctrine": [
+        "Anthropology",
+        "Hamartiology",
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed",
+      "audiences": [
+        "search",
+        "discover",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ],
+      "evidenceSpans": [
+        {
+          "endCueId": 320,
+          "endSeconds": 1011.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 232,
+          "startSeconds": 731.733
+        }
+      ],
+      "stanceSource": "Phase A Pass 2 c05",
+      "scopeDecision": "SERMON_APPLICATION_ONLY; 1KI/EZK NOT_SEPARATE_PORTABLE_COMMENTARY_FROM_THIS_EXPOSITION",
+      "spokeNotVerbatim": true,
+      "applicationAudience": [
+        "believers"
+      ],
+      "applicationFunction": [
+        "exhortation"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "1KI.11.7",
+          "role": "cross-reference",
+          "functions": [
+            "application"
+          ],
+          "significance": "primary"
+        },
+        {
+          "reference": "EZK.16.20",
+          "role": "cross-reference",
+          "functions": [
+            "application"
+          ],
+          "significance": "supporting"
+        },
+        {
+          "reference": "ROM.13.9",
+          "role": "primary-text",
+          "functions": [
+            "application"
+          ],
+          "significance": "supporting"
+        }
+      ],
+      "notes": "Ancient Tophet mechanics, uniform motives, abortion statistics are not independently verified; preserve original speech but omit as proved public facts."
+    },
+    {
+      "id": "media-s16yev.n006",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Who is my neighbor: mercy beyond proximity",
+      "summary": "Love for the neighbor reaches beyond one’s geographical household. Jesus’ Good Samaritan episode makes merciful action toward the needy the answer; the sermon rebukes narrowing obedience through loopholes. Ephesians comparison comes through a named modern commentary quote, not new independent exposition.",
+      "start": 1080.733,
+      "end": 1204.733,
+      "segmentIndexes": [
+        344,
+        385
+      ],
+      "scripture": [
+        "ROM.13.9-10",
+        "LUK.10.25-37",
+        "EPH.5.28-29"
+      ],
+      "topics": [],
+      "doctrine": [
+        "Ecclesiology",
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed",
+      "audiences": [
+        "search",
+        "discover",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ],
+      "evidenceSpans": [
+        {
+          "endCueId": 385,
+          "endSeconds": 1204.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 344,
+          "startSeconds": 1080.733
+        }
+      ],
+      "stanceSource": "Phase A Pass 2 c06",
+      "scopeDecision": "ROM.13.8-10_MAIN; LUK.10.25-37_POTENTIAL_DISTINCT_SCOPE; EPH.5_REFERENCE_ONLY",
+      "spokeNotVerbatim": true,
+      "applicationAudience": [
+        "believers"
+      ],
+      "applicationFunction": [
+        "exhortation"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "ROM.13.9-10",
+          "role": "primary-text",
+          "functions": [
+            "explanation"
+          ],
+          "significance": "primary"
+        },
+        {
+          "reference": "LUK.10.25-37",
+          "role": "cross-reference",
+          "functions": [
+            "explanation"
+          ],
+          "significance": "supporting"
+        },
+        {
+          "reference": "EPH.5.28-29",
+          "role": "cross-reference",
+          "functions": [
+            "explanation"
+          ],
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-s16yev.n007",
+      "type": "application",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Spiritual life beyond self-generated effort",
+      "summary": "Spiritual practices are genuinely good but cannot replace abiding closeness with God. Love follows fellowship with the God who is love, and outward religious effort without inward communion breeds burnout and hollowness. He does not denigrate prayer, reading Scripture or ministry.",
+      "start": 1202.733,
+      "end": 1458.733,
+      "segmentIndexes": [
+        385,
+        461
+      ],
+      "scripture": [
+        "ROM.13.8-10",
+        "1JN.4.8"
+      ],
+      "topics": [],
+      "doctrine": [
+        "Soteriology",
+        "Ecclesiology"
+      ],
+      "teachingStance": "affirmed",
+      "audiences": [
+        "search",
+        "discover",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ],
+      "evidenceSpans": [
+        {
+          "endCueId": 461,
+          "endSeconds": 1458.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 385,
+          "startSeconds": 1202.733
+        }
+      ],
+      "stanceSource": "Phase A Pass 2 c07",
+      "scopeDecision": "ROM.13.8-10_APPLICATION; 1JN.4.8_REFERENCE_ONLY_NO_STANDALONE_EXPOSITION",
+      "spokeNotVerbatim": true,
+      "applicationAudience": [
+        "believers"
+      ],
+      "applicationFunction": [
+        "exhortation"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "ROM.13.8-10",
+          "role": "primary-text",
+          "functions": [
+            "application"
+          ],
+          "significance": "primary"
+        },
+        {
+          "reference": "1JN.4.8",
+          "role": "cross-reference",
+          "functions": [
+            "application"
+          ],
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-s16yev.n008",
+      "type": "argument",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "Do this: time to wake up",
+      "summary": "Romans 13:11 grounds practicing neighbor-love in alert awareness of the present time and the nearer day of salvation. Spiritual sleep is heedless drift; the sermon applies urgent wakefulness in expectation of Christ. Immediacy language is pastoral urgency, not an independently dated chronology.",
+      "start": 1454.733,
+      "end": 1540.733,
+      "segmentIndexes": [
+        461,
+        482
+      ],
+      "scripture": [
+        "ROM.13.11",
+        "ROM.13.8-10"
+      ],
+      "topics": [],
+      "doctrine": [
+        "Eschatology",
+        "Soteriology",
+        "Hamartiology"
+      ],
+      "teachingStance": "affirmed",
+      "audiences": [
+        "search",
+        "discover",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ],
+      "evidenceSpans": [
+        {
+          "endCueId": 482,
+          "endSeconds": 1540.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 461,
+          "startSeconds": 1454.733
+        },
+        {
+          "endCueId": 579,
+          "endSeconds": 1853.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 563,
+          "startSeconds": 1795.733
+        },
+        {
+          "endCueId": 616,
+          "endSeconds": 1970.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 605,
+          "startSeconds": 1928.733
+        }
+      ],
+      "stanceSource": "Phase A Pass 2 c08",
+      "scopeDecision": "ROM.13.11_DISTINCT_PORTABLE_COMMENTARY_SCOPE",
+      "spokeNotVerbatim": true,
+      "applicationAudience": [
+        "believers"
+      ],
+      "applicationFunction": [
+        "exhortation"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "ROM.13.11",
+          "role": "primary-text",
+          "functions": [
+            "explanation"
+          ],
+          "significance": "primary"
+        },
+        {
+          "reference": "ROM.13.8-10",
+          "role": "primary-text",
+          "functions": [
+            "explanation"
+          ],
+          "significance": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "media-s16yev.n009",
+      "type": "application",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "The drifting spouses illustration and spiritual complacency",
+      "summary": "Falling asleep and moving apart from one’s spouse pictures a believer drifting from intimacy with God through comfort, insistence on personal freedom, and the illusion of fleshly satisfaction. The illustrative sleep explanations are not necessary external scientific proof.",
+      "start": 1536.733,
+      "end": 1800.733,
+      "segmentIndexes": [
+        482,
+        564
+      ],
+      "scripture": [
+        "ROM.13.11"
+      ],
+      "topics": [],
+      "doctrine": [
+        "Hamartiology",
+        "Soteriology"
+      ],
+      "teachingStance": "affirmed",
+      "audiences": [
+        "search",
+        "discover",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ],
+      "evidenceSpans": [
+        {
+          "endCueId": 564,
+          "endSeconds": 1800.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 482,
+          "startSeconds": 1536.733
+        }
+      ],
+      "stanceSource": "Phase A Pass 2 c09",
+      "scopeDecision": "ROM.13.11_APPLICATION_AND_SEARCH; NO_SEPARATE_HISTORY_OR_MEDICAL_CLAIM",
+      "spokeNotVerbatim": true,
+      "applicationAudience": [
+        "believers"
+      ],
+      "applicationFunction": [
+        "exhortation"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "ROM.13.11",
+          "role": "primary-text",
+          "functions": [
+            "application"
+          ],
+          "significance": "primary"
+        }
+      ]
+    },
+    {
+      "id": "media-s16yev.n010",
+      "type": "application",
+      "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+      "title": "The final appeal and coming Savior",
+      "summary": "The closing call is to stop going through motions and draw near to God because Christ may return. Jake explicitly expresses the expectation that Christ could call up his bride; that specific rapture framing is his stated eschatological conviction, not a complete chronology deduced from Romans 13:11.",
+      "start": 1797.733,
+      "end": 1970.733,
+      "segmentIndexes": [
+        564,
+        616
+      ],
+      "scripture": [
+        "ROM.13.11"
+      ],
+      "topics": [],
+      "doctrine": [
+        "Eschatology",
+        "Ecclesiology"
+      ],
+      "teachingStance": "affirmed",
+      "audiences": [
+        "search",
+        "discover",
+        "deepDive"
+      ],
+      "sourceRefs": [
+        "src-original-srt",
+        "src-original-notes-1"
+      ],
+      "evidenceSpans": [
+        {
+          "endCueId": 616,
+          "endSeconds": 1970.733,
+          "sourceSha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "startCueId": 564,
+          "startSeconds": 1797.733
+        }
+      ],
+      "stanceSource": "Phase A Pass 2 c10",
+      "scopeDecision": "ROM.13.11_DISTINCT_SCOPE; NO_SEPARATE_SYSTEMATIC_RAPTURE_STUDY",
+      "spokeNotVerbatim": true,
+      "applicationAudience": [
+        "believers"
+      ],
+      "applicationFunction": [
+        "exhortation"
+      ],
+      "scriptureCommentary": [
+        {
+          "reference": "ROM.13.11",
+          "role": "primary-text",
+          "functions": [
+            "application"
+          ],
+          "significance": "primary"
+        }
+      ]
+    }
+  ],
+  "passageResearch": {
+    "profile": "CGBC_PASSAGE_RESEARCH_3_0",
+    "researchStandardVersion": "SPP-1.2.0-compatible",
+    "records": [
+      {
+        "id": "media-s16yev.p01",
+        "reference": "Romans 13:8-10",
+        "contextReference": "Romans 13:8-10",
+        "nodeRefs": [
+          "media-s16yev.n002",
+          "media-s16yev.n004",
+          "media-s16yev.n006",
+          "media-s16yev.n007"
+        ],
+        "jake": {
+          "treatment": "explained",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 134,
+              "start": 426.733,
+              "end": 429.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 297,
+              "start": 933.733,
+              "end": 936.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 461,
+              "start": 1454.733,
+              "end": 1458.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "The neighbors love protects are not restricted by convenience; law and love are mutually illuminating.",
+          "faithfulSynthesis": {
+            "text": "Paul has just called us to give what we owe, including taxes, respect, and honor. Now he tells us there is one debt we will never finish paying: we are to love one another. That does not give us an excuse to neglect our ordinary obligations. It means that after we have paid every other debt, we still owe love to the people God has placed around us. We cannot put a check mark beside love and say that our responsibility is complete.\n\nLook at the commandments Paul names. Do not commit adultery, murder, steal, or covet. These are not random restrictions that have nothing to do with the gospel. Each command protects our neighbor from a particular wrong. If we really love someone, we cannot be content to damage that person's marriage, life, possessions, or well-being. Love does not make God's commands unnecessary; genuine love shows why those commands matter. Our culture may make room for these sins, but we must not allow what has become familiar to become acceptable in our hearts.\n\nWe must also remember that God's grace is not exhausted by the sins we have committed. When we speak plainly about the value of human life and the wrong of taking it, we must speak plainly about forgiveness through Jesus Christ as well. If a past decision weighs on your heart, do not run from the mercy and cleansing found in Him. The command to love our neighbor is never an excuse to withhold the message of grace.\n\nAnd who is our neighbor? We cannot reduce that word to the people who live next door or the people who are easy for us to love. Jesus used the Samaritan to confront that kind of narrow thinking. We must be willing to act with mercy toward the person in need, including the one we would have preferred to pass by. This is how the world recognizes that we belong to Jesus: our love takes visible shape.\n\nThere is something deeper here than trying to become more religious by adding another task to our schedule. Prayer, time in Scripture, worship, and serving the church are good gifts and real responsibilities, but we can fill our days with church activity while losing the wonder of walking closely with God. God is love. As we draw near to Him, love for others should become the fruit of that fellowship. We do not replace communion with God by checking off acts of service; we serve from hearts that know Him.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              134,
+              461
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Paul moves from rendering debts due to love as a continuing obligation, showing concrete neighbor-directed prohibitions.",
+          "provisionalInterpretation": "The neighbors love protects are not restricted by convenience; law and love are mutually illuminating.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [
+            "Lemma references to ὀφείλω and πλησίον in private prepared notes; actual morphology/inflected forms not independently reproduced."
+          ],
+          "sourceEvidenceRefs": [
+            "src-original-srt",
+            "src-original-notes-1",
+            "src-sotw-jfb",
+            "src-sotw-calvin",
+            "src-sotw-henry"
+          ]
+        },
+        "commentaryWitnesses": [
+          {
+            "author": "Jamieson-Fausset-Brown",
+            "work": "Jamieson-Fausset-Brown Commentary",
+            "editionId": "CrossWire SWORD jfb v3.0",
+            "itemLocator": "ROM.13.8-10",
+            "relationToJake": "supports",
+            "sourceEvidenceRef": "src-sotw-jfb",
+            "reuseClass": "RESEARCH_ONLY",
+            "qualification": "Indexed source compared in sealed Phase A; no third-party text copied into public commentary."
+          },
+          {
+            "author": "John Calvin",
+            "work": "Calvin’s Commentaries",
+            "editionId": "CrossWire SWORD calvincommentaries v1.1",
+            "itemLocator": "ROM.13.8-10",
+            "relationToJake": "supports",
+            "sourceEvidenceRef": "src-sotw-calvin",
+            "reuseClass": "RESEARCH_ONLY",
+            "qualification": "Indexed source compared in sealed Phase A; no third-party text copied into public commentary."
+          },
+          {
+            "author": "Matthew Henry",
+            "work": "Complete Commentary",
+            "editionId": "CrossWire SWORD mhc v2.2",
+            "itemLocator": "ROM.13.8-10",
+            "relationToJake": "supports",
+            "sourceEvidenceRef": "src-sotw-henry",
+            "reuseClass": "RESEARCH_ONLY",
+            "qualification": "Indexed source compared in sealed Phase A; no third-party text copied into public commentary."
+          }
+        ],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-original-notes-1",
+          "src-sotw-jfb",
+          "src-sotw-calvin",
+          "src-sotw-henry"
+        ],
+        "relatedStudy": [
+          {
+            "id": "media-s16yev.study01",
+            "question": "How does this passage connect to the sermon’s main call to love and awaken?",
+            "destination": {
+              "type": "scripture",
+              "reference": "Romans 13:8-10"
+            },
+            "fallbackSummary": "The neighbors love protects are not restricted by convenience; law and love are mutually illuminating.",
+            "sourceEvidenceRefs": [
+              "src-original-srt"
+            ]
+          }
+        ],
+        "reviewGates": [],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": true
+        }
+      },
+      {
+        "id": "media-s16yev.p02",
+        "reference": "Romans 13:11",
+        "contextReference": "Romans 13:11",
+        "nodeRefs": [
+          "media-s16yev.n008",
+          "media-s16yev.n009",
+          "media-s16yev.n010"
+        ],
+        "jake": {
+          "treatment": "explained",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 461,
+              "start": 1454.733,
+              "end": 1458.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 538,
+              "start": 1717.733,
+              "end": 1720.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 616,
+              "start": 1968.733,
+              "end": 1970.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "Spiritual drift must be confronted with watchfulness and renewed nearness to God, not numerical end-times speculation.",
+          "faithfulSynthesis": {
+            "text": "Paul does not leave the command to love sitting on the page as an idea we can consider someday. He tells us to do this because we know the time. The hour has come to wake from sleep. We can spend so much time moving from one responsibility to another that we hardly notice how quickly our days pass, and the same thing can happen in our walk with God. We can keep the routine of church while forgetting the wonder of what God has done in us and around us.\n\nWhen Paul says that our salvation is nearer than when we first believed, he calls us to live with our eyes open to what God is bringing to completion. He is not handing us a date to calculate. Every passing day makes the time more urgent, not less. I believe Christ is coming again, and that hope ought to make us ready to love, obey, and live faithfully today. It should never make us careless about the people God has placed before us.\n\nThink about how two people can drift apart without one dramatic decision. Neglect accumulates quietly until what was once close feels distant. We can let the same kind of drift settle into our fellowship with the Lord. The answer is not simply to add more activity and hope that busyness will fix our hearts. We must wake up, turn from what pulls us away, and draw near to God. There is no better time to put our lives in order than now.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              461,
+              616
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "An ethical summons to awaken because final salvation is nearer; Romans 13:12–14 illustrates the day-night imagery.",
+          "provisionalInterpretation": "Spiritual drift must be confronted with watchfulness and renewed nearness to God, not numerical end-times speculation.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [],
+          "sourceEvidenceRefs": [
+            "src-original-srt",
+            "src-original-notes-1",
+            "src-sotw-jfb",
+            "src-sotw-calvin",
+            "src-sotw-henry"
+          ]
+        },
+        "commentaryWitnesses": [
+          {
+            "author": "Jamieson-Fausset-Brown",
+            "work": "Jamieson-Fausset-Brown Commentary",
+            "editionId": "CrossWire SWORD jfb v3.0",
+            "itemLocator": "ROM.13.11",
+            "relationToJake": "supports",
+            "sourceEvidenceRef": "src-sotw-jfb",
+            "reuseClass": "RESEARCH_ONLY",
+            "qualification": "Indexed source compared in sealed Phase A; no third-party text copied into public commentary."
+          },
+          {
+            "author": "John Calvin",
+            "work": "Calvin’s Commentaries",
+            "editionId": "CrossWire SWORD calvincommentaries v1.1",
+            "itemLocator": "ROM.13.11",
+            "relationToJake": "supports",
+            "sourceEvidenceRef": "src-sotw-calvin",
+            "reuseClass": "RESEARCH_ONLY",
+            "qualification": "Indexed source compared in sealed Phase A; no third-party text copied into public commentary."
+          },
+          {
+            "author": "Matthew Henry",
+            "work": "Complete Commentary",
+            "editionId": "CrossWire SWORD mhc v2.2",
+            "itemLocator": "ROM.13.11",
+            "relationToJake": "supports",
+            "sourceEvidenceRef": "src-sotw-henry",
+            "reuseClass": "RESEARCH_ONLY",
+            "qualification": "Indexed source compared in sealed Phase A; no third-party text copied into public commentary."
+          }
+        ],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-original-notes-1",
+          "src-sotw-jfb",
+          "src-sotw-calvin",
+          "src-sotw-henry"
+        ],
+        "relatedStudy": [
+          {
+            "id": "media-s16yev.study02",
+            "question": "How does this passage connect to the sermon’s main call to love and awaken?",
+            "destination": {
+              "type": "scripture",
+              "reference": "Romans 13:11"
+            },
+            "fallbackSummary": "Spiritual drift must be confronted with watchfulness and renewed nearness to God, not numerical end-times speculation.",
+            "sourceEvidenceRefs": [
+              "src-original-srt"
+            ]
+          }
+        ],
+        "reviewGates": [],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": true
+        }
+      },
+      {
+        "id": "media-s16yev.p03",
+        "reference": "John 13:34-35",
+        "contextReference": "John 13:34-35",
+        "nodeRefs": [
+          "media-s16yev.n003"
+        ],
+        "jake": {
+          "treatment": "explained",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 166,
+              "start": 521.733,
+              "end": 524.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 179,
+              "start": 563.733,
+              "end": 565.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 193,
+              "start": 612.733,
+              "end": 614.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "Christian love is shown in conduct when care is costly, not a payment that earns justification.",
+          "faithfulSynthesis": {
+            "text": "Jesus did not leave His disciples to invent their own standard for how they should treat one another. He commanded us to love one another as He loved us. The world should be able to recognize something different about the people who belong to Him, not merely by what we say we believe, but by the way we treat people. Our love does not purchase salvation; it is a visible mark of discipleship.\n\nIt is easy to speak of love when the person in front of us agrees with us, encourages us, and never asks anything difficult. The command of Jesus reaches farther. We must love when relationships require patience, sacrifice, and forgiveness. If we say we are close to God while refusing to love others, we need to examine our hearts. I want our fellowship to be recognizable for genuine care, not simply for a full calendar or well-organized ministry.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              166,
+              193
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Jesus commands mutual love patterned on His own love as visible evidence of discipleship.",
+          "provisionalInterpretation": "Christian love is shown in conduct when care is costly, not a payment that earns justification.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [],
+          "sourceEvidenceRefs": [
+            "src-original-srt",
+            "src-original-notes-1"
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-original-notes-1"
+        ],
+        "relatedStudy": [
+          {
+            "id": "media-s16yev.study03",
+            "question": "How does this passage connect to the sermon’s main call to love and awaken?",
+            "destination": {
+              "type": "scripture",
+              "reference": "John 13:34-35"
+            },
+            "fallbackSummary": "Christian love is shown in conduct when care is costly, not a payment that earns justification.",
+            "sourceEvidenceRefs": [
+              "src-original-srt"
+            ]
+          }
+        ],
+        "reviewGates": [],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": true
+        }
+      },
+      {
+        "id": "media-s16yev.p04",
+        "reference": "Luke 10:25-37",
+        "contextReference": "Luke 10:25-37",
+        "nodeRefs": [
+          "media-s16yev.n006"
+        ],
+        "jake": {
+          "treatment": "explained",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 353,
+              "start": 1111.733,
+              "end": 1113.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 369,
+              "start": 1151.733,
+              "end": 1153.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 385,
+              "start": 1202.733,
+              "end": 1204.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "Love refuses to restrict mercy to the easily loved or geographically adjacent.",
+          "faithfulSynthesis": {
+            "text": "The question put to Jesus was, 'Who is my neighbor?' We can ask that question as though there might be a boundary beyond which love is no longer our responsibility. Jesus answered with the account of an injured man and people who passed him by. The Samaritan did what the others did not: he saw a person in need and responded with mercy.\n\nThe point is not that love is owed only to someone living near our house or someone who belongs to our group. Jesus turns our attention from finding limits to doing what mercy requires. We cannot use a narrow definition of neighbor to excuse our indifference. When the Lord places a need before us, we are called to show the same kind of compassion. Neighbor-love is something we do, not merely something we claim to feel.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              353,
+              385
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "The Good Samaritan episode answers who is neighbor through compassionate action across social boundaries.",
+          "provisionalInterpretation": "Love refuses to restrict mercy to the easily loved or geographically adjacent.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [],
+          "sourceEvidenceRefs": [
+            "src-original-srt",
+            "src-original-notes-1"
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-original-notes-1"
+        ],
+        "relatedStudy": [
+          {
+            "id": "media-s16yev.study04",
+            "question": "How does this passage connect to the sermon’s main call to love and awaken?",
+            "destination": {
+              "type": "scripture",
+              "reference": "Luke 10:25-37"
+            },
+            "fallbackSummary": "Love refuses to restrict mercy to the easily loved or geographically adjacent.",
+            "sourceEvidenceRefs": [
+              "src-original-srt"
+            ]
+          }
+        ],
+        "reviewGates": [],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": true
+        }
+      },
+      {
+        "id": "media-s16yev.p05",
+        "reference": "1 Kings 11:7",
+        "contextReference": "1 Kings 11:7",
+        "nodeRefs": [
+          "media-s16yev.n005"
+        ],
+        "jake": {
+          "treatment": "applied",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 232,
+              "start": 731.733,
+              "end": 732.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 243,
+              "start": 762.733,
+              "end": 765.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 254,
+              "start": 795.733,
+              "end": 798.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "The original sermon compares ancient child sacrifice to present moral choices, but specific historical motives remain unverified.",
+          "faithfulSynthesis": {
+            "text": "The original sermon compares ancient child sacrifice to present moral choices, but specific historical motives remain unverified.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              232,
+              254
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "The passage mentions Solomon’s high places to Chemosh and Molech; it alone does not establish claimed historical ritual mechanics.",
+          "provisionalInterpretation": "The original sermon compares ancient child sacrifice to present moral choices, but specific historical motives remain unverified.",
+          "evidenceSupport": "QUALIFIED",
+          "keyWords": [],
+          "textualIssues": [
+            "Specific alleged Tophet mechanics and motives not substantiated by these verses."
+          ],
+          "sourceEvidenceRefs": [
+            "src-original-srt",
+            "src-original-notes-1"
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-original-notes-1"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "Historical sacrificial practice, specific motive and modern equivalence remain uncertain",
+            "status": "QUALIFIED",
+            "action": "Do not promote unverified details or numerical statistics into authoritative verse commentary",
+            "blocks": [
+              "direct-display"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "QUALIFIED",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-s16yev.p06",
+        "reference": "Ezekiel 16:20",
+        "contextReference": "Ezekiel 16:20",
+        "nodeRefs": [
+          "media-s16yev.n005"
+        ],
+        "jake": {
+          "treatment": "applied",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 241,
+              "start": 758.733,
+              "end": 760.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 255,
+              "start": 800.733,
+              "end": 803.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 270,
+              "start": 856.733,
+              "end": 860.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "The child-sacrifice text supports the moral seriousness without establishing all the extra-biblical details claimed.",
+          "faithfulSynthesis": {
+            "text": "The child-sacrifice text supports the moral seriousness without establishing all the extra-biblical details claimed.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              241,
+              270
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "Ezekiel condemns sacrificing sons and daughters to idols; the verse does not detail an exclusive Molech ritual.",
+          "provisionalInterpretation": "The child-sacrifice text supports the moral seriousness without establishing all the extra-biblical details claimed.",
+          "evidenceSupport": "QUALIFIED",
+          "keyWords": [],
+          "textualIssues": [
+            "Specific alleged Tophet mechanics and motives not substantiated by these verses."
+          ],
+          "sourceEvidenceRefs": [
+            "src-original-srt",
+            "src-original-notes-1"
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-original-notes-1"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [
+          {
+            "issue": "Historical sacrificial practice, specific motive and modern equivalence remain uncertain",
+            "status": "QUALIFIED",
+            "action": "Do not promote unverified details or numerical statistics into authoritative verse commentary",
+            "blocks": [
+              "direct-display"
+            ]
+          }
+        ],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "QUALIFIED",
+          "directDisplayAllowed": false
+        }
+      },
+      {
+        "id": "media-s16yev.p07",
+        "reference": "1 John 4:8",
+        "contextReference": "1 John 4:8",
+        "nodeRefs": [
+          "media-s16yev.n007"
+        ],
+        "jake": {
+          "treatment": "applied",
+          "spokenEvidence": [
+            {
+              "segmentIndex": 393,
+              "start": 1223.733,
+              "end": 1225.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 427,
+              "start": 1323.733,
+              "end": 1324.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            },
+            {
+              "segmentIndex": 461,
+              "start": 1454.733,
+              "end": 1458.733,
+              "transcriptRef": "src-original-srt",
+              "verificationStatus": "VERIFIED"
+            }
+          ],
+          "controllingInterpretation": "Fellowship with God is not a substitute for active love, and religious activity should not displace the relationship.",
+          "faithfulSynthesis": {
+            "text": "Fellowship with God is not a substitute for active love, and religious activity should not displace the relationship.",
+            "lane": "JAKE - EXISTING TEACHING SYNTHESIS",
+            "segmentIndexes": [
+              393,
+              461
+            ]
+          }
+        },
+        "independentStudy": {
+          "literaryContext": "The Johannine claim that God is love sits within the letter’s demand for genuine love in human relationships.",
+          "provisionalInterpretation": "Fellowship with God is not a substitute for active love, and religious activity should not displace the relationship.",
+          "evidenceSupport": "SUPPORTED",
+          "keyWords": [],
+          "textualIssues": [],
+          "sourceEvidenceRefs": [
+            "src-original-srt",
+            "src-original-notes-1"
+          ]
+        },
+        "commentaryWitnesses": [],
+        "entityRefs": [],
+        "contextClaimRefs": [],
+        "mapFeatureRefs": [],
+        "sourceEvidenceRefs": [
+          "src-original-srt",
+          "src-original-notes-1"
+        ],
+        "relatedStudy": [],
+        "reviewGates": [],
+        "display": {
+          "jakeFirst": true,
+          "researchDisclosure": "INDEPENDENT",
+          "directDisplayAllowed": true
+        }
+      }
+    ],
+    "freshEvidenceAttestation": {
+      "priorGeneratedResearchExcluded": true,
+      "independentInterpretationRecordedBeforeCommentary": true,
+      "qaComparedOnlyAfterFreeze": true
+    },
+    "quoteCandidates": [],
+    "localFactualRecords": [
+      {
+        "id": "media-s16yev.f01",
+        "kind": "context-claim",
+        "canonicalMeaning": "1 Kings 11:7 names Chemosh and Molech; Ezekiel 16:20 condemns sacrifices of children to idols. Neither alone proves the specific location/mechanics/motives attributed in the sermon.",
+        "aliases": [
+          "Molech",
+          "Tophet"
+        ],
+        "provenance": "SCRIPTURE_CONTEXT_VERIFIED; HISTORICAL_EXTRAPOLATION_UNVERIFIED",
+        "status": "LOCAL_STAGED",
+        "rights": "SYNTHESIS_ONLY",
+        "evidenceRefs": [
+          "src-original-srt",
+          "src-original-notes-1"
+        ],
+        "qualification": "No claimed precise location or motive published as established fact."
+      },
+      {
+        "id": "media-s16yev.f02",
+        "kind": "evidence",
+        "canonicalMeaning": "Prepared notes cite 1.3 million abortions for 2026 yet 94,167 monthly implies about 1.13 million in twelve months; SRT cues 258-259 contain conflicting values.",
+        "aliases": [
+          "abortion statistics 2026"
+        ],
+        "provenance": "ORIGINAL_LOGOS_AND_SRT_ARITHMETIC_CHECK",
+        "status": "LOCAL_STAGED",
+        "rights": "RESEARCH_ONLY",
+        "sourceId": "src-original-notes-1",
+        "locator": "prepared notes p.5; original SRT cues 258-259",
+        "whatItSupports": "An arithmetic inconsistency in cited 2026 statistical estimate, not a verified incidence claim",
+        "supportType": "other",
+        "confidence": 1.0,
+        "evidenceRefs": [
+          "src-original-srt",
+          "src-original-notes-1"
+        ],
+        "qualification": "Cited modern statistical source unverified; omit the numerical claim from public author prose."
+      }
+    ]
+  },
+  "provenance": {
+    "policy": "SEPARATE_EVIDENCE_LANES",
+    "lanes": [
+      "PASTOR - SPOKEN EXACT",
+      "PASTOR - PREPARED",
+      "SCRIPTURE",
+      "JAKE - EXISTING TEACHING SYNTHESIS",
+      "INDEPENDENT BIBLICAL ANALYSIS",
+      "PASTOR RESOURCE / EXTERNAL SUPPORT",
+      "ANALYSIS - CLASSIFICATION"
+    ],
+    "notes": "Public first-person commentary is commissioned faithful prose, not a transcript quotation; original SRT cues and private notes are separate from external research.",
+    "lockedResearchSHA256": "80797c372caef42ea4b015f756393cdcbe0ef61b49b874132c82137cac5fe897"
+  },
+  "quoteCurationRef": {
+    "authorityPath": "config/quote-curation.json",
+    "authorityRole": "OWNER_CURATION_SOURCE_OF_TRUTH",
+    "policy": "Reviewed quote status is resolved from quote curation; canonical sermon knowledge stores only source-grounded quote evidence and UNREVIEWED research candidates.",
+    "sermonStableId": "media-s16yev"
+  },
+  "recordType": "CGBC_SERMON_KNOWLEDGE",
+  "recordVersion": "3.0",
+  "schemaVersion": "3.0",
+  "search": {
+    "keywords": [
+      "continuing debt of love",
+      "owe no one",
+      "love fulfills law",
+      "neighbor love",
+      "Good Samaritan",
+      "Christian wakefulness",
+      "spiritual sleep",
+      "Romans 13:11",
+      "grace and forgiveness"
+    ],
+    "textIndex": {
+      "kind": "DERIVED_FROM_CANONICAL",
+      "sermonId": "media-s16yev"
+    },
+    "quotedTextStatus": "NO_UNREVIEWED_QUOTES_PUBLISHED"
+  },
+  "sermon": {
+    "bookTags": [
+      "Romans",
+      "Matthew",
+      "John",
+      "Exodus",
+      "1 Kings",
+      "Ezekiel",
+      "Luke",
+      "Ephesians",
+      "1 John"
+    ],
+    "collections": [],
+    "date": "2026-12-27",
+    "durationSeconds": 1970.733,
+    "references": [
+      "Romans 12:18",
+      "Matthew 7:12",
+      "John 13:34-35",
+      "Exodus 20:13-17",
+      "1 Kings 11:7",
+      "Ezekiel 16:20",
+      "Luke 10:25-37",
+      "Ephesians 5:28-29",
+      "1 John 4:8"
+    ],
+    "scripture": "Romans 13:8-11",
+    "series": "Romans Chapter 13",
+    "seriesType": "Expositional",
+    "sourceArchivePath": "Sermon Source Archive/2026/12_27_26/",
+    "speaker": "Jacob Lannom",
+    "stableId": "media-s16yev",
+    "study": "The Book of Romans",
+    "subtitle": "",
+    "title": "The Impact of the Gospel in Our Awareness (Do This... Wake Up!)",
+    "youtubeId": "",
+    "transcriptPaths": {
+      "incomingSrt": "transcripts_incoming/2026-12-27.srt",
+      "cleanSrt": "transcripts_clean/en/2026-12-27_the-impact-of-the-gospel-in-our-awareness.srt",
+      "faithfulJson": "data/transcripts/en/2026-12-27_the-impact-of-the-gospel-in-our-awareness.json"
+    }
+  },
+  "slideMap": [],
+  "sources": [
+    {
+      "authorityRole": "AUTHORITATIVE_ARCHIVE",
+      "id": "src-original-srt",
+      "kind": "ORIGINAL_SRT",
+      "pathOrName": "originals/2026-12-27.srt",
+      "rightsUse": "CGBC_OWNED_OR_AUTHORIZED",
+      "sha256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+      "notes": "Original audio-clock cue source, 616 cues; actual media sync not separately verified."
+    },
+    {
+      "authorityRole": "AUTHORITATIVE_ARCHIVE",
+      "id": "src-original-notes-1",
+      "kind": "ORIGINAL_LOGOS_NOTES",
+      "pathOrName": "originals/The Impact of the Gospel (In Our Awareness).pdf",
+      "rightsUse": "LINK / REFERENCE ONLY",
+      "sha256": "bbcd1f8e25010303bf38c856d70f09e639ff62e614a3b2d5812a48b5e745d4ae",
+      "notes": "Original Logos prepared notes; private source only, not public reproduction."
+    },
+    {
+      "id": "src-sotw-jfb",
+      "kind": "HISTORICAL_COMMENTARY",
+      "pathOrName": "SOTW api/v3/snapshots/structured-romans-2026-11-12/authors/jamieson-fausset-brown/ROM/13.json",
+      "authorityRole": "EXTERNAL_RESEARCH",
+      "gitBlobSha": "95c4741405b9923f5f0dfdf80008f599640810b2",
+      "rightsUse": "RESEARCH + SYNTHESIS",
+      "notes": "Jamieson-Fausset-Brown original-indexed record ROM.13.8-11; public prose not copied. Research receipt in sealed Phase A."
+    },
+    {
+      "id": "src-sotw-calvin",
+      "kind": "HISTORICAL_COMMENTARY",
+      "pathOrName": "SOTW api/v3/snapshots/structured-romans-2026-11-12/authors/john-calvin/ROM/13.json",
+      "authorityRole": "EXTERNAL_RESEARCH",
+      "gitBlobSha": "6091948d9f3b6770280d94ea0b9872758aa325f4",
+      "rightsUse": "RESEARCH + SYNTHESIS",
+      "notes": "John Calvin original-indexed record ROM.13.8-11; public prose not copied. Research receipt in sealed Phase A."
+    },
+    {
+      "id": "src-sotw-henry",
+      "kind": "HISTORICAL_COMMENTARY",
+      "pathOrName": "SOTW api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/13.json",
+      "authorityRole": "EXTERNAL_RESEARCH",
+      "gitBlobSha": "d3cc7b6c55e16978ee395538c0bd8100b69622d7",
+      "rightsUse": "RESEARCH + SYNTHESIS",
+      "notes": "Matthew Henry original-indexed record ROM.13.7-14; public prose not copied. Research receipt in sealed Phase A."
+    }
+  ],
+  "structure": {
+    "chapterNavigation": [
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 63,
+        "endSeconds": 215.733,
+        "id": "media-s16yev.ch01",
+        "order": 1,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "SERMON_INTRO",
+        "scopeRefs": [
+          "ROM.13.11"
+        ],
+        "startCueId": 1,
+        "startSeconds": 1.266,
+        "title": "Remember why we are the church",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Romans 13:11"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": [
+          "media-s16yev.n001"
+        ]
+      },
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 108,
+        "endSeconds": 350.733,
+        "id": "media-s16yev.ch02",
+        "order": 2,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "SERMON_INTRO",
+        "scopeRefs": [
+          "ROM.13.11"
+        ],
+        "startCueId": 64,
+        "startSeconds": 215.733,
+        "title": "Remembering God’s work at Cedar Grove",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Romans 13:11"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": [
+          "media-s16yev.n001"
+        ]
+      },
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 133,
+        "endSeconds": 426.733,
+        "id": "media-s16yev.ch03",
+        "order": 3,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "TEXT_READING",
+        "scopeRefs": [
+          "ROM.13.8-10"
+        ],
+        "startCueId": 109,
+        "startSeconds": 350.733,
+        "title": "Do This: reading Romans 13:8–10",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Romans 13:8-10"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": []
+      },
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 207,
+        "endSeconds": 659.733,
+        "id": "media-s16yev.ch04",
+        "order": 4,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "EXPOSITION",
+        "scopeRefs": [
+          "ROM.13.8-10"
+        ],
+        "startCueId": 134,
+        "startSeconds": 426.733,
+        "title": "The continuing debt of love",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Romans 13:8-10"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": [
+          "media-s16yev.n002",
+          "media-s16yev.n003",
+          "media-s16yev.n004"
+        ]
+      },
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 231,
+        "endSeconds": 731.733,
+        "id": "media-s16yev.ch05",
+        "order": 5,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "EXPOSITION",
+        "scopeRefs": [
+          "ROM.13.9-10"
+        ],
+        "startCueId": 208,
+        "startSeconds": 659.733,
+        "title": "What love refuses to do",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Romans 13:9-10"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": [
+          "media-s16yev.n004"
+        ]
+      },
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 320,
+        "endSeconds": 1014.733,
+        "id": "media-s16yev.ch06",
+        "order": 6,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "MORAL_APPLICATION",
+        "scopeRefs": [
+          "ROM.13.9"
+        ],
+        "startCueId": 232,
+        "startSeconds": 731.733,
+        "title": "Protecting life and offering grace",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Romans 13:9"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": [
+          "media-s16yev.n005"
+        ]
+      },
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 352,
+        "endSeconds": 1111.733,
+        "id": "media-s16yev.ch07",
+        "order": 7,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "EXPOSITION",
+        "scopeRefs": [
+          "ROM.13.9-10"
+        ],
+        "startCueId": 321,
+        "startSeconds": 1014.733,
+        "title": "Stealing, coveting and the law of love",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Romans 13:9-10"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": [
+          "media-s16yev.n004",
+          "media-s16yev.n006"
+        ]
+      },
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 392,
+        "endSeconds": 1223.733,
+        "id": "media-s16yev.ch08",
+        "order": 8,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "SUPPORTING_PASSAGE",
+        "scopeRefs": [
+          "LUK.10.25-37"
+        ],
+        "startCueId": 353,
+        "startSeconds": 1111.733,
+        "title": "Who is my neighbor?",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Luke 10:25-37"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": [
+          "media-s16yev.n006",
+          "media-s16yev.n007"
+        ]
+      },
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 460,
+        "endSeconds": 1454.733,
+        "id": "media-s16yev.ch09",
+        "order": 9,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "PASTORAL_APPLICATION",
+        "scopeRefs": [
+          "ROM.13.8-10"
+        ],
+        "startCueId": 393,
+        "startSeconds": 1223.733,
+        "title": "Walking with God, not merely trying harder",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Romans 13:8-10"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": [
+          "media-s16yev.n007"
+        ]
+      },
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 481,
+        "endSeconds": 1536.733,
+        "id": "media-s16yev.ch10",
+        "order": 10,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "EXPOSITION",
+        "scopeRefs": [
+          "ROM.13.11"
+        ],
+        "startCueId": 461,
+        "startSeconds": 1454.733,
+        "title": "Do this: the hour to awaken",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Romans 13:11"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": [
+          "media-s16yev.n007",
+          "media-s16yev.n008"
+        ]
+      },
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 563,
+        "endSeconds": 1797.733,
+        "id": "media-s16yev.ch11",
+        "order": 11,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "SERMON_ILLUSTRATION",
+        "scopeRefs": [
+          "ROM.13.11"
+        ],
+        "startCueId": 482,
+        "startSeconds": 1536.733,
+        "title": "How spiritual sleep makes us drift",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Romans 13:11"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": [
+          "media-s16yev.n008",
+          "media-s16yev.n009"
+        ]
+      },
+      {
+        "basis": "SRT_CUE_ALIGNED",
+        "endCueId": 616,
+        "endSeconds": 1970.733,
+        "id": "media-s16yev.ch12",
+        "order": 12,
+        "playbackAvailability": "EPISODE_PUBLISHED_BY_OWNER_SOURCE_URL_NOT_IN_PHASE_A",
+        "role": "CLOSING_APPEAL",
+        "scopeRefs": [
+          "ROM.13.11"
+        ],
+        "startCueId": 564,
+        "startSeconds": 1797.733,
+        "title": "Wake up and draw near to God",
+        "videoTransitionVerification": "NOT_CLAIMED",
+        "scripture": [
+          "Romans 13:11"
+        ],
+        "syncStatus": "SRT_CUE_ALIGNED_NOT_MEDIA_CLOCK_VERIFIED",
+        "nodeRefs": [
+          "media-s16yev.n008",
+          "media-s16yev.n009",
+          "media-s16yev.n010"
+        ]
+      }
+    ],
+    "chapterCount": 12,
+    "commentaryIndex": [
+      {
+        "scopeKey": "ROM.13.8-10",
+        "scopeType": "PASSAGE",
+        "title": "Love Is the Debt We Keep Paying",
+        "passage": "Romans 13:8–10",
+        "nodeRefs": [
+          "media-s16yev.n002",
+          "media-s16yev.n003",
+          "media-s16yev.n004",
+          "media-s16yev.n005",
+          "media-s16yev.n006",
+          "media-s16yev.n007"
+        ],
+        "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+        "status": "OWNER_REVIEW_PENDING"
+      },
+      {
+        "scopeKey": "ROM.13.11",
+        "scopeType": "PASSAGE",
+        "title": "Wake Up: The Time Calls for Faithful Love",
+        "passage": "Romans 13:11",
+        "nodeRefs": [
+          "media-s16yev.n001",
+          "media-s16yev.n008",
+          "media-s16yev.n009",
+          "media-s16yev.n010"
+        ],
+        "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+        "status": "OWNER_REVIEW_PENDING"
+      },
+      {
+        "scopeKey": "JHN.13.34-35",
+        "scopeType": "PASSAGE",
+        "title": "The Love by Which Disciples Are Known",
+        "passage": "John 13:34–35",
+        "nodeRefs": [
+          "media-s16yev.n003"
+        ],
+        "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+        "status": "OWNER_REVIEW_PENDING"
+      },
+      {
+        "scopeKey": "LUK.10.25-37",
+        "scopeType": "PASSAGE",
+        "title": "Who Will We Choose to Treat as a Neighbor?",
+        "passage": "Luke 10:25–37",
+        "nodeRefs": [
+          "media-s16yev.n006"
+        ],
+        "provenance": "JAKE - EXISTING TEACHING SYNTHESIS",
+        "status": "OWNER_REVIEW_PENDING"
+      }
+    ],
+    "scriptureConnections": [
+      {
+        "from": "ROM.13.8",
+        "rationale": "The neighbor-love obligation follows the earlier instruction to pursue peace wherever it depends on us.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "ROM.12.18",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.8",
+        "rationale": "Jesus’ rule to treat others as we would want to be treated makes practical the ongoing obligation of love.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "MAT.7.12",
+        "type": "PARALLEL"
+      },
+      {
+        "from": "ROM.13.8",
+        "rationale": "Jesus commands mutual love and identifies it as public evidence of discipleship; Jake explicitly applies both verses.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "JHN.13.34-35",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.9",
+        "rationale": "Paul names neighbor-facing commandments from the Decalogue to show concrete wrongs that love refuses.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "EXO.20.13-17",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.9",
+        "rationale": "Jesus’ Samaritan parable answers the question of who must be treated as a neighbor through mercy.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "LUK.10.25-37",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.10",
+        "rationale": "The cited Holman analogy illustrates caring for others with the ordinary concern one gives oneself; retain copyrighted-source attribution.",
+        "status": "PASTOR_CITED_COMMENTARY_REFERENCE_ONLY",
+        "to": "EPH.5.28-29",
+        "type": "PARALLEL"
+      },
+      {
+        "from": "ROM.13.10",
+        "rationale": "Jake connects genuine love to living in close fellowship with the God whom 1 John describes as love.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "1JN.4.8",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.11",
+        "rationale": "Paul’s do-this command points back to continuing neighbor-love, now intensified by awareness of the time.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "ROM.13.8-10",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.11",
+        "rationale": "The following lines describe casting off darkness, walking properly and putting on Christ, clarifying the awakening metaphor.",
+        "status": "INDEPENDENT_SCRIPTURE_CONTEXT_NOT_PREACHED",
+        "to": "ROM.13.12-14",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "1KI.11.7",
+        "rationale": "These references witness to idolatry and sacrificed children; they do not by themselves establish the specific Tophet mechanics or a uniform motive.",
+        "status": "PASTOR_SPOKEN_WITH_EXEGETICAL_QUALIFICATION",
+        "to": "EZK.16.20",
+        "type": "SUPPORTS"
+      }
+    ],
+    "originalSrtCueCount": 616,
+    "slideAvailability": "NO_PPTX_SUPPLIED",
+    "videoTransitionEvidence": "NONE_ASSERTED",
+    "status": "PHASE_B_CANDIDATE_AWAITING_OWNER_REVIEW"
+  },
+  "scriptureMap": {
+    "typedConnections": [
+      {
+        "from": "ROM.13.8",
+        "rationale": "The neighbor-love obligation follows the earlier instruction to pursue peace wherever it depends on us.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "ROM.12.18",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.8",
+        "rationale": "Jesus’ rule to treat others as we would want to be treated makes practical the ongoing obligation of love.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "MAT.7.12",
+        "type": "PARALLEL"
+      },
+      {
+        "from": "ROM.13.8",
+        "rationale": "Jesus commands mutual love and identifies it as public evidence of discipleship; Jake explicitly applies both verses.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "JHN.13.34-35",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.9",
+        "rationale": "Paul names neighbor-facing commandments from the Decalogue to show concrete wrongs that love refuses.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "EXO.20.13-17",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.9",
+        "rationale": "Jesus’ Samaritan parable answers the question of who must be treated as a neighbor through mercy.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "LUK.10.25-37",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.10",
+        "rationale": "The cited Holman analogy illustrates caring for others with the ordinary concern one gives oneself; retain copyrighted-source attribution.",
+        "status": "PASTOR_CITED_COMMENTARY_REFERENCE_ONLY",
+        "to": "EPH.5.28-29",
+        "type": "PARALLEL"
+      },
+      {
+        "from": "ROM.13.10",
+        "rationale": "Jake connects genuine love to living in close fellowship with the God whom 1 John describes as love.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "1JN.4.8",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "ROM.13.11",
+        "rationale": "Paul’s do-this command points back to continuing neighbor-love, now intensified by awareness of the time.",
+        "status": "PASTOR_SPOKEN_SUPPORTED",
+        "to": "ROM.13.8-10",
+        "type": "EXPLAINS"
+      },
+      {
+        "from": "ROM.13.11",
+        "rationale": "The following lines describe casting off darkness, walking properly and putting on Christ, clarifying the awakening metaphor.",
+        "status": "INDEPENDENT_SCRIPTURE_CONTEXT_NOT_PREACHED",
+        "to": "ROM.13.12-14",
+        "type": "SUPPORTS"
+      },
+      {
+        "from": "1KI.11.7",
+        "rationale": "These references witness to idolatry and sacrificed children; they do not by themselves establish the specific Tophet mechanics or a uniform motive.",
+        "status": "PASTOR_SPOKEN_WITH_EXEGETICAL_QUALIFICATION",
+        "to": "EZK.16.20",
+        "type": "SUPPORTS"
+      }
+    ],
+    "primary": "ROM.13.8-11",
+    "directlyExpounded": [
+      "ROM.13.8-10",
+      "ROM.13.11",
+      "JHN.13.34-35",
+      "LUK.10.25-37"
+    ],
+    "qualifiedContext": [
+      "1KI.11.7",
+      "EZK.16.20"
+    ],
+    "labelPolicy": "SCRIPTURE_SCOPE_IS_NOT_DOCTRINAL_PROOF"
+  },
+  "presentation": {
+    "playbackSources": {
+      "audio": {
+        "availability": "PUBLISHED_SERMON_STABLE_ID_SOURCE_URL_UNVERIFIED",
+        "stableId": "media-s16yev"
+      },
+      "video": {
+        "availability": "UNVERIFIED_NOT_LINKED"
+      },
+      "syncStatus": "ORIGINAL_SRT_NOT_MEDIA_SYNC_VERIFIED"
+    },
+    "rendering": {
+      "commentaryByline": "Jacob Lannom",
+      "hideMediaCueLinksInCommentary": true
+    }
+  }
+}
