@@ -89,7 +89,7 @@
       "sermonDate": "2026-12-27",
       "sermonTitle": "The Impact of the Gospel in Our Awareness (Do This... Wake Up!)",
       "sourcePath": "api/jacob-lannom/v1/source-records/media-s16yev.json",
-      "sourceSHA256": "46f3adf2b881fa040a5b85765402aa2af570d7515f8e89be5fd2ae1bc7b08924"
+      "sourceSHA256": "e9a95a5dc0a3f6dfe758ebd51228abe877013b9fc7c4cdea63b035478021c8cf"
     }
   ],
   "entries": [
@@ -5722,6 +5722,57 @@
               "endSeconds": 1458.733
             }
           ]
+        },
+        {
+          "teachingOccasionId": "media-s16yev.2026-12-27.06",
+          "sermonId": "media-s16yev",
+          "sermonDate": "2026-12-27",
+          "nodeRef": "media-s16yev.n004",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-s16yev.json",
+          "cueIds": [
+            210,
+            211
+          ],
+          "startSeconds": 615.733,
+          "endSeconds": 732.733,
+          "sourceSHA256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "chapterIds": [
+            "media-s16yev.ch05"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "194",
+              "endCueId": "232",
+              "startSeconds": 615.733,
+              "endSeconds": 732.733
+            }
+          ]
+        },
+        {
+          "teachingOccasionId": "media-s16yev.2026-12-27.07",
+          "sermonId": "media-s16yev",
+          "sermonDate": "2026-12-27",
+          "nodeRef": "media-s16yev.n005",
+          "sourcePath": "api/jacob-lannom/v1/source-records/media-s16yev.json",
+          "cueIds": [
+            304,
+            311,
+            312
+          ],
+          "startSeconds": 731.733,
+          "endSeconds": 1011.733,
+          "sourceSHA256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+          "chapterIds": [
+            "media-s16yev.ch06"
+          ],
+          "supportingSpans": [
+            {
+              "startCueId": "232",
+              "endCueId": "320",
+              "startSeconds": 731.733,
+              "endSeconds": 1011.733
+            }
+          ]
         }
       ],
       "scriptureLinks": [
@@ -5747,6 +5798,16 @@
           "reference": "LUK.10.25-37",
           "type": "EXPLAINS",
           "rationale": "Jesus’ Samaritan parable answers the question of who must be treated as a neighbor through mercy."
+        },
+        {
+          "reference": "JHN.13.34-35",
+          "type": "SUPPORTS",
+          "rationale": "Jesus commands mutual love and identifies it as public evidence of discipleship; Jake explicitly applies both verses."
+        },
+        {
+          "reference": "1JN.4.8",
+          "type": "SUPPORTS",
+          "rationale": "Jake connects genuine love to living in close fellowship with the God whom 1 John describes as love."
         }
       ],
       "commentarySHA256": "11652752ddfcf162b15ece6065a79bb50a2e49c4930947fef501f05fc019c882"
@@ -5762,7 +5823,7 @@
           "teachingOccasionId": "media-s16yev.2026-12-27.02",
           "sermonId": "media-s16yev",
           "sermonDate": "2026-12-27",
-          "nodeRef": "media-s16yev.n001",
+          "nodeRef": "media-s16yev.n008",
           "sourcePath": "api/jacob-lannom/v1/source-records/media-s16yev.json",
           "cueIds": [
             470,
@@ -5774,7 +5835,6 @@
           "endSeconds": 1970.733,
           "sourceSHA256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
           "chapterIds": [
-            "media-s16yev.ch01",
             "media-s16yev.ch10",
             "media-s16yev.ch11",
             "media-s16yev.ch12"

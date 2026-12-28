@@ -14,7 +14,7 @@
   "canonicalOrigin": {
     "repository": "joelpsadler/CGBC-Sermon-Player",
     "canonicalPath": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-    "candidateSHA256": "c821335d6b1c000b95524775f21c4e14b1450dd9e501cc78fdcfc620f842b800",
+    "candidateSHA256": "b825d4b41d908e695d0a47bc3ac72ffdad35c645a189f2c1c9e301612b0e8f2d",
     "publicationStatus": "CANDIDATE_NOT_INSTALLED",
     "provenanceLane": "JAKE - EXISTING TEACHING SYNTHESIS"
   },
@@ -99,6 +99,16 @@
             "reference": "LUK.10.25-37",
             "type": "EXPLAINS",
             "rationale": "Jesus’ Samaritan parable answers the question of who must be treated as a neighbor through mercy."
+          },
+          {
+            "reference": "JHN.13.34-35",
+            "type": "SUPPORTS",
+            "rationale": "Jesus commands mutual love and identifies it as public evidence of discipleship; Jake explicitly applies both verses."
+          },
+          {
+            "reference": "1JN.4.8",
+            "type": "SUPPORTS",
+            "rationale": "Jake connects genuine love to living in close fellowship with the God whom 1 John describes as love."
           }
         ]
       },
@@ -108,7 +118,6 @@
         "title": "Wake Up: The Time Calls for Faithful Love",
         "commentary": "Paul does not leave the command to love sitting on the page as an idea we can consider someday. He tells us to do this because we know the time. The hour has come to wake from sleep. We can spend so much time moving from one responsibility to another that we hardly notice how quickly our days pass, and the same thing can happen in our walk with God. We can keep the routine of church while forgetting the wonder of what God has done in us and around us.\n\nWhen Paul says that our salvation is nearer than when we first believed, he calls us to live with our eyes open to what God is bringing to completion. He is not handing us a date to calculate. Every passing day makes the time more urgent, not less. I believe Christ is coming again, and that hope ought to make us ready to love, obey, and live faithfully today. It should never make us careless about the people God has placed before us.\n\nThink about how two people can drift apart without one dramatic decision. Neglect accumulates quietly until what was once close feels distant. We can let the same kind of drift settle into our fellowship with the Lord. The answer is not simply to add more activity and hope that busyness will fix our hearts. We must wake up, turn from what pulls us away, and draw near to God. There is no better time to put our lives in order than now.",
         "sourceNodeRefs": [
-          "media-s16yev.n001",
           "media-s16yev.n008",
           "media-s16yev.n009",
           "media-s16yev.n010"
@@ -375,7 +384,7 @@
       "teachingOccasionId": "media-s16yev.2026-12-27.02",
       "sermonId": "media-s16yev",
       "sermonDate": "2026-12-27",
-      "nodeRef": "media-s16yev.n001",
+      "nodeRef": "media-s16yev.n008",
       "sourcePath": "api/jacob-lannom/v1/source-records/media-s16yev.json",
       "cueIds": [
         470,
@@ -387,7 +396,6 @@
       "endSeconds": 1970.733,
       "sourceSHA256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
       "chapterIds": [
-        "media-s16yev.ch01",
         "media-s16yev.ch10",
         "media-s16yev.ch11",
         "media-s16yev.ch12"
@@ -522,6 +530,57 @@
           "endCueId": "616",
           "startSeconds": 1797.733,
           "endSeconds": 1970.733
+        }
+      ]
+    },
+    {
+      "teachingOccasionId": "media-s16yev.2026-12-27.06",
+      "sermonId": "media-s16yev",
+      "sermonDate": "2026-12-27",
+      "nodeRef": "media-s16yev.n004",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-s16yev.json",
+      "cueIds": [
+        210,
+        211
+      ],
+      "startSeconds": 615.733,
+      "endSeconds": 732.733,
+      "sourceSHA256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+      "chapterIds": [
+        "media-s16yev.ch05"
+      ],
+      "supportingSpans": [
+        {
+          "startCueId": "194",
+          "endCueId": "232",
+          "startSeconds": 615.733,
+          "endSeconds": 732.733
+        }
+      ]
+    },
+    {
+      "teachingOccasionId": "media-s16yev.2026-12-27.07",
+      "sermonId": "media-s16yev",
+      "sermonDate": "2026-12-27",
+      "nodeRef": "media-s16yev.n005",
+      "sourcePath": "api/jacob-lannom/v1/source-records/media-s16yev.json",
+      "cueIds": [
+        304,
+        311,
+        312
+      ],
+      "startSeconds": 731.733,
+      "endSeconds": 1011.733,
+      "sourceSHA256": "7451be3debef5f690ef01810e9e75ac41b3dbbcfd2bb5f04a4897b1f147021ea",
+      "chapterIds": [
+        "media-s16yev.ch06"
+      ],
+      "supportingSpans": [
+        {
+          "startCueId": "232",
+          "endCueId": "320",
+          "startSeconds": 731.733,
+          "endSeconds": 1011.733
         }
       ]
     }
