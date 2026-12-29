@@ -5,10 +5,12 @@
   "source": {
     "repository": "joelpsadler/CGBC-Sermon-Player",
     "canonicalPath": "knowledge/2026/2026-11-08_the-impact-of-the-gospel-in-relationships-pt-11.json",
-    "canonicalCommit": "747dc28396a85bc5fa09d50a8769580e3d2387ef",
-    "canonicalGitBlobSha": "22ba1a3cca136cc9b15b4fd3e7b51fa069548325",
-    "canonicalSHA256": "514b98dc8a851e3fcfaa19b45920724429705f7cb0f4a17bbc70252e61feed71",
-    "schemaVersion": "3.0"
+    "canonicalCommit": null,
+    "canonicalGitBlobSha": "9d69efb01bb62c82c920102c598030d5d7655a7c",
+    "canonicalSHA256": "7306dd57199a126b509effb40049498e888046b7a0e422576d6d1e3904184a96",
+    "schemaVersion": "3.0",
+    "expectedBaseCommit": "8e1e7a7440e2fec7dc0e75281192273a853cf27f",
+    "canonicalPublicationStatus": "CANDIDATE_NOT_INSTALLED"
   },
   "sermon": {
     "stableId": "media-fie2dj",
@@ -425,6 +427,9 @@
       ],
       "sourceRefs": [
         "src-original-srt"
+      ],
+      "scripture": [
+        "Romans 12:17"
       ]
     },
     {
@@ -437,6 +442,9 @@
       ],
       "sourceRefs": [
         "src-original-srt"
+      ],
+      "scripture": [
+        "Romans 12:17"
       ]
     }
   ],

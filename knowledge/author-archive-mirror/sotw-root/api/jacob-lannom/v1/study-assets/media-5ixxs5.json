@@ -5,10 +5,10 @@
   "source": {
     "repository": "joelpsadler/CGBC-Sermon-Player",
     "canonicalPath": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
-    "canonicalSHA256": "68c1fef46fc39f4e68bf4b50afae561351cb269084ba3bb9ab4138624c4eee55",
+    "canonicalSHA256": "783ac701810c1c3e6c847cc2eafa2abb15191024e57bbd6a92580226516dcca3",
     "schemaVersion": "3.0",
     "canonicalPublicationStatus": "CANDIDATE_NOT_INSTALLED",
-    "expectedBaseCommit": "d7c2eb79f994b2ad8f2826d775c71326312f4614"
+    "expectedBaseCommit": "8e1e7a7440e2fec7dc0e75281192273a853cf27f"
   },
   "sermon": {
     "stableId": "media-5ixxs5",
@@ -227,24 +227,35 @@
       "nodeRefs": [
         "media-5ixxs5.n002",
         "media-5ixxs5.n004"
+      ],
+      "scripture": [
+        "Romans 13:5"
       ]
     },
     {
       "id": "media-5ixxs5.d02",
       "question": "Can an ungodly official still have a God-given responsibility?",
-      "answer": "Paul describes the purpose of a civil office without declaring the officeholder righteous. Our obligation to honor lawful authority does not require moral endorsement of every act.",
+      "answer": "Yes. God gives rulers the responsibility to promote good and restrain wrongdoing. We can honor their office without approving everything they do.",
       "nodeRefs": [
         "media-5ixxs5.n005",
         "media-5ixxs5.n015"
+      ],
+      "scripture": [
+        "Romans 13:4",
+        "Romans 13:6"
       ]
     },
     {
       "id": "media-5ixxs5.d03",
       "question": "Where does submission to government end?",
-      "answer": "We honor earthly rulers and do what is due, but when a command would require disobeying God, our allegiance remains with God.",
+      "answer": "We should obey governing authorities, but never when doing so would require us to disobey God. Our first allegiance is to Him.",
       "nodeRefs": [
         "media-5ixxs5.n010",
         "media-5ixxs5.n009"
+      ],
+      "scripture": [
+        "1 Peter 2:13-17",
+        "Acts 5:27-29"
       ]
     }
   ],

@@ -5,10 +5,12 @@
   "source": {
     "repository": "joelpsadler/CGBC-Sermon-Player",
     "canonicalPath": "knowledge/2026/2026-11-01_why-membership-matters.json",
-    "canonicalCommit": "498327532830609909f2748d13e164a41525bd74",
-    "canonicalGitBlobSha": "1b6f81275ef072767d62db3100f31da1b126ecff",
-    "canonicalSHA256": "433b14460d3b736572cb75ee654573cc748b4536be6b2581594cd062018a49c6",
-    "schemaVersion": "3.0"
+    "canonicalCommit": null,
+    "canonicalGitBlobSha": "3eab71d1a7c7769424aea0b71d22575c4a56c5c8",
+    "canonicalSHA256": "8429add19993687d80a4e3680053a69a5babd13120552303e46dfe369a0ad65e",
+    "schemaVersion": "3.0",
+    "expectedBaseCommit": "8e1e7a7440e2fec7dc0e75281192273a853cf27f",
+    "canonicalPublicationStatus": "CANDIDATE_NOT_INSTALLED"
   },
   "sermon": {
     "stableId": "media-daqi89",
@@ -562,6 +564,9 @@
       "nodeRefs": [
         "media-daqi89.n010",
         "media-daqi89.n011"
+      ],
+      "scripture": [
+        "Acts 2:37-41"
       ]
     },
     {
@@ -570,15 +575,22 @@
       "answer": "Christ gives leaders to equip believers so every part contributes to the maturity and building up of the whole body.",
       "nodeRefs": [
         "media-daqi89.n014"
+      ],
+      "scripture": [
+        "Ephesians 4:11-16"
       ]
     },
     {
       "id": "media-daqi89.d03",
       "question": "What does biblical accountability aim to accomplish?",
-      "answer": "Corinthian discipline must be understood alongside Galatians’ call to patient restoration and humility.",
+      "answer": "The goal is to help a fellow believer turn from sin and be restored. We should approach that person with gentleness and humility.",
       "nodeRefs": [
         "media-daqi89.n015",
         "media-daqi89.n016"
+      ],
+      "scripture": [
+        "1 Corinthians 5:1-13",
+        "Galatians 6:1-2"
       ]
     }
   ],
